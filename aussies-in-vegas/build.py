@@ -1,4 +1,4 @@
-# Aussies in Vegas (IBJJF No-Gi Worlds 2026) with bracket details: day, time, mat and first opponent for every Aussie.
+# No-Gi Worlds 2026 Australian Team (IBJJF, Las Vegas) with bracket details: day, time, mat and first opponent for every Aussie.
 #   python build.py && node shoot.js  -> export/av-1..N.png + export/overview.png
 # Data: schedule.json (from the public brackets, 9 Dec 2026). Times are Las Vegas local; AEDT = +19 h.
 import os, io, json, html, re, collections, datetime, subprocess, sys
@@ -87,7 +87,7 @@ def belt(b, d): c, bar = BC[b]; return f'<div class="belt" style="width:{d}px; h
 def title(h1, h2, h3): return f'<div class="t"><div class="h1">{e(h1)}</div><div class="h2">{e(h2)}</div><div class="h3">{e(h3)}</div></div>'
 
 S = []
-S.append(P(emblem(380) + f'<div class="stack" style="margin-top:64px">{title("Aussies", "in Vegas", "Mats · times · opponents")}</div>', foot=False))
+S.append(P(emblem(380) + f'<div class="stack" style="margin-top:64px">{title("No-Gi Worlds", "Australian Team", "2026 · Mats · times · opponents")}</div>', foot=False))
 S.append(P(emblem(220) + f'<div class="stack" style="margin-top:36px">{title(f"{len(ALL)} Aussies", "on the mats", "Las Vegas · 10–12 Dec")}</div>'
     + '<div class="blocks">' + ''.join(f'<div class="blk">{len(by[b])}<small>{b}</small></div>' for b in BELTS) + '</div>'
     + f'<div class="note">Thu {days["Thu"]} · Fri {days["Fri"]} · Sat {days["Sat"]} first matches<br>Times are Las Vegas local · add 19 hrs for AEDT</div>'))
