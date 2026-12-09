@@ -44,7 +44,7 @@ CSS = FONT + """
 .mark{position:absolute; left:60px; top:190px; font:900 26px/1 'Barlow Condensed'; letter-spacing:.12em; color:var(--navy); text-transform:uppercase}
 .ring{position:absolute; left:505px; transform:translate(-50%,-50%); border-radius:50%; border:26px solid var(--blue); opacity:.9}
 .panel{position:absolute; left:505px; transform:translateX(-50%); background:var(--navy); border-radius:28px; box-shadow:0 18px 0 rgba(0,0,0,.18); text-align:center}
-.em{position:relative; margin:0 auto; border-radius:50%; background:url(art/vegas.png) center/cover; box-shadow:0 0 0 8px var(--white), 0 10px 0 8px rgba(0,0,0,.25)}
+.em{position:relative; margin:0 auto; border-radius:9%; background:url(art/event.png) center/cover; box-shadow:0 0 0 6px var(--white), 0 0 0 14px var(--gold)}
 .yr{position:absolute; left:50%; bottom:-24px; transform:translateX(-50%); background:var(--gold); color:var(--navy); font:900 40px/1 'Barlow Condensed'; padding:6px 18px 3px; letter-spacing:.08em}
 .stack{display:flex; align-items:center; justify-content:center; gap:22px}
 .t{text-align:left; text-transform:uppercase}
@@ -87,7 +87,7 @@ def belt(b, d): c, bar = BC[b]; return f'<div class="belt" style="width:{d}px; h
 def title(h1, h2, h3): return f'<div class="t"><div class="h1">{e(h1)}</div><div class="h2">{e(h2)}</div><div class="h3">{e(h3)}</div></div>'
 
 S = []
-S.append(P(emblem(380, '2026') + f'<div class="stack" style="margin-top:64px">{title("Aussies", "in Vegas", "Mats · times · opponents")}</div>', foot=False))
+S.append(P(emblem(380) + f'<div class="stack" style="margin-top:64px">{title("Aussies", "in Vegas", "Mats · times · opponents")}</div>', foot=False))
 S.append(P(emblem(220) + f'<div class="stack" style="margin-top:36px">{title(f"{len(ALL)} Aussies", "on the mats", "Las Vegas · 10–12 Dec")}</div>'
     + '<div class="blocks">' + ''.join(f'<div class="blk">{len(by[b])}<small>{b}</small></div>' for b in BELTS) + '</div>'
     + f'<div class="note">Thu {days["Thu"]} · Fri {days["Fri"]} · Sat {days["Sat"]} first matches<br>Times are Las Vegas local · add 19 hrs for AEDT</div>'))
