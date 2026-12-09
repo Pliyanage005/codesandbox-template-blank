@@ -33,7 +33,7 @@ days = collections.Counter(x['t'].strftime('%a') for x in ALL)
 def tm(t): return t.strftime('%I:%M %p').lstrip('0')
 def opp(x):
     o = x['opp']
-    if o.get('name'): return f"vs {e(short(o['name']))} <i>{e(o['club'])}</i>"
+    if o.get('name'): return f"vs {e(short(o['name']))} <i>{e(o['club'].split(' - ')[0])}</i>"
     return f"vs winner of {e(short(o['of'][0]).split()[-1])} / {e(short(o['of'][1]).split()[-1])}"
 
 FONT = ''.join(f"@font-face{{font-family:'Barlow Condensed'; font-weight:{w}; src:url(fonts/barlow-condensed-latin-{w}-normal.woff2)}}" for w in (500, 600, 700, 800, 900))
@@ -65,8 +65,9 @@ CSS = FONT + """
 .row .a span{color:var(--gold2); font-size:27px; padding-left:12px}
 .row .b{display:flex; justify-content:space-between; gap:14px; font:600 23px/1.15 'Barlow Condensed'; letter-spacing:.03em; color:#cfd8f5; white-space:nowrap}
 .row .b em{font-style:normal; overflow:hidden; text-overflow:ellipsis; min-width:0}
+.row .b b{color:var(--white); font-weight:700; text-transform:uppercase}
 .row .b i{font-style:normal; color:#93a3d6; font-weight:500}
-.row .b span{flex:none; color:var(--white); text-transform:uppercase}
+.row .b span{flex:none; color:var(--gold2); text-transform:uppercase}
 .gy{width:760px; margin:20px auto 0; text-align:left; display:grid; grid-template-columns:1fr 1fr; column-gap:30px; grid-auto-flow:column}
 .gy div{display:flex; justify-content:space-between; font:700 25px/1.36 'Barlow Condensed'; letter-spacing:.02em; text-transform:uppercase; white-space:nowrap; border-bottom:1px solid rgba(255,255,255,.12)}
 .gy span{color:var(--gold2); font-weight:800}
@@ -90,7 +91,7 @@ S = []
 S.append(P(emblem(380) + f'<div class="stack" style="margin-top:64px">{title("No-Gi Worlds", "Australian Team", "2026 · Mats · times · opponents")}</div>', foot=False))
 S.append(P(emblem(220) + f'<div class="stack" style="margin-top:36px">{title(f"{len(ALL)} Aussies", "on the mats", "Las Vegas · 10–12 Dec")}</div>'
     + '<div class="blocks">' + ''.join(f'<div class="blk">{len(by[b])}<small>{b}</small></div>' for b in BELTS) + '</div>'
-    + f'<div class="note">Thu {days["Thu"]} · Fri {days["Fri"]} · Sat {days["Sat"]} first matches<br>Times are Las Vegas local · add 19 hrs for AEDT</div>'))
+    + f'<div class="note">Thu {days["Thu"]} · Fri {days["Fri"]} · Sat {days["Sat"]} first matches<br>Times in Las Vegas and Sydney/Melbourne (AEDT)</div>'))
 PER = 10
 DAY = {'Thu': 'Thu 10 Dec', 'Fri': 'Fri 11 Dec', 'Sat': 'Sat 12 Dec'}
 for b in BELTS:
@@ -100,10 +101,11 @@ for b in BELTS:
         for x in L[p * per:(p + 1) * per]:
             d = x['t'].strftime('%a')
             if d != d0: rows += f'<div><div class="g">{DAY[d]}</div></div>'; d0 = d
+            au = x['t'] + datetime.timedelta(hours=19)
             rows += (f'<div class="row"><div class="a">{e(x["name"])}<span>{tm(x["t"])} · Mat {x["mat"]}</span></div>'
-                     f'<div class="b"><em>{opp(x)}</em><span>{e(div(x["division"]))} · {x["size"]} in bracket</span></div></div>')
+                     f'<div class="b"><em><b>{e(div(x["division"]))}</b> · {opp(x)}</em><span>{au.strftime("%a")} {tm(au)} Syd/Melb</span></div></div>')
         S.append(P(f'<div class="stack">{belt(b, 96)}<div class="t"><div class="h1" style="font-size:84px">{b} belts</div>'
-                   f'<div class="h3" style="margin-top:4px">First match · Vegas time{f" · {p + 1}/{k}" if k > 1 else ""}</div></div></div><div class="sched">{rows}</div>', 30, pw=850))
+                   f'<div class="h3" style="margin-top:4px">Vegas time · then Syd/Melb{f" · {p + 1}/{k}" if k > 1 else ""}</div></div></div><div class="sched">{rows}</div>', 30, pw=850))
 k = -(-len(gyms) // 2)
 S.append(P(f'<div class="stack">{emblem(120)}<div class="t"><div class="h1" style="font-size:84px">By gym</div><div class="h3" style="margin-top:4px">{len(gyms)} teams · {len(ALL)} Aussies</div></div></div>'
            f'<div class="gy" style="grid-template-rows:repeat({k},auto)">' + ''.join(f'<div>{e(g)}<span>{n}</span></div>' for g, n in gyms) + '</div>', 34, pw=850))
