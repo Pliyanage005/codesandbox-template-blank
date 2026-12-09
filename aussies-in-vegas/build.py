@@ -44,10 +44,7 @@ CSS = FONT + """
 .mark{position:absolute; left:60px; top:190px; font:900 26px/1 'Barlow Condensed'; letter-spacing:.12em; color:var(--navy); text-transform:uppercase}
 .ring{position:absolute; left:505px; transform:translate(-50%,-50%); border-radius:50%; border:26px solid var(--blue); opacity:.9}
 .panel{position:absolute; left:505px; transform:translateX(-50%); background:var(--navy); border-radius:28px; box-shadow:0 18px 0 rgba(0,0,0,.18); text-align:center}
-.em{position:relative; margin:0 auto; border-radius:50%; background:radial-gradient(circle at 50% 38%, #24449c, #0b1f4b 70%); border:10px solid var(--white); outline:14px solid var(--gold); outline-offset:6px; display:flex; flex-direction:column; align-items:center; justify-content:center}
-.em b{font:900 1em/.9 'Barlow Condensed'; letter-spacing:.06em; color:var(--gold); text-transform:uppercase}
-.em s{text-decoration:none; font:800 .34em/1 'Barlow Condensed'; letter-spacing:.3em; color:var(--white); text-transform:uppercase; margin-top:.3em}
-.em u{text-decoration:none; color:var(--gold2); font-size:.7em; line-height:1}
+.em{position:relative; margin:0 auto; border-radius:50%; background:url(art/vegas.png) center/cover; box-shadow:0 0 0 8px var(--white), 0 10px 0 8px rgba(0,0,0,.25)}
 .yr{position:absolute; left:50%; bottom:-24px; transform:translateX(-50%); background:var(--gold); color:var(--navy); font:900 40px/1 'Barlow Condensed'; padding:6px 18px 3px; letter-spacing:.08em}
 .stack{display:flex; align-items:center; justify-content:center; gap:22px}
 .t{text-align:left; text-transform:uppercase}
@@ -85,7 +82,7 @@ def P(inner, pad=40, foot=True, pw=PW):
             f'<div class="panel" style="top:{PT}px; width:{pw}px; height:{PH}px; padding:{pad}px 30px">{inner}</div>' + (FOOT if foot else '') + '</section>')
 def emblem(d, yr=''):
     y = f'<div class="yr">{e(yr)}</div>' if yr else ''
-    return f'<div class="em" style="width:{d}px; height:{d}px; font-size:{d * .27:.0f}px"><u>★</u><b>Vegas</b>{"<s>No-Gi Worlds</s>" if d >= 250 else ""}{y}</div>'
+    return f'<div class="em" style="width:{d}px; height:{d}px">{y}</div>'
 def belt(b, d): c, bar = BC[b]; return f'<div class="belt" style="width:{d}px; height:{d}px; background:{c}"><i style="background:{bar}"></i></div>'
 def title(h1, h2, h3): return f'<div class="t"><div class="h1">{e(h1)}</div><div class="h2">{e(h2)}</div><div class="h3">{e(h3)}</div></div>'
 
