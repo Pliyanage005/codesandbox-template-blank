@@ -7,7 +7,7 @@ ALL = json.load(io.open(os.path.join(HERE, 'schedule.json'), encoding='utf-8'))
 BELTS = ['black', 'brown', 'purple', 'blue']
 BC = {'black': ('#111', '#c8102e'), 'brown': ('#6b3f1d', '#111'), 'purple': ('#5b2a86', '#111'), 'blue': ('#1f4fd1', '#111')}
 FIX = {'Aaron Peter O Hare': "Aaron O'Hare", 'Victoria Eliana Gonzalez Palma': 'Victoria Gonzalez Palma', 'Sirena Alexis Allen-de Guzman': 'Sirena Allen-de Guzman',
-       "Jake Francis O'driscoll": "Jake O'Driscoll", 'Karim Amgad A. Y. Karass': 'Karim Karass'}
+       "Jake Francis O'driscoll": "Jake O'Driscoll", 'Karim Amgad A. Y. Karass': 'Karim Karass', 'Muhammad El Kheir': 'Muhammad El Kheir'}
 SUFFIX = {'jr', 'jr.', 'v', 'ii', 'iii', 'filho', 'neto'}
 def short(n):
     if n in FIX: return FIX[n]
