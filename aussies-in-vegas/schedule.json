@@ -1,0 +1,1474 @@
+[
+ {
+  "athlete": "Aaron Thomas Maher",
+  "team": "Absolute MMA Australia",
+  "belt": "black",
+  "division": "Master 1 / Male / Feather (149.00lb)",
+  "now_team": "Absolute MMA Australia",
+  "cid": "2782416",
+  "size": 18,
+  "fight": 20,
+  "mat": 9,
+  "when": "Fri 12/11 at 12:02 PM",
+  "vegas": "2026-12-11T12:02:00",
+  "aedt": "2026-12-12T07:02:00",
+  "opp": {
+   "name": "Benjamin David Eddy",
+   "club": "10th Planet Jiu Jitsu"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Spencer Jaspa Quayle",
+  "team": "Absolute MMA Australia",
+  "belt": "brown",
+  "division": "Adult / Male / Rooster (122.60lb)",
+  "now_team": "Absolute MMA Australia",
+  "cid": "2782339",
+  "size": 10,
+  "fight": 3,
+  "mat": 10,
+  "when": "Thu 12/10 at 09:50 AM",
+  "vegas": "2026-12-10T09:50:00",
+  "aedt": "2026-12-11T04:50:00",
+  "opp": {
+   "name": "Eiki Suzuki",
+   "club": "Best Athletes Mighty Family"
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "Jed J. Ritchie",
+  "team": "Absolute MMA Australia",
+  "belt": "blue",
+  "division": "Master 1 / Male / Super Heavy (215.00lb)",
+  "now_team": "Absolute MMA Australia",
+  "cid": "2782433",
+  "size": 15,
+  "fight": 37,
+  "mat": 1,
+  "when": "Sat 12/12 at 01:42 PM",
+  "vegas": "2026-12-12T13:42:00",
+  "aedt": "2026-12-13T08:42:00",
+  "opp": {
+   "name": "Ali Hussein Srour",
+   "club": "Detroit Jiu-Jitsu Syndicate"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Marcos Paulo Xavier Souza",
+  "team": "Absolute MMA Australia",
+  "belt": "brown",
+  "division": "Master 3 / Male / Medium Heavy (188.60lb)",
+  "now_team": "Absolute MMA Australia",
+  "cid": "2782563",
+  "size": 13,
+  "fight": 36,
+  "mat": 17,
+  "when": "Fri 12/11 at 01:45 PM",
+  "vegas": "2026-12-11T13:45:00",
+  "aedt": "2026-12-12T08:45:00",
+  "opp": {
+   "name": "Juan Candelario Jimenez Jr",
+   "club": "Unique Logic Jiu-Jitsu HQ"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Kaan Sabri Husmek",
+  "team": "Absolute MMA Australia",
+  "belt": "brown",
+  "division": "Adult / Male / Medium Heavy (188.60lb)",
+  "now_team": "Absolute MMA Australia",
+  "cid": "2782359",
+  "size": 41,
+  "fight": 1,
+  "mat": 8,
+  "when": "Thu 12/10 at 09:30 AM",
+  "vegas": "2026-12-10T09:30:00",
+  "aedt": "2026-12-11T04:30:00",
+  "opp": {
+   "name": "Beauchamp F Keeve",
+   "club": "967 Black Sheep"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Mischa Frankland",
+  "team": "Absolute MMA Australia",
+  "belt": "blue",
+  "division": "Adult / Female / Light (136.00lb)",
+  "now_team": "Absolute MMA Australia",
+  "cid": "2782385",
+  "size": 25,
+  "fight": 29,
+  "mat": 11,
+  "when": "Thu 12/10 at 01:14 PM",
+  "vegas": "2026-12-10T13:14:00",
+  "aedt": "2026-12-11T08:14:00",
+  "opp": {
+   "name": "Isabella Marie Double",
+   "club": "TDBJJ"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Daniel Mark Johns",
+  "team": "Absolute MMA Australia",
+  "belt": "black",
+  "division": "Master 3 / Male / Medium Heavy (188.60lb)",
+  "now_team": "Absolute MMA Australia",
+  "cid": "2782564",
+  "size": 19,
+  "fight": 9,
+  "mat": 15,
+  "when": "Fri 12/11 at 10:26 AM",
+  "vegas": "2026-12-11T10:26:00",
+  "aedt": "2026-12-12T05:26:00",
+  "opp": {
+   "name": "Shawn Arthur Chandler",
+   "club": "Brasa CTA"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Alyson Murielle Cholez",
+  "team": "Academy 411",
+  "belt": "purple",
+  "division": "Adult / Female / Middle (147.00lb)",
+  "now_team": "Academy 411",
+  "cid": "2782390",
+  "size": 20,
+  "fight": 32,
+  "mat": 19,
+  "when": "Sat 12/12 at 02:09 PM",
+  "vegas": "2026-12-12T14:09:00",
+  "aedt": "2026-12-13T09:09:00",
+  "opp": {
+   "name": "Grace Un Hae Lim",
+   "club": "Origem Ascend Jiu-Jitsu Academy"
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "Kai Grossman",
+  "team": "Academy 411",
+  "belt": "blue",
+  "division": "Adult / Male / Feather (149.00lb)",
+  "now_team": "Academy 411",
+  "cid": "2782345",
+  "size": 75,
+  "fight": 11,
+  "mat": 15,
+  "when": "Thu 12/10 at 10:50 AM",
+  "vegas": "2026-12-10T10:50:00",
+  "aedt": "2026-12-11T05:50:00",
+  "opp": {
+   "name": "Noah Ribeiro",
+   "club": "Team Daniel Carvalho UK"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Nicholas Christopher Bilton",
+  "team": "Academy 411",
+  "belt": "brown",
+  "division": "Adult / Male / Middle (175.60lb)",
+  "now_team": "Academy 411",
+  "cid": "2782355",
+  "size": 39,
+  "fight": 13,
+  "mat": 7,
+  "when": "Thu 12/10 at 11:30 AM",
+  "vegas": "2026-12-10T11:30:00",
+  "aedt": "2026-12-11T06:30:00",
+  "opp": {
+   "name": "Matias Heredia",
+   "club": "Stockton Jiu-Jitsu Academy"
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "Sirena Alexis Allen-de Guzman",
+  "team": "Academy 411",
+  "belt": "brown",
+  "division": "Adult / Female / Light (136.00lb)",
+  "now_team": "Academy 411",
+  "cid": "2782387",
+  "size": 21,
+  "fight": 25,
+  "mat": 6,
+  "when": "Thu 12/10 at 01:30 PM",
+  "vegas": "2026-12-10T13:30:00",
+  "aedt": "2026-12-11T08:30:00",
+  "opp": {
+   "src": "Winner",
+   "fight": 19,
+   "of": [
+    "Emma Rosini",
+    "Rylee Marie Kitchen"
+   ]
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "Christopher Addison-Collis",
+  "team": "Academy 411",
+  "belt": "black",
+  "division": "Master 2 / Male / Middle (175.60lb)",
+  "now_team": "Academy 411",
+  "cid": "2782492",
+  "size": 23,
+  "fight": 4,
+  "mat": 15,
+  "when": "Fri 12/11 at 09:51 AM",
+  "vegas": "2026-12-11T09:51:00",
+  "aedt": "2026-12-12T04:51:00",
+  "opp": {
+   "name": "Caleb Alim Khan",
+   "club": "Ralph Gracie"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Christopher James Henderson",
+  "team": "Academy 411",
+  "belt": "blue",
+  "division": "Adult / Male / Light (162.60lb)",
+  "now_team": "Academy 411",
+  "cid": "2782349",
+  "size": 87,
+  "fight": 2,
+  "mat": 17,
+  "when": "Thu 12/10 at 09:38 AM",
+  "vegas": "2026-12-10T09:38:00",
+  "aedt": "2026-12-11T04:38:00",
+  "opp": {
+   "name": "Aharon Brian Ask",
+   "club": "Cascao Jiu-Jitsu"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Rebecca Jade Johns",
+  "team": "Airlie Beach Escape Jiu-Jitsu",
+  "belt": "purple",
+  "division": "Master 3 / Female / Feather (125.00lb)",
+  "now_team": "Airlie Beach Escape Jiu-Jitsu",
+  "cid": "2782586",
+  "size": 5,
+  "fight": 43,
+  "mat": 2,
+  "when": "Thu 12/10 at 04:03 PM",
+  "vegas": "2026-12-10T16:03:00",
+  "aedt": "2026-12-11T11:03:00",
+  "opp": {
+   "name": "Jenna Lyn St Clair",
+   "club": "Lotus Club Arizona"
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "Amy Prewett",
+  "team": "AJJ - Kings MMA",
+  "belt": "black",
+  "division": "Adult / Female / Middle (147.00lb)",
+  "now_team": "AJJ - Kings MMA",
+  "cid": "2782392",
+  "size": 9,
+  "fight": 16,
+  "mat": 8,
+  "when": "Fri 12/11 at 01:50 PM",
+  "vegas": "2026-12-11T13:50:00",
+  "aedt": "2026-12-12T08:50:00",
+  "opp": {
+   "name": "Larissa Manuelle Oliveira dos Santos",
+   "club": "Gracie Barra"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Nemanja Bubnjevic",
+  "team": "Angel MMA",
+  "belt": "purple",
+  "division": "Adult / Male / Super Heavy (215.00lb)",
+  "now_team": "Angel MMA",
+  "cid": "2782366",
+  "size": 19,
+  "fight": 9,
+  "mat": 19,
+  "when": "Sat 12/12 at 10:42 AM",
+  "vegas": "2026-12-12T10:42:00",
+  "aedt": "2026-12-13T05:42:00",
+  "opp": {
+   "name": "Lavar James Mitchell-Bibbs",
+   "club": "Inicio Jiu-Jitsu"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Zakariah Angelevski",
+  "team": "Angel MMA",
+  "belt": "brown",
+  "division": "Adult / Male / Heavy (202.00lb)",
+  "now_team": "Angel MMA",
+  "cid": "2782363",
+  "size": 29,
+  "fight": 20,
+  "mat": 9,
+  "when": "Thu 12/10 at 12:40 PM",
+  "vegas": "2026-12-10T12:40:00",
+  "aedt": "2026-12-11T07:40:00",
+  "opp": {
+   "name": "Alexis Frias Salas",
+   "club": "CheckMat BJJ"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Devon Chad Coetzee",
+  "team": "Arte Suave (Pty Ltd) - The Gentle Art",
+  "belt": "black",
+  "division": "Adult / Male / Medium Heavy (188.60lb)",
+  "now_team": "Arte Suave (Pty Ltd) - The Gentle Art",
+  "cid": "2782360",
+  "size": 18,
+  "fight": 22,
+  "mat": 4,
+  "when": "Fri 12/11 at 03:02 PM",
+  "vegas": "2026-12-11T15:02:00",
+  "aedt": "2026-12-12T10:02:00",
+  "opp": {
+   "name": "Logan Walker Smith",
+   "club": "Alliance"
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "India Bree Risby",
+  "team": "Atos JJ International",
+  "belt": "brown",
+  "division": "Adult / Female / Middle (147.00lb)",
+  "now_team": "Atos Jiu-Jitsu",
+  "cid": "2782391",
+  "size": 15,
+  "fight": 18,
+  "mat": 7,
+  "when": "Thu 12/10 at 12:20 PM",
+  "vegas": "2026-12-10T12:20:00",
+  "aedt": "2026-12-11T07:20:00",
+  "opp": {
+   "name": "Naomi Maria Mcgowan",
+   "club": "Nxtgen Jiu-Jitsu"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Ceyda Esra Geldikaya",
+  "team": "Australian Elite Team",
+  "belt": "blue",
+  "division": "Adult / Female / Feather (125.00lb)",
+  "now_team": "Australian Elite Team",
+  "cid": "2782381",
+  "size": 18,
+  "fight": 32,
+  "mat": 13,
+  "when": "Thu 12/10 at 01:38 PM",
+  "vegas": "2026-12-10T13:38:00",
+  "aedt": "2026-12-11T08:38:00",
+  "opp": {
+   "name": "Miriam Elizabeth Macip-Cano",
+   "club": "Legion American Jiu-Jitsu"
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "Andrew J Pascoe-Carletti",
+  "team": "Australian Limitless Squad",
+  "belt": "blue",
+  "division": "Adult / Male / Medium Heavy (188.60lb)",
+  "now_team": "Australian Limitless Squad",
+  "cid": "2782357",
+  "size": 63,
+  "fight": 6,
+  "mat": 22,
+  "when": "Thu 12/10 at 10:10 AM",
+  "vegas": "2026-12-10T10:10:00",
+  "aedt": "2026-12-11T05:10:00",
+  "opp": {
+   "name": "Jacob Niezwaag",
+   "club": "SBG International (SBGI)"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Brent Stephen Gilmore",
+  "team": "Six Blades Jiu-Jitsu",
+  "belt": "purple",
+  "division": "Master 1 / Male / Ultra Heavy",
+  "now_team": "Six Blades Jiu-Jitsu",
+  "cid": "2782438",
+  "size": 10,
+  "fight": 43,
+  "mat": 12,
+  "when": "Thu 12/10 at 03:06 PM",
+  "vegas": "2026-12-10T15:06:00",
+  "aedt": "2026-12-11T10:06:00",
+  "opp": {
+   "name": "Joseph D Mokwa",
+   "club": "Mata Leão Jiu-Jitsu"
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "Rafael Miyashiro Semahim",
+  "team": "Chess Club Jiu-Jitsu",
+  "belt": "black",
+  "division": "Master 2 / Male / Medium Heavy (188.60lb)",
+  "now_team": "Chess Club Jiu-Jitsu",
+  "cid": "2782496",
+  "size": 25,
+  "fight": 3,
+  "mat": 12,
+  "when": "Fri 12/11 at 09:44 AM",
+  "vegas": "2026-12-11T09:44:00",
+  "aedt": "2026-12-12T04:44:00",
+  "opp": {
+   "name": "Michael Alan Wilkins",
+   "club": "Stout PGH - Team Renzo Gracie"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Denis Hudec",
+  "team": "Coringa Jiu-Jitsu",
+  "belt": "blue",
+  "division": "Adult / Male / Light (162.60lb)",
+  "now_team": "Coringa Jiu-Jitsu",
+  "cid": "2782349",
+  "size": 87,
+  "fight": 1,
+  "mat": 12,
+  "when": "Thu 12/10 at 09:30 AM",
+  "vegas": "2026-12-10T09:30:00",
+  "aedt": "2026-12-11T04:30:00",
+  "opp": {
+   "name": "Joel Dominick Sanchez",
+   "club": "Cleber Jiu-Jitsu Visalia"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Nadia Frankland",
+  "team": "Corvus Grappling Collective",
+  "belt": "black",
+  "division": "Adult / Female / Middle (147.00lb)",
+  "now_team": "Corvus Grappling Collective",
+  "cid": "2782392",
+  "size": 9,
+  "fight": 18,
+  "mat": 3,
+  "when": "Fri 12/11 at 02:14 PM",
+  "vegas": "2026-12-11T14:14:00",
+  "aedt": "2026-12-12T09:14:00",
+  "opp": {
+   "name": "Julia Maele",
+   "club": "OXY"
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "Ethan Michael John Cannon",
+  "team": "de Been 100% Jiu-Jitsu",
+  "belt": "black",
+  "division": "Adult / Male / Middle (175.60lb)",
+  "now_team": "de Been 100% Jiu-Jitsu",
+  "cid": "2782356",
+  "size": 26,
+  "fight": 19,
+  "mat": 4,
+  "when": "Fri 12/11 at 02:26 PM",
+  "vegas": "2026-12-11T14:26:00",
+  "aedt": "2026-12-12T09:26:00",
+  "opp": {
+   "name": "Leonardo Souza de Oliveira",
+   "club": "Six Blades Jiu-Jitsu"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Melissa Pamela Patrick",
+  "team": "de Been 100% Jiu-Jitsu",
+  "belt": "brown",
+  "division": "Adult / Female / Light (136.00lb)",
+  "now_team": "de Been 100% Jiu-Jitsu",
+  "cid": "2782387",
+  "size": 21,
+  "fight": 24,
+  "mat": 6,
+  "when": "Thu 12/10 at 01:20 PM",
+  "vegas": "2026-12-10T13:20:00",
+  "aedt": "2026-12-11T08:20:00",
+  "opp": {
+   "name": "Theopisti Pappa",
+   "club": "ZR Team Association"
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "Daniel James Budd",
+  "team": "Dominance",
+  "belt": "purple",
+  "division": "Juvenile 2 / Male / Middle (158.00lb)",
+  "now_team": "Dominance",
+  "cid": "2782312",
+  "size": 5,
+  "fight": 43,
+  "mat": 16,
+  "when": "Sat 12/12 at 03:30 PM",
+  "vegas": "2026-12-12T15:30:00",
+  "aedt": "2026-12-13T10:30:00",
+  "opp": {
+   "name": "Agam Katiel Ochman",
+   "club": "Nxtgen Jiu-Jitsu"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Renzo James Tuzon",
+  "team": "Dominance",
+  "belt": "blue",
+  "division": "Juvenile 2 / Male / Heavy (180.00lb)",
+  "now_team": "Dominance",
+  "cid": "2782315",
+  "size": 10,
+  "fight": 41,
+  "mat": 11,
+  "when": "Sat 12/12 at 03:06 PM",
+  "vegas": "2026-12-12T15:06:00",
+  "aedt": "2026-12-13T10:06:00",
+  "opp": {
+   "name": "Flavio Serafini Bertoni",
+   "club": "CheckMat"
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "Alexander Danh Duc Bui",
+  "team": "Dominance",
+  "belt": "purple",
+  "division": "Adult / Male / Medium Heavy (188.60lb)",
+  "now_team": "Dominance",
+  "cid": "2782358",
+  "size": 43,
+  "fight": 20,
+  "mat": 12,
+  "when": "Sat 12/12 at 12:21 PM",
+  "vegas": "2026-12-12T12:21:00",
+  "aedt": "2026-12-13T07:21:00",
+  "opp": {
+   "name": "Lars Victor Kaliel",
+   "club": "Carlson Gracie Team"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Angus Jeremy Tonkin",
+  "team": "Dominance",
+  "belt": "brown",
+  "division": "Adult / Male / Feather (149.00lb)",
+  "now_team": "Dominance",
+  "cid": "2782347",
+  "size": 36,
+  "fight": 14,
+  "mat": 2,
+  "when": "Thu 12/10 at 11:40 AM",
+  "vegas": "2026-12-10T11:40:00",
+  "aedt": "2026-12-11T06:40:00",
+  "opp": {
+   "name": "Gwendolin Taylor Roote",
+   "club": "CMJJ Headquarters"
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "Justin Robert Robertson",
+  "team": "Dominance",
+  "belt": "purple",
+  "division": "Adult / Male / Light (162.60lb)",
+  "now_team": "Dominance",
+  "cid": "2782350",
+  "size": 65,
+  "fight": 11,
+  "mat": 13,
+  "when": "Sat 12/12 at 11:00 AM",
+  "vegas": "2026-12-12T11:00:00",
+  "aedt": "2026-12-13T06:00:00",
+  "opp": {
+   "name": "Jorge Orlando Saenz Bustillos",
+   "club": "Tribu RT Team B"
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "Kade G Ryan",
+  "team": "Dominance",
+  "belt": "brown",
+  "division": "Adult / Male / Heavy (202.00lb)",
+  "now_team": "Dominance",
+  "cid": "2782363",
+  "size": 29,
+  "fight": 19,
+  "mat": 9,
+  "when": "Thu 12/10 at 12:30 PM",
+  "vegas": "2026-12-10T12:30:00",
+  "aedt": "2026-12-11T07:30:00",
+  "opp": {
+   "name": "Cameron Jake Coleman",
+   "club": "The Forge Brazilian Jiu-Jitsu"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Lincoln J. Hancock",
+  "team": "Dominance",
+  "belt": "black",
+  "division": "Master 3 / Male / Heavy (202.00lb)",
+  "now_team": "Dominance",
+  "cid": "2782568",
+  "size": 14,
+  "fight": 18,
+  "mat": 21,
+  "when": "Fri 12/11 at 11:29 AM",
+  "vegas": "2026-12-11T11:29:00",
+  "aedt": "2026-12-12T06:29:00",
+  "opp": {
+   "name": "Alexandre Henrique Moreno Moreira",
+   "club": "Nova União"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Magdalena Mayr",
+  "team": "Dominance",
+  "belt": "blue",
+  "division": "Master 1 / Female / Light (136.00lb)",
+  "now_team": "Dominance",
+  "cid": "2782453",
+  "size": 12,
+  "fight": 42,
+  "mat": 3,
+  "when": "Sat 12/12 at 02:17 PM",
+  "vegas": "2026-12-12T14:17:00",
+  "aedt": "2026-12-13T09:17:00",
+  "opp": {
+   "name": "Cynthia Reyes Bustamante V",
+   "club": "TWA"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Metin Kaan Unal",
+  "team": "Dominance",
+  "belt": "blue",
+  "division": "Adult / Male / Light Feather (136.00lb)",
+  "now_team": "Dominance",
+  "cid": "2782341",
+  "size": 45,
+  "fight": 20,
+  "mat": 21,
+  "when": "Thu 12/10 at 12:02 PM",
+  "vegas": "2026-12-10T12:02:00",
+  "aedt": "2026-12-11T07:02:00",
+  "opp": {
+   "src": "Winner",
+   "fight": 16,
+   "of": [
+    "Evan Matthew Moreno",
+    "Luis Guillermo Ruiz"
+   ]
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "Shantelle J Thompson",
+  "team": "Dominance",
+  "belt": "black",
+  "division": "Master 3 / Female / Super Heavy",
+  "now_team": "Dominance",
+  "cid": "2782608",
+  "size": 4,
+  "fight": 20,
+  "mat": 14,
+  "when": "Fri 12/11 at 11:43 AM",
+  "vegas": "2026-12-11T11:43:00",
+  "aedt": "2026-12-12T06:43:00",
+  "opp": {
+   "name": "Kimberly Ann Bowser",
+   "club": "EDJ School of Jiu-Jitsu"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Angus T. Puszka",
+  "team": "Dominance",
+  "belt": "blue",
+  "division": "Adult / Male / Heavy (202.00lb)",
+  "now_team": "Dominance",
+  "cid": "2782361",
+  "size": 44,
+  "fight": 26,
+  "mat": 19,
+  "when": "Thu 12/10 at 12:50 PM",
+  "vegas": "2026-12-10T12:50:00",
+  "aedt": "2026-12-11T07:50:00",
+  "opp": {
+   "name": "Nikola Timothy Zisi",
+   "club": "GF Team"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Edie Beatrice Broughton",
+  "team": "Draig",
+  "belt": "purple",
+  "division": "Adult / Female / Light (136.00lb)",
+  "now_team": "Draig",
+  "cid": "2782386",
+  "size": 23,
+  "fight": 21,
+  "mat": 19,
+  "when": "Sat 12/12 at 12:30 PM",
+  "vegas": "2026-12-12T12:30:00",
+  "aedt": "2026-12-13T07:30:00",
+  "opp": {
+   "name": "Alyssa Diane Michael",
+   "club": "10th Planet Jiu Jitsu"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Mark Azam Scott",
+  "team": "Draig",
+  "belt": "black",
+  "division": "Master 2 / Male / Feather (149.00lb)",
+  "now_team": "Draig",
+  "cid": "2782484",
+  "size": 22,
+  "fight": 2,
+  "mat": 17,
+  "when": "Fri 12/11 at 09:37 AM",
+  "vegas": "2026-12-11T09:37:00",
+  "aedt": "2026-12-12T04:37:00",
+  "opp": {
+   "name": "Jacob Robert Sandoval",
+   "club": "EMMASB"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Jake Francis O'driscoll",
+  "team": "EJJ Australia",
+  "belt": "black",
+  "division": "Master 1 / Male / Middle (175.60lb)",
+  "now_team": "EJJ Australia",
+  "cid": "2782424",
+  "size": 29,
+  "fight": 5,
+  "mat": 2,
+  "when": "Fri 12/11 at 10:02 AM",
+  "vegas": "2026-12-11T10:02:00",
+  "aedt": "2026-12-12T05:02:00",
+  "opp": {
+   "name": "Vitor Hugo de Carvalho Nadyer",
+   "club": "PPL Pacific Palisades Ludus"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Matilda May Reid",
+  "team": "EJJ Australia",
+  "belt": "blue",
+  "division": "Juvenile 2 / Female / Heavy (147.00lb)",
+  "now_team": "EJJ Australia",
+  "cid": "2782333",
+  "size": 5,
+  "fight": 43,
+  "mat": 15,
+  "when": "Sat 12/12 at 03:32 PM",
+  "vegas": "2026-12-12T15:32:00",
+  "aedt": "2026-12-13T10:32:00",
+  "opp": {
+   "name": "Eva Lilly Petrik",
+   "club": "Logos JJ"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Simon Gabriel Reyes",
+  "team": "EJJ Australia",
+  "belt": "black",
+  "division": "Master 2 / Male / Super Heavy (215.00lb)",
+  "now_team": "EJJ Australia",
+  "cid": "2782504",
+  "size": 20,
+  "fight": 2,
+  "mat": 19,
+  "when": "Fri 12/11 at 09:37 AM",
+  "vegas": "2026-12-11T09:37:00",
+  "aedt": "2026-12-12T04:37:00",
+  "opp": {
+   "name": "Dagoberto Trejo Jr",
+   "club": "Cascao Jiu-Jitsu"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Flynn Laurence May",
+  "team": "EJJ Australia",
+  "belt": "purple",
+  "division": "Adult / Male / Middle (175.60lb)",
+  "now_team": "EJJ Australia",
+  "cid": "2782354",
+  "size": 71,
+  "fight": 1,
+  "mat": 18,
+  "when": "Sat 12/12 at 09:30 AM",
+  "vegas": "2026-12-12T09:30:00",
+  "aedt": "2026-12-13T04:30:00",
+  "opp": {
+   "name": "Jorge Luiz F. Fernandes",
+   "club": "Athlas Training Team"
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "Iosha Jasmyn Clements",
+  "team": "Equipe Tsunami BJJ Australia",
+  "belt": "purple",
+  "division": "Adult / Female / Medium Heavy (158.00lb)",
+  "now_team": "Equipe Tsunami BJJ Australia",
+  "cid": "2782394",
+  "size": 16,
+  "fight": 33,
+  "mat": 17,
+  "when": "Sat 12/12 at 02:18 PM",
+  "vegas": "2026-12-12T14:18:00",
+  "aedt": "2026-12-13T09:18:00",
+  "opp": {
+   "name": "Angelica Inez Flores",
+   "club": "Rivaldo Junior BJJ"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Nicholas Robert Saunders",
+  "team": "Garage Jiu-Jitsu",
+  "belt": "brown",
+  "division": "Master 2 / Male / Heavy (202.00lb)",
+  "now_team": "Garage Jiu-Jitsu",
+  "cid": "2782499",
+  "size": 14,
+  "fight": 34,
+  "mat": 16,
+  "when": "Fri 12/11 at 01:27 PM",
+  "vegas": "2026-12-11T13:27:00",
+  "aedt": "2026-12-12T08:27:00",
+  "opp": {
+   "name": "Giovanny Francisco Mayer",
+   "club": "Alliance"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Maartin Froneman",
+  "team": "Garra Brazilian Jiu-Jitsu - Darra - Brisbane",
+  "belt": "black",
+  "division": "Master 1 / Male / Heavy (202.00lb)",
+  "now_team": "Garra Brazilian Jiu-Jitsu - Darra - Brisbane",
+  "cid": "2782432",
+  "size": 24,
+  "fight": 15,
+  "mat": 1,
+  "when": "Fri 12/11 at 11:22 AM",
+  "vegas": "2026-12-11T11:22:00",
+  "aedt": "2026-12-12T06:22:00",
+  "opp": {
+   "name": "Hygor Donati Beck",
+   "club": "Soul Fighters BJJ"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Aydon-Lee Colin Kim Ovseev",
+  "team": "Gracie Barra Australia",
+  "belt": "blue",
+  "division": "Juvenile 1 / Male / Ultra Heavy",
+  "now_team": "Gracie Barra",
+  "cid": "2782285",
+  "size": 7,
+  "fight": 36,
+  "mat": 21,
+  "when": "Sat 12/12 at 02:43 PM",
+  "vegas": "2026-12-12T14:43:00",
+  "aedt": "2026-12-13T09:43:00",
+  "opp": {
+   "name": "Ezekiel Venustiano Ramirez",
+   "club": "Selva BJJ"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Eric Fridlis",
+  "team": "Gracie Barra Bondi",
+  "belt": "blue",
+  "division": "Juvenile 2 / Male / Medium Heavy (169.00lb)",
+  "now_team": "Gracie Barra",
+  "cid": "2782313",
+  "size": 14,
+  "fight": 38,
+  "mat": 19,
+  "when": "Sat 12/12 at 03:01 PM",
+  "vegas": "2026-12-12T15:01:00",
+  "aedt": "2026-12-13T10:01:00",
+  "opp": {
+   "name": "Kayden Michael McCarty",
+   "club": "Gracie Fighter"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Scott Shoji Vincent Peisley",
+  "team": "Gracie Barra Newcastle City",
+  "belt": "purple",
+  "division": "Master 2 / Male / Feather (149.00lb)",
+  "now_team": "Gracie Barra",
+  "cid": "2782482",
+  "size": 13,
+  "fight": 37,
+  "mat": 1,
+  "when": "Thu 12/10 at 03:21 PM",
+  "vegas": "2026-12-10T15:21:00",
+  "aedt": "2026-12-11T10:21:00",
+  "opp": {
+   "name": "Hector Hugo Barragan Grajeda",
+   "club": "AEG"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Bodey Luke Burnham",
+  "team": "Gracie Elite Australia",
+  "belt": "brown",
+  "division": "Adult / Male / Light (162.60lb)",
+  "now_team": "Gracie Elite Australia",
+  "cid": "2782351",
+  "size": 41,
+  "fight": 3,
+  "mat": 1,
+  "when": "Thu 12/10 at 09:50 AM",
+  "vegas": "2026-12-10T09:50:00",
+  "aedt": "2026-12-11T04:50:00",
+  "opp": {
+   "name": "Matias Raul Jimenez",
+   "club": "Unity Jiu-jitsu"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Daniel Robert Orehek",
+  "team": "Grappling Education",
+  "belt": "black",
+  "division": "Master 2 / Male / Middle (175.60lb)",
+  "now_team": "Grappling Education",
+  "cid": "2782492",
+  "size": 23,
+  "fight": 3,
+  "mat": 16,
+  "when": "Fri 12/11 at 09:44 AM",
+  "vegas": "2026-12-11T09:44:00",
+  "aedt": "2026-12-12T04:44:00",
+  "opp": {
+   "name": "Rodrigo Romo Sanchez",
+   "club": "MX Flow Art"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Finn Patrick Canning",
+  "team": "Grappling Education",
+  "belt": "brown",
+  "division": "Adult / Male / Feather (149.00lb)",
+  "now_team": "Grappling Education",
+  "cid": "2782347",
+  "size": 36,
+  "fight": 11,
+  "mat": 4,
+  "when": "Thu 12/10 at 11:10 AM",
+  "vegas": "2026-12-10T11:10:00",
+  "aedt": "2026-12-11T06:10:00",
+  "opp": {
+   "name": "Noah Gumalo De-La-Calzada",
+   "club": "XCMMA"
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "Benjamin Mosses",
+  "team": "Grappling Education",
+  "belt": "brown",
+  "division": "Adult / Male / Middle (175.60lb)",
+  "now_team": "Grappling Education",
+  "cid": "2782355",
+  "size": 39,
+  "fight": 14,
+  "mat": 8,
+  "when": "Thu 12/10 at 11:40 AM",
+  "vegas": "2026-12-10T11:40:00",
+  "aedt": "2026-12-11T06:40:00",
+  "opp": {
+   "name": "Thomas Jack Strand",
+   "club": "Dynamix Fighting Sports"
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "Abdullah Magdi Deif",
+  "team": "Hometown JJ",
+  "belt": "blue",
+  "division": "Adult / Male / Light (162.60lb)",
+  "now_team": "Hometown JJ",
+  "cid": "2782349",
+  "size": 87,
+  "fight": 3,
+  "mat": 17,
+  "when": "Thu 12/10 at 09:46 AM",
+  "vegas": "2026-12-10T09:46:00",
+  "aedt": "2026-12-11T04:46:00",
+  "opp": {
+   "name": "Michael Alexander Rodriguez",
+   "club": "Gracie Fighter"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Muhammad El Kheir",
+  "team": "Hometown JJ",
+  "belt": "purple",
+  "division": "Adult / Male / Feather (149.00lb)",
+  "now_team": "Hometown JJ",
+  "cid": "2782346",
+  "size": 61,
+  "fight": 5,
+  "mat": 24,
+  "when": "Sat 12/12 at 10:06 AM",
+  "vegas": "2026-12-12T10:06:00",
+  "aedt": "2026-12-13T05:06:00",
+  "opp": {
+   "name": "Iker Abdeel Ariztia Cano",
+   "club": "Tribu RT"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Hamzah Abd'Allah Elhami",
+  "team": "Hometown JJ",
+  "belt": "blue",
+  "division": "Adult / Male / Light Feather (136.00lb)",
+  "now_team": "Hometown JJ",
+  "cid": "2782341",
+  "size": 45,
+  "fight": 18,
+  "mat": 22,
+  "when": "Thu 12/10 at 11:46 AM",
+  "vegas": "2026-12-10T11:46:00",
+  "aedt": "2026-12-11T06:46:00",
+  "opp": {
+   "name": "Seth Anthony Crawford Gosker",
+   "club": "ECJJA"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Victoria Eliana Gonzalez Palma",
+  "team": "Immersion Mixed Martial Arts",
+  "belt": "brown",
+  "division": "Master 1 / Female / Medium Heavy (158.00lb)",
+  "now_team": "Immersion Mixed Martial Arts",
+  "cid": "2782463",
+  "size": 4,
+  "fight": 26,
+  "mat": 19,
+  "when": "Fri 12/11 at 12:28 PM",
+  "vegas": "2026-12-11T12:28:00",
+  "aedt": "2026-12-12T07:28:00",
+  "opp": {
+   "name": "Maria Jose Garcia Favela",
+   "club": "Zenith BJJ"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Aaron Peter O Hare",
+  "team": "Mach One",
+  "belt": "brown",
+  "division": "Master 6 / Male / Heavy (202.00lb)",
+  "now_team": "Mach One",
+  "cid": "2782771",
+  "size": 2,
+  "fight": 54,
+  "mat": 16,
+  "when": "Fri 12/11 at 03:47 PM",
+  "vegas": "2026-12-11T15:47:00",
+  "aedt": "2026-12-12T10:47:00",
+  "opp": {
+   "name": "Michael C. Swift",
+   "club": "Team Shawn Hammonds"
+  },
+  "final": true,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Tegan Jayne Krarup",
+  "team": "One Purpose BJJ",
+  "belt": "black",
+  "division": "Master 3 / Female / Light (136.00lb)",
+  "now_team": "One Purpose BJJ",
+  "cid": "2782592",
+  "size": 6,
+  "fight": 18,
+  "mat": 24,
+  "when": "Fri 12/11 at 11:29 AM",
+  "vegas": "2026-12-11T11:29:00",
+  "aedt": "2026-12-12T06:29:00",
+  "opp": {
+   "name": "Tamar Betancourt Rodriguez",
+   "club": "Gracie Barra"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Thiago Munoz Ortiz",
+  "team": "Ortiz Martial Arts Academy",
+  "belt": "black",
+  "division": "Adult / Male / Light (162.60lb)",
+  "now_team": "Ortiz Martial Arts Academy",
+  "cid": "2782352",
+  "size": 27,
+  "fight": 13,
+  "mat": 5,
+  "when": "Fri 12/11 at 01:14 PM",
+  "vegas": "2026-12-11T13:14:00",
+  "aedt": "2026-12-12T08:14:00",
+  "opp": {
+   "name": "Rodrigo Gabriel Silva Mariani",
+   "club": "CheckMat"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Michael Paul Galea",
+  "team": "Randwick Alavanca Jiu-Jitsu Academy",
+  "belt": "blue",
+  "division": "Adult / Male / Light Feather (136.00lb)",
+  "now_team": "Randwick Alavanca Jiu-Jitsu Academy",
+  "cid": "2782341",
+  "size": 45,
+  "fight": 19,
+  "mat": 21,
+  "when": "Thu 12/10 at 11:54 AM",
+  "vegas": "2026-12-10T11:54:00",
+  "aedt": "2026-12-11T06:54:00",
+  "opp": {
+   "name": "David Benjamin Montalvo Jr.",
+   "club": "Inspirit Jiu-Jitsu Academy"
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "Karim Amgad A. Y. Karass",
+  "team": "Roger Gracie West Bristol",
+  "belt": "blue",
+  "division": "Adult / Male / Super Heavy (215.00lb)",
+  "now_team": "Roger Gracie Academy",
+  "cid": "2782365",
+  "size": 25,
+  "fight": 9,
+  "mat": 24,
+  "when": "Thu 12/10 at 10:34 AM",
+  "vegas": "2026-12-10T10:34:00",
+  "aedt": "2026-12-11T05:34:00",
+  "opp": {
+   "name": "Joseph Alex Miles",
+   "club": "Kingslayer BJJ"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Ron Madelo Gudilos",
+  "team": "Secret Kumite in the Woods",
+  "belt": "brown",
+  "division": "Master 2 / Male / Light Feather (136.00lb)",
+  "now_team": "Secret Kumite in the Woods",
+  "cid": "2782479",
+  "size": 5,
+  "fight": 32,
+  "mat": 21,
+  "when": "Fri 12/11 at 01:13 PM",
+  "vegas": "2026-12-11T13:13:00",
+  "aedt": "2026-12-12T08:13:00",
+  "opp": {
+   "name": "Kyle Nicholas Kolod",
+   "club": "10th Planet Jiu Jitsu"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Harrison Keith Everett",
+  "team": "Secret Kumite in the Woods",
+  "belt": "purple",
+  "division": "Adult / Male / Super Heavy (215.00lb)",
+  "now_team": "Secret Kumite in the Woods",
+  "cid": "2782366",
+  "size": 19,
+  "fight": 9,
+  "mat": 20,
+  "when": "Sat 12/12 at 10:42 AM",
+  "vegas": "2026-12-12T10:42:00",
+  "aedt": "2026-12-13T05:42:00",
+  "opp": {
+   "name": "Edwin Flores",
+   "club": "Sabha Jiu-Jitsu"
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "Mia Hope Balos",
+  "team": "Secret Kumite in the Woods",
+  "belt": "blue",
+  "division": "Juvenile 1 / Female / Heavy (147.00lb)",
+  "now_team": "Secret Kumite in the Woods",
+  "cid": "2782299",
+  "size": 5,
+  "fight": 36,
+  "mat": 16,
+  "when": "Sat 12/12 at 02:41 PM",
+  "vegas": "2026-12-12T14:41:00",
+  "aedt": "2026-12-13T09:41:00",
+  "opp": {
+   "name": "Rosalee Joyce Werrett",
+   "club": "Aspire To Inspire"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Mikhail Hoffman",
+  "team": "Siraj Complete Australia",
+  "belt": "blue",
+  "division": "Juvenile 2 / Male / Heavy (180.00lb)",
+  "now_team": "Siraj Complete Australia",
+  "cid": "2782315",
+  "size": 10,
+  "fight": 35,
+  "mat": 11,
+  "when": "Sat 12/12 at 02:24 PM",
+  "vegas": "2026-12-12T14:24:00",
+  "aedt": "2026-12-13T09:24:00",
+  "opp": {
+   "name": "Bryce Cash Kosanke",
+   "club": "Águila Jiu-Jitsu"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Shamil N. Nassibli",
+  "team": "Siraj Complete Australia",
+  "belt": "blue",
+  "division": "Adult / Male / Medium Heavy (188.60lb)",
+  "now_team": "Siraj Complete Australia",
+  "cid": "2782357",
+  "size": 63,
+  "fight": 1,
+  "mat": 21,
+  "when": "Thu 12/10 at 09:30 AM",
+  "vegas": "2026-12-10T09:30:00",
+  "aedt": "2026-12-11T04:30:00",
+  "opp": {
+   "name": "Wennds Gibbs Myrtil",
+   "club": "Zenith BJJ"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Elise Maree Docherty",
+  "team": "Six Blades Jiu-Jitsu",
+  "belt": "purple",
+  "division": "Adult / Female / Heavy (169.00lb)",
+  "now_team": "Six Blades Jiu-Jitsu",
+  "cid": "2782398",
+  "size": 9,
+  "fight": 31,
+  "mat": 14,
+  "when": "Sat 12/12 at 02:00 PM",
+  "vegas": "2026-12-12T14:00:00",
+  "aedt": "2026-12-13T09:00:00",
+  "opp": {
+   "name": "Natasha Dillon",
+   "club": "Rysk Brazilian Jiu-Jitsu"
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "Luke Francis Docherty",
+  "team": "Six Blades Jiu-Jitsu",
+  "belt": "black",
+  "division": "Master 3 / Male / Super Heavy (215.00lb)",
+  "now_team": "Six Blades Jiu-Jitsu",
+  "cid": "2782572",
+  "size": 22,
+  "fight": 16,
+  "mat": 20,
+  "when": "Fri 12/11 at 11:15 AM",
+  "vegas": "2026-12-11T11:15:00",
+  "aedt": "2026-12-12T06:15:00",
+  "opp": {
+   "name": "Nicholas John Ingenito",
+   "club": "SAS Team"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Piia Tellervo Iivonen",
+  "team": "SJJA Jiu-Jitsu Academy",
+  "belt": "black",
+  "division": "Master 4 / Female / Feather (125.00lb)",
+  "now_team": "SJJA Jiu-Jitsu Academy",
+  "cid": "2782656",
+  "size": 5,
+  "fight": 20,
+  "mat": 2,
+  "when": "Sat 12/12 at 11:43 AM",
+  "vegas": "2026-12-12T11:43:00",
+  "aedt": "2026-12-13T06:43:00",
+  "opp": {
+   "src": "Winner",
+   "fight": 16,
+   "of": [
+    "Katherine E. Acevedo",
+    "Amy Mai Alonso"
+   ]
+  },
+  "final": false,
+  "nmatches": 2
+ },
+ {
+  "athlete": "Sean Khale Generoso Juatan",
+  "team": "TCL Fortitude JJ Australia",
+  "belt": "blue",
+  "division": "Juvenile 1 / Male / Rooster (103.00lb)",
+  "now_team": "TCL Fortitude JJ Australia",
+  "cid": "2782269",
+  "size": 3,
+  "fight": 32,
+  "mat": 22,
+  "when": "Sat 12/12 at 02:09 PM",
+  "vegas": "2026-12-12T14:09:00",
+  "aedt": "2026-12-13T09:09:00",
+  "opp": {
+   "name": "Samuel Michael David Stein",
+   "club": "Soul Fighters BJJ"
+  },
+  "final": false,
+  "nmatches": 1
+ },
+ {
+  "athlete": "Taylor Douglas",
+  "team": "Will/Machado",
+  "belt": "purple",
+  "division": "Master 2 / Male / Middle (175.60lb)",
+  "now_team": "Will/Machado",
+  "cid": "2782490",
+  "size": 19,
+  "fight": 33,
+  "mat": 5,
+  "when": "Thu 12/10 at 02:41 PM",
+  "vegas": "2026-12-10T14:41:00",
+  "aedt": "2026-12-11T09:41:00",
+  "opp": {
+   "name": "Eric Mathew Foster-Moore",
+   "club": "Elevated Academy Of Martial Arts"
+  },
+  "final": false,
+  "nmatches": 2
+ }
+]
