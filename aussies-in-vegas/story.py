@@ -67,7 +67,7 @@ tally = ' · '.join(t for t in [f'{ng} gold' if ng else '', f'{nsv} silver' if n
 S.append(f'<section class="slide story" style="background-image:url(art/sground-all.png)"><div class="mark2">No-Gi Worlds 2026 · Las Vegas</div>'
          f'<div class="ring" style="width:1010px; height:1010px; top:900px"></div>'
          f'<div class="panel" style="top:330px; width:860px; padding:30px 24px 30px">{emblem(116)}'
-         f'<div class="nm" style="font-size:84px; margin-top:16px">Aussie medals</div>'
+         f'<div class="nm" style="font-size:84px; margin-top:16px">Day 1 Aussie medals</div>'
          f'<div class="gymb" style="font-size:34px; margin-top:8px">{len(R)} medals · {tally}</div>{rows}</div>'
          f'<div class="foot" style="bottom:352px">Unofficial · not affiliated with IBJJF · <b>ausbjjrankings.com</b></div></section>')
 io.open(os.path.join(HERE, 'story.html'), 'w', encoding='utf-8').write(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{"".join(S)}</body></html>')
