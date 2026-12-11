@@ -52,5 +52,23 @@ for i, n in enumerate(order, 1):
              f'<div class="nm">{e(x["name"].split(" ", 1)[0])}<br>{e(x["name"].split(" ", 1)[1])}</div>'
              f'<div class="gymb">{e(head)} · {x["belt"]} belt</div><div class="s" style="font:600 32px/1.3 \'Barlow Condensed\'; letter-spacing:.1em; text-transform:uppercase; color:#cfd8f5; margin-top:8px">{e(x["gym"])}</div>{rows}</div>'
              f'<div class="foot">Unofficial · not affiliated with IBJJF<br><b>ausbjjrankings.com</b></div></section>')
+# combined story: every medal on one image
+G['ground'](777).save(os.path.join(HERE, 'art', 'sground-all.png'))
+rows = ''; COL = {'gold': '#ffcf00', 'silver': '#d9dde6', 'bronze': '#d98a4a'}
+for n in order:
+    x = BY[n]; ms = sorted(people[n], key=lambda r: ORDER.index(r['medal']))
+    chips = ''.join(f'<div style="display:inline-flex; align-items:center; gap:10px; margin:8px 26px 0 0"><span style="flex:none; width:26px; height:26px; border-radius:50%; background:{COL[r["medal"]]}; border:3px solid #fff"></span>'
+                    f'<span style="font:700 32px/1 \'Barlow Condensed\'; letter-spacing:.03em; color:{COL[r["medal"]]}; text-transform:uppercase">{r["medal"]}</span>'
+                    f'<span style="font:600 32px/1 \'Barlow Condensed\'; letter-spacing:.03em; color:#fff">{e(dv(r["division"]))}</span></div>' for r in ms)
+    rows += (f'<div class="md" style="display:block; margin:14px 30px 0; padding-top:14px"><div class="d" style="font-size:52px">{e(x["name"])}</div>'
+             f'<div class="s" style="font-size:27px; margin-top:4px; text-transform:uppercase; letter-spacing:.08em">{x["belt"]} belt · {e(x["gym"])}</div>{chips}</div>')
+ng = sum(r['medal'] == 'gold' for r in R); nb = sum(r['medal'] == 'bronze' for r in R); nsv = len(R) - ng - nb
+tally = ' · '.join(t for t in [f'{ng} gold' if ng else '', f'{nsv} silver' if nsv else '', f'{nb} bronze' if nb else ''] if t)
+S.append(f'<section class="slide story" style="background-image:url(art/sground-all.png)"><div class="mark2">No-Gi Worlds 2026 · Las Vegas</div>'
+         f'<div class="ring" style="width:1010px; height:1010px; top:900px"></div>'
+         f'<div class="panel" style="top:330px; width:860px; padding:30px 24px 30px">{emblem(116)}'
+         f'<div class="nm" style="font-size:84px; margin-top:16px">Aussie medals</div>'
+         f'<div class="gymb" style="font-size:34px; margin-top:8px">{len(R)} medals · {tally}</div>{rows}</div>'
+         f'<div class="foot" style="bottom:352px">Unofficial · not affiliated with IBJJF · <b>ausbjjrankings.com</b></div></section>')
 io.open(os.path.join(HERE, 'story.html'), 'w', encoding='utf-8').write(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{"".join(S)}</body></html>')
 print('stories', len(S), order)
