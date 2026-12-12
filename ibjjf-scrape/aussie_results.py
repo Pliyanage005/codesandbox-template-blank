@@ -26,7 +26,9 @@ for cid, c in d.items():
         w = sum(1 for m in ms for k in m['comps'] if k['name'] == n and not k['loser']); l = len(ms) - w
         last = ms[-1] if ms else None
         lost_to = next((k['name'] for k in last['comps'] if k['name'] != n), None) if last and l else None
-        out.append(dict(name=n, belt=A[n]['belt'], division=c['card'], w=w, l=l, medal=medal.get(n), lost_to=lost_to, upcoming=pend[0]['when'] if pend and not l else None))
+        out.append(dict(name=n, belt=A[n]['belt'], division=c['card'], w=w, l=l, medal=medal.get(n), lost_to=lost_to, upcoming=pend[0]['when'] if pend and not l else None,
+                        day=(last['when'].split()[0] if last else None),
+                        next=(dict(when=pend[0]['when'], final=pend[0]['final'], mat=pend[0]['mat'], opp=next((k['name'] for k in pend[0]['comps'] if k['name'] != n), None)) if pend and not l else None)))
 json.dump(out, open(os.path.join(HERE, 'aussie_results.json'), 'w'), indent=1, ensure_ascii=False)
 for r in sorted(out, key=lambda r: ({'gold': 0, 'silver': 1, 'bronze': 2}.get(r['medal'], 3), -r['w'], r['name'])):
     if r['w'] + r['l']: print(f"{r['medal'] or '-':6} | {r['name']} | {r['division']} | {r['w']}-{r['l']} | lost to {r['lost_to']}")

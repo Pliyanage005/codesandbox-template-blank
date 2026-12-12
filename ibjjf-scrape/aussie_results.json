@@ -7,7 +7,14 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 02:09 PM"
+  "upcoming": "Sat 12/12 at 02:09 PM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 02:09 PM",
+   "final": false,
+   "mat": 22,
+   "opp": "Samuel Michael David Stein"
+  }
  },
  {
   "name": "Aydon-Lee Colin Kim Ovseev",
@@ -17,7 +24,14 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 02:43 PM"
+  "upcoming": "Sat 12/12 at 02:43 PM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 02:43 PM",
+   "final": false,
+   "mat": 21,
+   "opp": "Ezekiel Venustiano Ramirez"
+  }
  },
  {
   "name": "Mia Hope Balos",
@@ -27,7 +41,14 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 02:41 PM"
+  "upcoming": "Sat 12/12 at 02:41 PM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 02:41 PM",
+   "final": false,
+   "mat": 16,
+   "opp": "Rosalee Joyce Werrett"
+  }
  },
  {
   "name": "Daniel James Budd",
@@ -37,7 +58,14 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 03:30 PM"
+  "upcoming": "Sat 12/12 at 03:30 PM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 03:30 PM",
+   "final": false,
+   "mat": 16,
+   "opp": "Agam Katiel Ochman"
+  }
  },
  {
   "name": "Eric Fridlis",
@@ -47,7 +75,14 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 03:01 PM"
+  "upcoming": "Sat 12/12 at 03:01 PM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 03:01 PM",
+   "final": false,
+   "mat": 19,
+   "opp": "Kayden Michael McCarty"
+  }
  },
  {
   "name": "Renzo James Tuzon",
@@ -57,7 +92,14 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 03:06 PM"
+  "upcoming": "Sat 12/12 at 03:06 PM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 03:06 PM",
+   "final": false,
+   "mat": 11,
+   "opp": "Flavio Serafini Bertoni"
+  }
  },
  {
   "name": "Mikhail Hoffman",
@@ -67,7 +109,14 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 02:24 PM"
+  "upcoming": "Sat 12/12 at 02:24 PM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 02:24 PM",
+   "final": false,
+   "mat": 11,
+   "opp": "Bryce Cash Kosanke"
+  }
  },
  {
   "name": "Matilda May Reid",
@@ -77,7 +126,14 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 03:32 PM"
+  "upcoming": "Sat 12/12 at 03:32 PM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 03:32 PM",
+   "final": false,
+   "mat": 15,
+   "opp": "Eva Lilly Petrik"
+  }
  },
  {
   "name": "Spencer Jaspa Quayle",
@@ -87,7 +143,9 @@
   "l": 0,
   "medal": "gold",
   "lost_to": null,
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Metin Kaan Unal",
@@ -97,7 +155,9 @@
   "l": 1,
   "medal": null,
   "lost_to": "Luis Alejandro Zavala Lopez",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Hamzah Abd'Allah Elhami",
@@ -107,7 +167,9 @@
   "l": 1,
   "medal": null,
   "lost_to": "Arian Anthony Prado",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Michael Paul Galea",
@@ -117,7 +179,9 @@
   "l": 1,
   "medal": null,
   "lost_to": "David Richard Ribeiro da Silva",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Kai Grossman",
@@ -127,7 +191,9 @@
   "l": 1,
   "medal": null,
   "lost_to": "Jackson Patrick Hannah",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Muhammad El Kheir",
@@ -137,7 +203,14 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 10:06 AM"
+  "upcoming": "Sat 12/12 at 10:06 AM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 10:06 AM",
+   "final": false,
+   "mat": 24,
+   "opp": "Iker Abdeel Ariztia Cano"
+  }
  },
  {
   "name": "Angus Jeremy Tonkin",
@@ -147,7 +220,9 @@
   "l": 1,
   "medal": null,
   "lost_to": "Fernando Fábio da Silva Paiva",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Finn Patrick Canning",
@@ -157,7 +232,9 @@
   "l": 1,
   "medal": null,
   "lost_to": "Ian Thorsten Morken",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Christopher James Henderson",
@@ -167,7 +244,9 @@
   "l": 1,
   "medal": null,
   "lost_to": "Alex Rodriguez",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Denis Hudec",
@@ -177,7 +256,9 @@
   "l": 1,
   "medal": null,
   "lost_to": "Gavin Tait Schrenker",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Abdullah Magdi Deif",
@@ -187,7 +268,9 @@
   "l": 1,
   "medal": null,
   "lost_to": "Hunter Lykke Males",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Justin Robert Robertson",
@@ -197,7 +280,14 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 11:00 AM"
+  "upcoming": "Sat 12/12 at 11:00 AM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 11:00 AM",
+   "final": false,
+   "mat": 13,
+   "opp": "Jorge Orlando Saenz Bustillos"
+  }
  },
  {
   "name": "Bodey Luke Burnham",
@@ -207,17 +297,21 @@
   "l": 1,
   "medal": null,
   "lost_to": "Matias Raul Jimenez",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Thiago Munoz Ortiz",
   "belt": "black",
   "division": "Adult BLACK Light",
-  "w": 0,
-  "l": 0,
+  "w": 2,
+  "l": 1,
   "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 01:30 PM"
+  "lost_to": "Natan Slawomir Sap",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Flynn Laurence May",
@@ -227,7 +321,14 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 09:30 AM"
+  "upcoming": "Sat 12/12 at 09:30 AM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 09:30 AM",
+   "final": false,
+   "mat": 18,
+   "opp": "Jorge Luiz F. Fernandes"
+  }
  },
  {
   "name": "Nicholas Christopher Bilton",
@@ -237,7 +338,9 @@
   "l": 1,
   "medal": null,
   "lost_to": "Jackson C. Glass",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Benjamin Mosses",
@@ -247,17 +350,21 @@
   "l": 1,
   "medal": null,
   "lost_to": "Thomas Jack Strand",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Ethan Michael John Cannon",
   "belt": "black",
   "division": "Adult BLACK Middle",
   "w": 0,
-  "l": 0,
+  "l": 1,
   "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 02:30 PM"
+  "lost_to": "Leonardo Souza de Oliveira",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Andrew J Pascoe-Carletti",
@@ -267,7 +374,9 @@
   "l": 1,
   "medal": null,
   "lost_to": "Jacob Niezwaag",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Shamil N. Nassibli",
@@ -277,7 +386,9 @@
   "l": 1,
   "medal": "bronze",
   "lost_to": "Rayan Benjelloun",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Alexander Danh Duc Bui",
@@ -287,7 +398,14 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 12:21 PM"
+  "upcoming": "Sat 12/12 at 12:21 PM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 12:21 PM",
+   "final": false,
+   "mat": 12,
+   "opp": "Lars Victor Kaliel"
+  }
  },
  {
   "name": "Kaan Sabri Husmek",
@@ -297,17 +415,21 @@
   "l": 1,
   "medal": null,
   "lost_to": "Beauchamp F Keeve",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Devon Chad Coetzee",
   "belt": "black",
   "division": "Adult BLACK Medium Heavy",
   "w": 0,
-  "l": 0,
+  "l": 1,
   "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 03:06 PM"
+  "lost_to": "Logan Walker Smith",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Angus T. Puszka",
@@ -317,7 +439,9 @@
   "l": 1,
   "medal": null,
   "lost_to": "Luke Cecil Rowe",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Zakariah Angelevski",
@@ -327,7 +451,9 @@
   "l": 1,
   "medal": null,
   "lost_to": "Kade G Ryan",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Kade G Ryan",
@@ -337,7 +463,9 @@
   "l": 1,
   "medal": null,
   "lost_to": "Oliver Barkved-Panczel",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Karim Amgad A. Y. Karass",
@@ -347,7 +475,9 @@
   "l": 1,
   "medal": null,
   "lost_to": "Nikolas Andrew Stemmet",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Nemanja Bubnjevic",
@@ -357,7 +487,14 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 10:42 AM"
+  "upcoming": "Sat 12/12 at 10:42 AM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 10:42 AM",
+   "final": false,
+   "mat": 19,
+   "opp": "Lavar James Mitchell-Bibbs"
+  }
  },
  {
   "name": "Harrison Keith Everett",
@@ -367,7 +504,14 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 10:42 AM"
+  "upcoming": "Sat 12/12 at 10:42 AM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 10:42 AM",
+   "final": false,
+   "mat": 20,
+   "opp": "Edwin Flores"
+  }
  },
  {
   "name": "Ceyda Esra Geldikaya",
@@ -377,7 +521,9 @@
   "l": 1,
   "medal": null,
   "lost_to": "Miriam Elizabeth Macip-Cano",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Mischa Frankland",
@@ -387,7 +533,9 @@
   "l": 1,
   "medal": null,
   "lost_to": "Lily Nevaeh Barroso",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Edie Beatrice Broughton",
@@ -397,7 +545,14 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 12:30 PM"
+  "upcoming": "Sat 12/12 at 12:30 PM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 12:30 PM",
+   "final": false,
+   "mat": 19,
+   "opp": "Alyssa Diane Michael"
+  }
  },
  {
   "name": "Sirena Alexis Allen-de Guzman",
@@ -407,7 +562,9 @@
   "l": 1,
   "medal": null,
   "lost_to": "Pairin Pamela Sullivan",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Melissa Pamela Patrick",
@@ -417,7 +574,9 @@
   "l": 1,
   "medal": null,
   "lost_to": "Theopisti Pappa",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Alyson Murielle Cholez",
@@ -427,7 +586,14 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 02:09 PM"
+  "upcoming": "Sat 12/12 at 02:09 PM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 02:09 PM",
+   "final": false,
+   "mat": 19,
+   "opp": "Grace Un Hae Lim"
+  }
  },
  {
   "name": "India Bree Risby",
@@ -437,27 +603,38 @@
   "l": 1,
   "medal": "bronze",
   "lost_to": "Natalia Colaço Maguerroski",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Amy Prewett",
   "belt": "black",
   "division": "Adult BLACK Middle",
   "w": 0,
-  "l": 0,
+  "l": 1,
   "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 01:54 PM"
+  "lost_to": "Larissa Manuelle Oliveira dos Santos",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Nadia Frankland",
   "belt": "black",
   "division": "Adult BLACK Middle",
-  "w": 0,
+  "w": 2,
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Fri 12/11 at 02:18 PM"
+  "upcoming": "Sat 12/12 at 12:06 PM",
+  "day": "Fri",
+  "next": {
+   "when": "Sat 12/12 at 12:06 PM",
+   "final": true,
+   "mat": 5,
+   "opp": "Elisabeth Ann Clay"
+  }
  },
  {
   "name": "Iosha Jasmyn Clements",
@@ -467,7 +644,14 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 02:18 PM"
+  "upcoming": "Sat 12/12 at 02:18 PM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 02:18 PM",
+   "final": false,
+   "mat": 17,
+   "opp": "Angelica Inez Flores"
+  }
  },
  {
   "name": "Elise Maree Docherty",
@@ -477,37 +661,50 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 02:00 PM"
+  "upcoming": "Sat 12/12 at 02:00 PM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 02:00 PM",
+   "final": false,
+   "mat": 14,
+   "opp": "Natasha Dillon"
+  }
  },
  {
   "name": "Aaron Thomas Maher",
   "belt": "black",
   "division": "Master 1 BLACK Feather",
   "w": 0,
-  "l": 0,
+  "l": 1,
   "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 12:02 PM"
+  "lost_to": "Benjamin David Eddy",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Jake Francis O'driscoll",
   "belt": "black",
   "division": "Master 1 BLACK Middle",
-  "w": 0,
-  "l": 0,
+  "w": 1,
+  "l": 1,
   "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 10:02 AM"
+  "lost_to": "Kimo Labao Lizama",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Maartin Froneman",
   "belt": "black",
   "division": "Master 1 BLACK Heavy",
-  "w": 0,
-  "l": 0,
+  "w": 1,
+  "l": 1,
   "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 11:22 AM"
+  "lost_to": "Joalisson Deivyde Gomes de Lima",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Jed J. Ritchie",
@@ -517,7 +714,14 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 01:42 PM"
+  "upcoming": "Sat 12/12 at 01:42 PM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 01:42 PM",
+   "final": false,
+   "mat": 1,
+   "opp": "Ali Hussein Srour"
+  }
  },
  {
   "name": "Brent Stephen Gilmore",
@@ -527,7 +731,9 @@
   "l": 1,
   "medal": null,
   "lost_to": "Joseph D Mokwa",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Magdalena Mayr",
@@ -537,27 +743,38 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 02:17 PM"
+  "upcoming": "Sat 12/12 at 02:17 PM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 02:17 PM",
+   "final": false,
+   "mat": 3,
+   "opp": "Cynthia Reyes Bustamante V"
+  }
  },
  {
   "name": "Victoria Eliana Gonzalez Palma",
   "belt": "brown",
   "division": "Master 1 BROWN Medium Heavy",
   "w": 0,
-  "l": 0,
-  "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 12:28 PM"
+  "l": 1,
+  "medal": "bronze",
+  "lost_to": "Maria Jose Garcia Favela",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Ron Madelo Gudilos",
   "belt": "brown",
   "division": "Master 2 BROWN Light Feather",
   "w": 0,
-  "l": 0,
+  "l": 1,
   "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 01:13 PM"
+  "lost_to": "Kyle Nicholas Kolod",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Scott Shoji Vincent Peisley",
@@ -567,17 +784,21 @@
   "l": 1,
   "medal": "bronze",
   "lost_to": "Oleg Kudzaev",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Mark Azam Scott",
   "belt": "black",
   "division": "Master 2 BLACK Feather",
   "w": 0,
-  "l": 0,
+  "l": 1,
   "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 09:37 AM"
+  "lost_to": "Jacob Robert Sandoval",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Taylor Douglas",
@@ -587,97 +808,117 @@
   "l": 1,
   "medal": null,
   "lost_to": "Austin Jeffrey Cordova",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Christopher Addison-Collis",
   "belt": "black",
   "division": "Master 2 BLACK Middle",
   "w": 0,
-  "l": 0,
+  "l": 1,
   "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 09:51 AM"
+  "lost_to": "Caleb Alim Khan",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Daniel Robert Orehek",
   "belt": "black",
   "division": "Master 2 BLACK Middle",
-  "w": 0,
-  "l": 0,
+  "w": 1,
+  "l": 1,
   "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 09:44 AM"
+  "lost_to": "Lucas Costa Barros",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Rafael Miyashiro Semahim",
   "belt": "black",
   "division": "Master 2 BLACK Medium Heavy",
   "w": 0,
-  "l": 0,
+  "l": 1,
   "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 09:44 AM"
+  "lost_to": "Michael Alan Wilkins",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Nicholas Robert Saunders",
   "belt": "brown",
   "division": "Master 2 BROWN Heavy",
-  "w": 0,
-  "l": 0,
+  "w": 1,
+  "l": 1,
   "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 01:27 PM"
+  "lost_to": "Trevor Charles Humphries",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Simon Gabriel Reyes",
   "belt": "black",
   "division": "Master 2 BLACK Super Heavy",
-  "w": 0,
-  "l": 0,
+  "w": 1,
+  "l": 1,
   "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 09:37 AM"
+  "lost_to": "Javier Evasco Mirelez",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Marcos Paulo Xavier Souza",
   "belt": "brown",
   "division": "Master 3 BROWN Medium Heavy",
-  "w": 0,
-  "l": 0,
-  "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 01:45 PM"
+  "w": 2,
+  "l": 1,
+  "medal": "bronze",
+  "lost_to": "Adair Jesus Roberto-Garcia",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Daniel Mark Johns",
   "belt": "black",
   "division": "Master 3 BLACK Medium Heavy",
-  "w": 0,
-  "l": 0,
+  "w": 1,
+  "l": 1,
   "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 10:26 AM"
+  "lost_to": "Armando Rodriguez Perez Jr.",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Lincoln J. Hancock",
   "belt": "black",
   "division": "Master 3 BLACK Heavy",
   "w": 0,
-  "l": 0,
+  "l": 1,
   "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 11:29 AM"
+  "lost_to": "Alexandre Henrique Moreno Moreira",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Luke Francis Docherty",
   "belt": "black",
   "division": "Master 3 BLACK Super Heavy",
-  "w": 0,
-  "l": 0,
+  "w": 1,
+  "l": 1,
   "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 11:15 AM"
+  "lost_to": "Rafael Natal Diniz Franca",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Rebecca Jade Johns",
@@ -687,27 +928,33 @@
   "l": 1,
   "medal": "bronze",
   "lost_to": "Jenna Lyn St Clair",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Tegan Jayne Krarup",
   "belt": "black",
   "division": "Master 3 BLACK Light",
-  "w": 0,
-  "l": 0,
-  "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 11:29 AM"
+  "w": 1,
+  "l": 1,
+  "medal": "bronze",
+  "lost_to": "Julianne Marie Smith",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Shantelle J Thompson",
   "belt": "black",
   "division": "Master 3 BLACK Super Heavy",
-  "w": 0,
-  "l": 0,
-  "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 11:43 AM"
+  "w": 1,
+  "l": 1,
+  "medal": "silver",
+  "lost_to": "Nina Therese Cutro-Kelly",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Piia Tellervo Iivonen",
@@ -717,27 +964,55 @@
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 11:43 AM"
+  "upcoming": "Sat 12/12 at 11:43 AM",
+  "day": null,
+  "next": {
+   "when": "Sat 12/12 at 11:43 AM",
+   "final": false,
+   "mat": 2,
+   "opp": null
+  }
  },
  {
   "name": "Aaron Peter O Hare",
   "belt": "brown",
   "division": "Master 6 BROWN Heavy",
   "w": 0,
-  "l": 0,
-  "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 03:47 PM"
+  "l": 1,
+  "medal": "silver",
+  "lost_to": "Michael C. Swift",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Nadia Frankland",
   "belt": "black",
   "division": "Adult BLACK Open Class",
-  "w": 0,
+  "w": 1,
+  "l": 1,
+  "medal": null,
+  "lost_to": "Martyna Kapuscinska",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
+ },
+ {
+  "name": "Shantelle J Thompson",
+  "belt": "black",
+  "division": "Master 3 BLACK Open Class",
+  "w": 2,
   "l": 0,
   "medal": null,
   "lost_to": null,
-  "upcoming": "Fri 12/11 at 10:06 AM"
+  "upcoming": "Fri 12/11 at 05:02 PM",
+  "day": "Fri",
+  "next": {
+   "when": "Fri 12/11 at 05:02 PM",
+   "final": false,
+   "mat": 18,
+   "opp": "Julianne Marie Smith"
+  }
  },
  {
   "name": "Shamil N. Nassibli",
@@ -747,7 +1022,9 @@
   "l": 1,
   "medal": "bronze",
   "lost_to": "Aletor Alexander Adoghe",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "India Bree Risby",
@@ -757,7 +1034,26 @@
   "l": 0,
   "medal": "gold",
   "lost_to": null,
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
+ },
+ {
+  "name": "Victoria Eliana Gonzalez Palma",
+  "belt": "brown",
+  "division": "Master 1 BROWN Open Class",
+  "w": 0,
+  "l": 0,
+  "medal": null,
+  "lost_to": null,
+  "upcoming": "Fri 12/11 at 05:02 PM",
+  "day": null,
+  "next": {
+   "when": "Fri 12/11 at 05:02 PM",
+   "final": false,
+   "mat": 24,
+   "opp": "Stephanie Mazzaferro Companhoni"
+  }
  },
  {
   "name": "Rebecca Jade Johns",
@@ -767,6 +1063,8 @@
   "l": 1,
   "medal": "bronze",
   "lost_to": "Katherine Rose Packa",
-  "upcoming": null
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  }
 ]
