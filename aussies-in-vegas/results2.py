@@ -54,7 +54,7 @@ S = []
 S.append(P(emblem(380) + f'<div class="stack" style="margin-top:64px">{title("Aussie medals", "No-Gi Worlds", "Day two · Las Vegas")}</div>', foot=False))
 S.append(P(emblem(220) + f'<div class="stack" style="margin-top:36px">{title(f"{len(med)} medals", "after two days", f"{len(set(r['name'] for r in med))} Aussies on the podium")}</div>'
     + '<div class="blocks">' + ''.join(f'<div class="blk">{cnt[m]}<small>{m}</small></div>' for m in ORDER) + '</div>'
-    + f'<div class="note">{len(mfri)} new medals on Friday from {len(set(r["name"] for r in fri))} Aussies on the mats<br>Purple belts and juveniles Saturday</div>'))
+    + f'<div class="note">{len(mfri)} new medals on Friday · {len(set(r["name"] for r in fri))} Aussies fought<br>Purple belts and juveniles Saturday</div>'))
 for r in alive:
     x = BY[r['name']]; nx = r['next']; w = nx['when'].split(' at ')
     if nx['final']:

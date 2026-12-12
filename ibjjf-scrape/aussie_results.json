@@ -1001,18 +1001,13 @@
   "name": "Shantelle J Thompson",
   "belt": "black",
   "division": "Master 3 BLACK Open Class",
-  "w": 3,
+  "w": 4,
   "l": 0,
-  "medal": null,
+  "medal": "gold",
   "lost_to": null,
-  "upcoming": "Fri 12/11 at 05:28 PM",
+  "upcoming": null,
   "day": "Fri",
-  "next": {
-   "when": "Fri 12/11 at 05:28 PM",
-   "final": true,
-   "mat": 19,
-   "opp": "Kimberly Ann Bowser"
-  }
+  "next": null
  },
  {
   "name": "Shamil N. Nassibli",
@@ -1043,12 +1038,17 @@
   "belt": "brown",
   "division": "Master 1 BROWN Open Class",
   "w": 0,
-  "l": 1,
+  "l": 0,
   "medal": null,
-  "lost_to": "Stephanie Mazzaferro Companhoni",
-  "upcoming": null,
-  "day": "Fri",
-  "next": null
+  "lost_to": null,
+  "upcoming": "Fri 12/11 at 05:02 PM",
+  "day": null,
+  "next": {
+   "when": "Fri 12/11 at 05:02 PM",
+   "final": false,
+   "mat": 24,
+   "opp": "Stephanie Mazzaferro Companhoni"
+  }
  },
  {
   "name": "Rebecca Jade Johns",
