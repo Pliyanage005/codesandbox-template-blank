@@ -1038,17 +1038,12 @@
   "belt": "brown",
   "division": "Master 1 BROWN Open Class",
   "w": 0,
-  "l": 0,
+  "l": 1,
   "medal": null,
-  "lost_to": null,
-  "upcoming": "Fri 12/11 at 05:02 PM",
-  "day": null,
-  "next": {
-   "when": "Fri 12/11 at 05:02 PM",
-   "final": false,
-   "mat": 24,
-   "opp": "Stephanie Mazzaferro Companhoni"
-  }
+  "lost_to": "Stephanie Mazzaferro Companhoni",
+  "upcoming": null,
+  "day": "Fri",
+  "next": null
  },
  {
   "name": "Rebecca Jade Johns",
