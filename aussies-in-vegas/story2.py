@@ -20,18 +20,19 @@ for i, n in enumerate(golds, 1):
              f'<div class="gymb">World champion · {x["belt"]} belt</div><div class="s" style="font:600 32px/1.3 \'Barlow Condensed\'; letter-spacing:.1em; text-transform:uppercase; color:#cfd8f5; margin-top:8px">{e(x["gym"])}</div>{rows}</div>'
              f'<div class="foot">Unofficial · not affiliated with IBJJF<br><b>ausbjjrankings.com</b></div></section>')
 G['ground'](888).save(os.path.join(HERE, 'art', 'sground-d2-all.png'))
-allr = sorted(R, key=lambda r: (ORDER.index(r['medal']), -r['w'], r['name']))
-rows = ''.join(f'<div style="display:flex; align-items:center; gap:14px; margin:0 30px; padding:9px 0 7px; border-top:2px solid rgba(255,255,255,.14); text-align:left; white-space:nowrap">'
-               f'<span style="flex:none; width:24px; height:24px; border-radius:50%; background:{COL[r["medal"]]}; border:3px solid #fff"></span>'
-               f'<span style="font:800 36px/1 \'Barlow Condensed\'; text-transform:uppercase">{e(BY[r["name"]]["name"])}</span>'
-               f'<span style="margin-left:auto; font:600 26px/1 \'Barlow Condensed\'; letter-spacing:.03em; color:#cfd8f5; text-transform:uppercase">{BY[r["name"]]["belt"]} · {e(dv(r["division"]).replace("Master ", "M"))}</span></div>' for r in allr)
-cnt = {m: sum(r['medal'] == m for r in R) for m in ORDER}
+D2 = [r for r in R if r['day'] == 'Fri']
+allr = sorted(D2, key=lambda r: (ORDER.index(r['medal']), -r['w'], r['name']))
+rows = ''.join(f'<div style="display:flex; align-items:center; gap:14px; margin:0 30px; padding:26px 0 22px; border-top:2px solid rgba(255,255,255,.14); text-align:left; white-space:nowrap">'
+               f'<span style="flex:none; width:34px; height:34px; border-radius:50%; background:{COL[r["medal"]]}; border:4px solid #fff"></span>'
+               f'<span style="font:800 40px/1 \'Barlow Condensed\'; text-transform:uppercase">{e(BY[r["name"]]["name"])}</span>'
+               f'<span style="margin-left:auto; font:600 27px/1 \'Barlow Condensed\'; letter-spacing:.03em; color:#cfd8f5; text-transform:uppercase">{BY[r["name"]]["belt"]} · {e(dv(r["division"]).replace("Master ", "M"))}</span></div>' for r in allr)
+cnt = {m: sum(r['medal'] == m for r in D2) for m in ORDER}
 tally = ' · '.join(f'{cnt[m]} {m}' for m in ORDER if cnt[m])
 S.append(f'<section class="slide story" style="background-image:url(art/sground-d2-all.png)"><div class="mark2">No-Gi Worlds 2026 · Las Vegas</div>'
          f'<div class="ring" style="width:1010px; height:1010px; top:900px"></div>'
-         f'<div class="panel" style="top:330px; width:880px; padding:30px 24px 26px">{emblem(116)}'
-         f'<div class="nm" style="font-size:84px; margin-top:16px">Aussie medals</div>'
-         f'<div class="gymb" style="font-size:34px; margin:8px 0 18px">After day 2 · {len(R)} medals<br>{tally}</div>{rows}</div>'
+         f'<div class="panel" style="top:330px; width:880px; padding:40px 24px 36px">{emblem(200)}'
+         f'<div class="nm" style="font-size:84px; margin-top:16px">Day 2 Aussie medals</div>'
+         f'<div class="gymb" style="font-size:34px; margin:8px 0 18px">{len(D2)} medals · {tally}</div>{rows}</div>'
          f'<div class="foot" style="bottom:352px">Unofficial · not affiliated with IBJJF · <b>ausbjjrankings.com</b></div></section>')
 io.open(os.path.join(HERE, 'story2.html'), 'w', encoding='utf-8').write(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{"".join(S)}</body></html>')
 print('stories', len(S), golds, cnt)
