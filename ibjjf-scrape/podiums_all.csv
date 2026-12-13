@@ -1,140 +1,351 @@
 category_id,sex,division,medal,athlete,club,athlete_id
+2782269,Male,Juvenile 1 BLUE Rooster,gold,Aiden Maximiliano Delgado,HTX United HQ,568688
+2782269,Male,Juvenile 1 BLUE Rooster,silver,Sean Khale Generoso Juatan,TCL Fortitude JJ Australia,483805
+2782269,Male,Juvenile 1 BLUE Rooster,bronze,Samuel Michael David Stein,Soul Fighters BJJ,639980
+2782271,Male,Juvenile 1 BLUE Light Feather,gold,Daniel Melo Nahid,AOJ,418325
+2782271,Male,Juvenile 1 BLUE Light Feather,silver,Nathan Rasheed Shah,Current BJJ,527200
+2782271,Male,Juvenile 1 BLUE Light Feather,bronze,Aurelius Jesus Rabago,Las Vegas Orient Jiu-Jitsu Academy,658200
+2782273,Male,Juvenile 1 BLUE Feather,gold,Gabriel Riccioppo Asenjo,Asenjo Brazilian Jiu-Jitsu,355951
+2782273,Male,Juvenile 1 BLUE Feather,silver,Guilherme Marques Rodrigues,AGR Jiu-Jitsu,525621
+2782273,Male,Juvenile 1 BLUE Feather,bronze,Daniel Refael Kalihman,Nxtgen Jiu-Jitsu,633490
+2782273,Male,Juvenile 1 BLUE Feather,bronze,Nicholas Jun White,XCMMA,435024
+2782277,Male,Juvenile 1 BLUE Middle,gold,Mykoda Phoenix Hummel,Lebre Jiu-Jitsu Academy,371188
+2782277,Male,Juvenile 1 BLUE Middle,silver,Caden Josh Camacho,Alliance,466485
+2782277,Male,Juvenile 1 BLUE Middle,bronze,Cooper Lee Warren,Soul Fighters BJJ,544433
+2782277,Male,Juvenile 1 BLUE Middle,bronze,Calvin Eugene Cogger,Logos JJ,737556
+2782279,Male,Juvenile 1 BLUE Medium Heavy,gold,Soulayman Abdel-Aziz Hadjeris,Atos Jiu-Jitsu,541197
+2782279,Male,Juvenile 1 BLUE Medium Heavy,silver,Nicholas Yasuto Nakanishi,Gracie Barra,321894
+2782279,Male,Juvenile 1 BLUE Medium Heavy,bronze,Anthony Lee,Cicero Costha Internacional,519517
+2782279,Male,Juvenile 1 BLUE Medium Heavy,bronze,Yonatan Yakov Sade,Nxtgen Jiu-Jitsu,638397
+2782281,Male,Juvenile 1 BLUE Heavy,gold,Jorge Di Pierro Saenz De Viteri,Alliance,162812
+2782281,Male,Juvenile 1 BLUE Heavy,silver,Rawan Rashid,Inevat Brazilian Jiu-Jitsu,297300
+2782281,Male,Juvenile 1 BLUE Heavy,bronze,Jaxson Eli Freeman,Bruno Bastos BJJ Midland,590655
+2782281,Male,Juvenile 1 BLUE Heavy,bronze,Matheus de Vargas Paschoal,GF Team,571446
+2782283,Male,Juvenile 1 BLUE Super Heavy,gold,Thiago Alexis Mikel,Art Of Ground Games,544543
+2782283,Male,Juvenile 1 BLUE Super Heavy,silver,Giammaria Giordano,Notorious Mixed Martial Arts,445012
+2782283,Male,Juvenile 1 BLUE Super Heavy,bronze,Yani Daniel Acosta,Renzo Gracie Pembroke Pines,513732
+2782283,Male,Juvenile 1 BLUE Super Heavy,bronze,Eduard Shirakuni,1802 Jiu-Jitsu,747124
+2782285,Male,Juvenile 1 BLUE Ultra Heavy,gold,Daniel Hyun Jae Lee,Cicero Costha Internacional,498372
+2782285,Male,Juvenile 1 BLUE Ultra Heavy,silver,Tyainon Ruaidhri Cartin,ACT JJ Int.,489668
+2782285,Male,Juvenile 1 BLUE Ultra Heavy,bronze,Ezekiel Venustiano Ramirez,Selva BJJ,692407
+2782285,Male,Juvenile 1 BLUE Ultra Heavy,bronze,Liam James Payne,A L B A C O L L E C T I V E,603206
+2782291,Female,Juvenile 1 BLUE Feather,gold,Avery Patricia Victoria Peppin,Current BJJ,633411
+2782291,Female,Juvenile 1 BLUE Feather,silver,Noemi Juliana Cruz,MC Unit Academy,617281
+2782291,Female,Juvenile 1 BLUE Feather,bronze,Jordin Alexis Torres,HTX United HQ,516345
+2782291,Female,Juvenile 1 BLUE Feather,bronze,Sophia L Velarde,Six Blades Jiu-Jitsu,378298
+2782293,Female,Juvenile 1 BLUE Light,gold,Katerina Dmitrievna Starodub,Gracie Barra,467970
+2782293,Female,Juvenile 1 BLUE Light,silver,Maria Luiza Teixeira de Aguiar,Atos Jiu-Jitsu,467207
+2782293,Female,Juvenile 1 BLUE Light,bronze,Bianca dos Santos Ribeiro,Gracie Barra,323979
+2782295,Female,Juvenile 1 BLUE Middle,gold,Mharya Valentina C. Ayres,AOJ,579791
+2782295,Female,Juvenile 1 BLUE Middle,silver,Maya Citlali Padilla,Bruno Bastos BJJ Midland,238426
+2782295,Female,Juvenile 1 BLUE Middle,bronze,Adrianna Marie Sciacca,Brazilian Top Team,603351
+2782295,Female,Juvenile 1 BLUE Middle,bronze,Ava Lulu Lanada Tran,Brasa CTA,489613
+2782297,Female,Juvenile 1 BLUE Medium Heavy,gold,Alejandra Boixader Banol,AOJ,345573
+2782297,Female,Juvenile 1 BLUE Medium Heavy,silver,Amelia Anastasia Hanski,Sigma Jiu-Jitsu,682038
+2782297,Female,Juvenile 1 BLUE Medium Heavy,bronze,Biatriz Silva de Carvalho,Atos Jiu-Jitsu,526048
+2782297,Female,Juvenile 1 BLUE Medium Heavy,bronze,Neve Celeste Marshall,Cavalo Team Canada,584727
+2782299,Female,Juvenile 1 BLUE Heavy,gold,Beatriz Rodrigues Araujo,Inspirit Jiu-Jitsu Academy,497387
+2782299,Female,Juvenile 1 BLUE Heavy,silver,Mia Hope Balos,Secret Kumite in the Woods,302205
+2782299,Female,Juvenile 1 BLUE Heavy,bronze,Nyshalee Irene Torres,Cascao Jiu-Jitsu,648203
+2782299,Female,Juvenile 1 BLUE Heavy,bronze,Sway Alexis Moorehead,Carlson Gracie Team,448731
+2782301,Female,Juvenile 1 BLUE Super Heavy,gold,Mackenzie Yvonne Adams,Cascao Jiu-Jitsu,429473
+2782301,Female,Juvenile 1 BLUE Super Heavy,silver,Ava Grace Lanphear,G-Bar Training Center,637068
+2782301,Female,Juvenile 1 BLUE Super Heavy,bronze,Rebecca St Croix Grady,Dillon Parabellum Jiu-Jitsu MMA Academy,567157
+2782301,Female,Juvenile 1 BLUE Super Heavy,bronze,Nathali Ghizi Alves,Ronaldo Jacaré BJJ Academy,569848
+2782303,Male,Juvenile 2 BLUE Rooster,gold,Asher Joseph Moore,Alameda Jiu-Jitsu,502348
+2782303,Male,Juvenile 2 BLUE Rooster,silver,João Pedro Souza Hipolíto de Araújo,CheckMat,569910
+2782308,Male,Juvenile 2 PURPLE Feather,gold,Matteo Andrade Goncalves,Gracie Barra,417604
+2782308,Male,Juvenile 2 PURPLE Feather,silver,Victor Dias Araujo Mérida Souza,Nova União,377666
+2782308,Male,Juvenile 2 PURPLE Feather,bronze,Collin Michael Fitzpatrick,KRJJ - Kora Jiu-Jitsu,514076
+2782316,Male,Juvenile 2 PURPLE Heavy,gold,Gabriel Ribeiro Camarinho,Carlson Gracie Team,517807
+2782316,Male,Juvenile 2 PURPLE Heavy,silver,Henry Araújo Vaz,Projeto Social - Vaz Jiu-Jitsu,576319
+2782318,Male,Juvenile 2 PURPLE Super Heavy,gold,Henrique Boeira Delfino,Ronaldo Jacaré BJJ Academy,604231
+2782318,Male,Juvenile 2 PURPLE Super Heavy,silver,Jason Wyatt Carey,Gracie Humaita,417765
+2782319,Male,Juvenile 2 BLUE Ultra Heavy,gold,Mateus Marx Dias,Kimura BJJ USA,601529
+2782319,Male,Juvenile 2 BLUE Ultra Heavy,silver,Maxwell David Bayley,Cicero Costha Internacional,523150
+2782319,Male,Juvenile 2 BLUE Ultra Heavy,bronze,Levy Jarussi Lança Bezerra,CheckMat,626889
+2782319,Male,Juvenile 2 BLUE Ultra Heavy,bronze,Zenor Zamban Neto,Fight Sports Brasil,739905
+2782327,Female,Juvenile 2 BLUE Light,gold,Sun-Yoon Ann Karas,Pedigo Submission Fighting,278673
+2782327,Female,Juvenile 2 BLUE Light,silver,Gwyneth Lana Chu Cavada,Gracie Barra,329023
+2782327,Female,Juvenile 2 BLUE Light,bronze,Kendra Elizabeth Vega,Upper Academy Florida,453644
+2782327,Female,Juvenile 2 BLUE Light,bronze,Juliette Alice Toutant,Gym Le Local,579206
+2782329,Female,Juvenile 2 BLUE Middle,gold,Maya Alexandra Race,Gracie Barra,431426
+2782329,Female,Juvenile 2 BLUE Middle,silver,Jocelyn Lee Plourde,API - Ascension Athletics,631806
+2782329,Female,Juvenile 2 BLUE Middle,bronze,Ira Lays Mota Duarte,Inspirit Jiu-Jitsu Academy Brasil,441114
+2782329,Female,Juvenile 2 BLUE Middle,bronze,Kayla Jean Battershall-Sapalasan,Gracie Humaita,417318
+2782330,Female,Juvenile 2 PURPLE Middle,gold,Verona Raphaela Pesce,Telari,503431
+2782330,Female,Juvenile 2 PURPLE Middle,silver,Ana Fernanda Madeira Gomes,Infight Jiu-Jitsu,571293
 2782337,Male,Adult BLUE Rooster,gold,Thiago Rodrigues Feitosa,Ethos East LA Jiu-Jitsu Clube,566690
 2782337,Male,Adult BLUE Rooster,silver,Ruan Miguel Bonifacio de Paiva,DreamArt,338623
 2782337,Male,Adult BLUE Rooster,bronze,Khasan Kibizov,10th Planet Jiu Jitsu,656327
 2782337,Male,Adult BLUE Rooster,bronze,Jayden James Stevens,CheckMat,663286
+2782338,Male,Adult PURPLE Rooster,gold,Ricardo Yoshito Kavati Amaral,AOJ,270483
+2782338,Male,Adult PURPLE Rooster,silver,Christian de La Fuente,AOJ,137476
+2782338,Male,Adult PURPLE Rooster,bronze,Kaden Zane Leal Pires,Lucas Pinheiro Jiu-Jitsu,360056
+2782338,Male,Adult PURPLE Rooster,bronze,Jonathan Thomas Becker,Inicio Jiu-Jitsu,386833
 2782339,Male,Adult BROWN Rooster,gold,Spencer Jaspa Quayle,Absolute MMA Australia,480094
 2782339,Male,Adult BROWN Rooster,silver,Daniel Fernandes de Sousa Guerra,Alliance,233130
 2782339,Male,Adult BROWN Rooster,bronze,Tri Thien Quang,Logos JJ,310635
 2782339,Male,Adult BROWN Rooster,bronze,Alexander Adrian Osorio Mendez,AOJ,50269
+2782340,Male,Adult BLACK Rooster,gold,Lukas Freitas Pessoa,Inspirit Jiu-Jitsu Academy,281637
+2782340,Male,Adult BLACK Rooster,silver,Bruno Cordeiro Sena,Pablo Silva Bjj Association,323010
+2782340,Male,Adult BLACK Rooster,bronze,Lucas de Souza Castro,KRJJ - Kora Jiu-Jitsu,212988
+2782340,Male,Adult BLACK Rooster,bronze,Shay Ananda Montague,ECJJA,216863
 2782341,Male,Adult BLUE Light Feather,gold,David Richard Ribeiro da Silva,Ares BJJ Diego Bispo Academy,469795
 2782341,Male,Adult BLUE Light Feather,silver,Dienekes Alexander Kylis,Carlson Gracie Team,417384
 2782341,Male,Adult BLUE Light Feather,bronze,Rayyan Nadeem,Crazy 88,593858
 2782341,Male,Adult BLUE Light Feather,bronze,Marcus Evan Bluesteen,One Way Martial Arts,649441
+2782342,Male,Adult PURPLE Light Feather,gold,Corbin Benjamin Ratheau-Bishop,AOJ,325947
+2782342,Male,Adult PURPLE Light Feather,silver,Jose Yeremay Martín Sanchez,Art of Jiu-Jitsu,370203
+2782342,Male,Adult PURPLE Light Feather,bronze,Ethan Cole Brummund,Six Blades Jiu-Jitsu,561253
+2782342,Male,Adult PURPLE Light Feather,bronze,Changmin Youn,Kwon One Korea Jiu-Jitsu,509492
 2782343,Male,Adult BROWN Light Feather,gold,Hawann Hennye Moreira dos Santos,Gracie Barra,444838
 2782343,Male,Adult BROWN Light Feather,silver,Afek Agababa,Nxtgen Jiu-Jitsu,355012
 2782343,Male,Adult BROWN Light Feather,bronze,Andrey de Araújo Medeiros,South Zone Team - SZT,387637
 2782343,Male,Adult BROWN Light Feather,bronze,Luan Borges Nogueira Lima,Esporte Dez / Instituto Calasans Camargo,132819
+2782344,Male,Adult BLACK Light Feather,gold,Vinicius Gomes Inacio,Alliance,219796
+2782344,Male,Adult BLACK Light Feather,silver,Edwin Ocasio,Unity Jiu-jitsu,70913
+2782344,Male,Adult BLACK Light Feather,bronze,Demian Adrian Balderrama Gomez,Corvus Grappling Collective,76069
+2782344,Male,Adult BLACK Light Feather,bronze,Kleber Barboza Alves,Dream Art San Antonio,227952
 2782345,Male,Adult BLUE Feather,gold,Graham Daniel Nascimento,AOJ,259470
 2782345,Male,Adult BLUE Feather,silver,Robert Gordon Lane,Los Banditos,559688
 2782345,Male,Adult BLUE Feather,bronze,Xavier Martin Pena,Inverted Gear Academy,530616
 2782345,Male,Adult BLUE Feather,bronze,Jackson Patrick Hannah,Gracie Fighter,742969
+2782346,Male,Adult PURPLE Feather,gold,Jonathan Mariano Anderson,Gracie Barra,259873
+2782346,Male,Adult PURPLE Feather,silver,Andrew E DeGraff,Kingsway Jiu-Jitsu,368133
+2782346,Male,Adult PURPLE Feather,bronze,Jonathan Diaz Rojas,Fight Sports,268248
+2782346,Male,Adult PURPLE Feather,bronze,Isai Rios Fernandez,Renzo Gracie Costa Rica,322518
 2782347,Male,Adult BROWN Feather,gold,Fernando Fábio da Silva Paiva,AOJ,445113
 2782347,Male,Adult BROWN Feather,silver,Ian Thorsten Morken,CheckMat,485785
 2782347,Male,Adult BROWN Feather,bronze,Raphael Cordeiro Ferreira,Unified Jiu Jitsu,422579
 2782347,Male,Adult BROWN Feather,bronze,Logan Michael Marshall Cox,10th Planet Jiu Jitsu,430410
+2782348,Male,Adult BLACK Feather,gold,Steven Alexander Gomez,AOJ,58411
+2782348,Male,Adult BLACK Feather,silver,Guilherme Rodrigues Fernandes,AOJ,286611
+2782348,Male,Adult BLACK Feather,bronze,Huthayfah Penney,Carlson Gracie Team,295381
+2782348,Male,Adult BLACK Feather,bronze,Luan Gomes da Silva,A-Force Brazilian Jiu-Jitsu,171599
 2782349,Male,Adult BLUE Light,gold,Alyson Lima da Silva,CheckMat,508307
 2782349,Male,Adult BLUE Light,silver,Ajay Benjamin Cardamone,Campeão United Jiu-Jitsu,682437
 2782349,Male,Adult BLUE Light,bronze,Jacob Steven Tuzinkiewicz,The Vanguard Academy,578158
 2782349,Male,Adult BLUE Light,bronze,Gavin Tait Schrenker,Honne Academy Of Jiu-Jitsu,694602
+2782350,Male,Adult PURPLE Light,gold,Damiano Grillo,Aeterna Jiu Jitsu,487029
+2782350,Male,Adult PURPLE Light,silver,Tommy Sean Grealish,Los Banditos,500991
+2782350,Male,Adult PURPLE Light,bronze,Ioannis H. Marinis,RMNU Team,388243
+2782350,Male,Adult PURPLE Light,bronze,Guilherme Jambeiro Venancio,Ares BJJ,389471
 2782351,Male,Adult BROWN Light,gold,Shai Iftar A. G. Esquilin,Brasa CTA,319669
 2782351,Male,Adult BROWN Light,silver,Nikolas Koretsis,Los Banditos,496210
 2782351,Male,Adult BROWN Light,bronze,Anthony Gabriel Andrade Silva,Atos Jiu-Jitsu,426187
 2782351,Male,Adult BROWN Light,bronze,Alex Junior Vazquez,AOJ,141925
+2782352,Male,Adult BLACK Light,gold,Cole Anthony Abate,AOJ,78458
+2782352,Male,Adult BLACK Light,silver,Danilo Soares Moreira,Six Blades Jiu-Jitsu,26725
+2782352,Male,Adult BLACK Light,bronze,Natan Slawomir Sap,ZR Team Association,593721
+2782352,Male,Adult BLACK Light,bronze,Maximilian John Anthony Hanson,Pedigo Submission Fighting,224134
 2782353,Male,Adult BLUE Middle,gold,Daniel Meireles da Fonseca Souza,Marcio Andre Jiu-Jitsu,556394
 2782353,Male,Adult BLUE Middle,silver,Davi Lucas Pinheiro M. de Souza,MCHD,83428
 2782353,Male,Adult BLUE Middle,bronze,Raschid Abakarov,Alliance,606433
 2782353,Male,Adult BLUE Middle,bronze,Shawn Gabriel Mccallister,Fabin Rosa Brazilian Jiu-Jitsu,620137
+2782354,Male,Adult PURPLE Middle,gold,Jorge Luiz F. Fernandes,Athlas Training Team,125623
+2782354,Male,Adult PURPLE Middle,silver,Guilherme Theo Rodrigues Marques,Brasa,430536
+2782354,Male,Adult PURPLE Middle,bronze,Evan James Duncan,Gracie Barra,475975
+2782354,Male,Adult PURPLE Middle,bronze,Gabriel Alessio Guerrero,Way of the Warrior BJJ Academy,382647
 2782355,Male,Adult BROWN Middle,gold,Mateusz Bogdan Kuca,Academia Gorila,714326
 2782355,Male,Adult BROWN Middle,silver,Sebastian Patryk Patyk,Academia Gorila,437531
 2782355,Male,Adult BROWN Middle,bronze,Jackson C. Glass,Crazy 88,121282
 2782355,Male,Adult BROWN Middle,bronze,Sidney Gennaro Tavolaro,Standard Jiu-Jitsu,417890
+2782356,Male,Adult BLACK Middle,gold,Alexandre Joaquim de Jesus,Esporte Dez / Instituto Calasans Camargo,226787
+2782356,Male,Adult BLACK Middle,silver,Marcelo Fausto de Abreu Montanagna,CheckMat,131165
+2782356,Male,Adult BLACK Middle,bronze,Kieran Robert Kichuk,Cicero Costha Internacional,55478
+2782356,Male,Adult BLACK Middle,bronze,Mateus de Moraes Coelho,Brasa CTA,191957
 2782357,Male,Adult BLUE Medium Heavy,gold,Ali Ramazanov,Royal Jiu-Jitsu,666883
 2782357,Male,Adult BLUE Medium Heavy,silver,Rayan Benjelloun,Los Banditos,667229
 2782357,Male,Adult BLUE Medium Heavy,bronze,Caleb Wayne Spears,Solecki Jiu-Jitsu,725163
 2782357,Male,Adult BLUE Medium Heavy,bronze,Shamil N. Nassibli,Siraj Complete Australia,535620
+2782358,Male,Adult PURPLE Medium Heavy,gold,Samuel Henrik Sonntag,Sigma Jiu-Jitsu,530933
+2782358,Male,Adult PURPLE Medium Heavy,silver,Callen Daniel O'Mahony,10th Planet Jiu Jitsu,572159
+2782358,Male,Adult PURPLE Medium Heavy,bronze,Ashvin Desai,Pedigo Submission Fighting,206967
+2782358,Male,Adult PURPLE Medium Heavy,bronze,Jaden Nicholas Bunton,Detroit Jiu-Jitsu Syndicate,538442
 2782359,Male,Adult BROWN Medium Heavy,gold,Jacob H Bornemann,Pedigo Submission Fighting,209571
 2782359,Male,Adult BROWN Medium Heavy,silver,Arsenii Ermakov,ZR Team Association,576813
 2782359,Male,Adult BROWN Medium Heavy,bronze,Moussa Farouk Kadi,Unity Jiu-jitsu,420954
 2782359,Male,Adult BROWN Medium Heavy,bronze,Kody Francis Roy,Detroit Jiu-Jitsu Syndicate,448261
+2782360,Male,Adult BLACK Medium Heavy,gold,Pawel Kacper Jaworski,Academia Gorila,364600
+2782360,Male,Adult BLACK Medium Heavy,silver,Franco Manuel D. Palomino,Unity Jiu-jitsu,405216
+2782360,Male,Adult BLACK Medium Heavy,bronze,Felipe Cesar Silva,Unity Jiu-jitsu,29417
+2782360,Male,Adult BLACK Medium Heavy,bronze,Jacob Lee Couch,Pedigo Submission Fighting,262781
 2782361,Male,Adult BLUE Heavy,gold,Jonah Lucas Mischa Oldenhave,NS Brotherhood International,581325
 2782361,Male,Adult BLUE Heavy,silver,Dzhabrail Alikhanovich Khasiev,10th Planet Jiu Jitsu,574131
 2782361,Male,Adult BLUE Heavy,bronze,Milik Milton-Ray Dawkins,High Noon BJJ Team,605359
 2782361,Male,Adult BLUE Heavy,bronze,Aljoscha Jonas Kainz,Akxe BJJ Germany,688973
+2782362,Male,Adult PURPLE Heavy,gold,Nurgazy Bagyshbekov,AOJ,548948
+2782362,Male,Adult PURPLE Heavy,silver,Lorenzo do Nascimento Tarouco,Alliance,498449
+2782362,Male,Adult PURPLE Heavy,bronze,Cameron John Gorman,Renzo Gracie Cape Town South Africa,462066
+2782362,Male,Adult PURPLE Heavy,bronze,Renato de Moraes Bezerra Filho,AOJ,417412
 2782363,Male,Adult BROWN Heavy,gold,Mazen Azab,OXY,379996
 2782363,Male,Adult BROWN Heavy,silver,Oliver Barkved-Panczel,OXY,492331
 2782363,Male,Adult BROWN Heavy,bronze,João Paulo S. do Nascimento,Diego Ramalho Brazilian Jiu-Jitsu,335029
 2782363,Male,Adult BROWN Heavy,bronze,Nicholas Guillemette,Evolution Brazilian Jiu-Jitsu,660953
+2782364,Male,Adult BLACK Heavy,gold,Luuk Aaron van Nieuwamerongen,Evn Elevation Jiu Jitsu,472026
+2782364,Male,Adult BLACK Heavy,silver,Wallisson Oliveira Souza,Campeão United Jiu-Jitsu,70800
+2782364,Male,Adult BLACK Heavy,bronze,Linus Esper Von Schrenk,Nick Brooks BJJ,536949
+2782364,Male,Adult BLACK Heavy,bronze,Rafael Lopes Paganini,Team 6 BJJ,44529
 2782365,Male,Adult BLUE Super Heavy,gold,Aletor Alexander Adoghe,ECJJA,643322
 2782365,Male,Adult BLUE Super Heavy,silver,Nikolas Andrew Stemmet,AEG,676394
 2782365,Male,Adult BLUE Super Heavy,bronze,Malloy M Heizer,Alliance,601442
 2782365,Male,Adult BLUE Super Heavy,bronze,James Andrzej Wiseheart Sarnecki,Kingsway Jiu-Jitsu,502474
+2782366,Male,Adult PURPLE Super Heavy,gold,Vitor Pantoja de Oliveira,CheckMat,569940
+2782366,Male,Adult PURPLE Super Heavy,silver,Harrison Keith Everett,Secret Kumite in the Woods,606581
+2782366,Male,Adult PURPLE Super Heavy,bronze,Federico Lacatena,Stance,587357
+2782366,Male,Adult PURPLE Super Heavy,bronze,Marcel Said,Nick Brooks BJJ,750500
 2782367,Male,Adult BROWN Super Heavy,gold,David Angelo,ZR Team Association,488813
 2782367,Male,Adult BROWN Super Heavy,silver,Enrico Beltran Said,Fight Sports,387526
 2782367,Male,Adult BROWN Super Heavy,bronze,Luca Perote Veras,VA Jiu-Jitsu Luxembourg,237489
 2782367,Male,Adult BROWN Super Heavy,bronze,Ademola David Odusanya,Roger Gracie Academy,468263
+2782368,Male,Adult BLACK Super Heavy,gold,Elder Alexander Cruz Hernandez,Lucas Leite Brazilian Jiu-Jitsu,339376
+2782368,Male,Adult BLACK Super Heavy,silver,Windson Alves de Oliveira Torres,Six Blades Jiu-Jitsu,397962
+2782368,Male,Adult BLACK Super Heavy,bronze,Jean Luca Maltese,Royal Grappling Academy,321592
+2782368,Male,Adult BLACK Super Heavy,bronze,Jose Jurema Nascimento de Carvalho,CheckMat,193692
 2782369,Male,Adult BLUE Ultra Heavy,gold,Noah Andrew Cressell,Pedigo Submission Fighting,678026
 2782369,Male,Adult BLUE Ultra Heavy,silver,George Cruz Barrera,TAC Team BJJ,721952
 2782369,Male,Adult BLUE Ultra Heavy,bronze,Andrew Christopher Cruz,Peerless Jiu-Jitsu Academy,489163
 2782369,Male,Adult BLUE Ultra Heavy,bronze,Ali Wahab,Detroit Jiu-Jitsu Syndicate,707469
+2782370,Male,Adult PURPLE Ultra Heavy,gold,Thomas Samuel Turner,13th Dimension BJJ,547971
+2782370,Male,Adult PURPLE Ultra Heavy,silver,Jamarcus Calvin Grant,Impact Jiu Jitsu,448508
+2782370,Male,Adult PURPLE Ultra Heavy,bronze,João Pedro Theophilo M. Freitas,Brazilian Top Team,427189
+2782370,Male,Adult PURPLE Ultra Heavy,bronze,Joel Carson Holloway,Ralph Gracie,456227
 2782371,Male,Adult BROWN Ultra Heavy,gold,Corbin Travis LaPorte,B Team,442067
 2782371,Male,Adult BROWN Ultra Heavy,silver,Samuel Karas,Fabio Santos Bratislava,598927
 2782371,Male,Adult BROWN Ultra Heavy,bronze,Killian Thierry Humair,FSA Switzerland,540185
 2782371,Male,Adult BROWN Ultra Heavy,bronze,Ian Joseph Daube,10th Planet Jiu Jitsu,537339
+2782372,Male,Adult BLACK Ultra Heavy,gold,Vinicius Ferreira Gazola,Alliance,73323
+2782372,Male,Adult BLACK Ultra Heavy,silver,Michael Keith Pixley,Pedigo Submission Fighting,408253
+2782372,Male,Adult BLACK Ultra Heavy,bronze,Jose Inacio dos Santos,UA Syracuse BJJ,106214
+2782372,Male,Adult BLACK Ultra Heavy,bronze,Alexandre Papa Manara,Lotus Club Arizona,181449
 2782373,Female,Adult BLUE Rooster,gold,Eloah dos Santos Oliveira Herdy,Ares BJJ Brasil,506006
 2782373,Female,Adult BLUE Rooster,silver,Ruth Beardmore,Pedigo Submission Fighting,628683
 2782373,Female,Adult BLUE Rooster,bronze,Hiyori Wong Vargas,Ares BJJ Diego Bispo Academy,731065
 2782373,Female,Adult BLUE Rooster,bronze,Maayan Weizman,Nxtgen Jiu-Jitsu,631999
+2782374,Female,Adult PURPLE Rooster,gold,Arianna Rose Culotta,GF Team,327001
+2782374,Female,Adult PURPLE Rooster,silver,Chloe Alvarez Pereira,Marcio Andre Jiu-Jitsu,574135
+2782374,Female,Adult PURPLE Rooster,bronze,Eduarda Andrade de Araujo,Gracie Humaita,325495
+2782374,Female,Adult PURPLE Rooster,bronze,Breanna Elizabeth Rivera,Arctic Training Center,418509
 2782375,Female,Adult BROWN Rooster,gold,Maya Malice Marie Youngblood,Bruno Bastos BJJ Midland,378947
 2782375,Female,Adult BROWN Rooster,silver,Serena Jocelyn Mejia,CheckMat,312786
 2782375,Female,Adult BROWN Rooster,bronze,Danielle M Gallo,High Noon BJJ Team,462766
 2782375,Female,Adult BROWN Rooster,bronze,Lucia Beccaro,Rensen Shaka - Matside Jiu-Jitsu,374077
+2782376,Female,Adult BLACK Rooster,gold,Mayssa Caldas Pereira Bastos,AOJ,30307
+2782376,Female,Adult BLACK Rooster,silver,Faye Lynn Cherrier,Telari,148659
+2782376,Female,Adult BLACK Rooster,bronze,Thaís Loureiro Felipe,Mekka Jiu-Jitsu,141407
+2782376,Female,Adult BLACK Rooster,bronze,Mariana Cabral Rolszt,Gracie Humaita,134348
 2782377,Female,Adult BLUE Light Feather,gold,Sara Ann Faulkner,Telari,623987
 2782377,Female,Adult BLUE Light Feather,silver,Amelia Kathryn Cowell,Icon Newcastle,591517
 2782377,Female,Adult BLUE Light Feather,bronze,Naiara Gonzalez Herrera,Focus Jiu-Jitsu Espanha,543203
 2782377,Female,Adult BLUE Light Feather,bronze,Cadence Raelyn Glann,10th Planet Jiu Jitsu,444487
+2782378,Female,Adult PURPLE Light Feather,gold,Marina dos Santos Albino,Gracie Humaita,480563
+2782378,Female,Adult PURPLE Light Feather,silver,Sofía Treviño Contreras,Tribu RT,484159
+2782378,Female,Adult PURPLE Light Feather,bronze,Nicole Coelho de A. Gimenes,Bruno Bastos BJJ Midland,465687
+2782378,Female,Adult PURPLE Light Feather,bronze,Emily Elizabeth Jones,High Noon BJJ Team,589685
 2782379,Female,Adult BROWN Light Feather,gold,Natalee Funegra,AOJ,183866
 2782379,Female,Adult BROWN Light Feather,silver,Javiera Fuentes F. Zuñiga,Cohab Chile,533178
 2782379,Female,Adult BROWN Light Feather,bronze,Amanda B. Mazza,TWA,440627
 2782379,Female,Adult BROWN Light Feather,bronze,Taylor Kaile Omoto,TABJJ / Honeybadger BJJ,271522
+2782380,Female,Adult BLACK Light Feather,gold,Ashlee Funegra,AOJ,124993
+2782380,Female,Adult BLACK Light Feather,silver,Esther Rose Garwood,Carlson Gracie Team,269766
+2782380,Female,Adult BLACK Light Feather,bronze,Claudiane Lima da Costa,GF Team,344104
+2782380,Female,Adult BLACK Light Feather,bronze,Josefine Beatrice Modig,CheckMat,461476
 2782381,Female,Adult BLUE Feather,gold,Asimina Simone Hamakiotes,Unity Jiu-jitsu,463423
 2782381,Female,Adult BLUE Feather,silver,Ynske Francis M. D. O. Weme,Combat Brothers,579816
 2782381,Female,Adult BLUE Feather,bronze,Miriam Elizabeth Macip-Cano,Legion American Jiu-Jitsu,678294
 2782381,Female,Adult BLUE Feather,bronze,Sierra Nicole Koch,10th Planet Jiu Jitsu,722590
+2782382,Female,Adult PURPLE Feather,gold,Lara Oliveira Silva,Lotus Club Arizona,498802
+2782382,Female,Adult PURPLE Feather,silver,Sarah Eva Tuohy,The House FC,438333
+2782382,Female,Adult PURPLE Feather,bronze,Juliana N Weaver,BJJ Revolution Team,480568
+2782382,Female,Adult PURPLE Feather,bronze,Sophie Kline Turcotte,Thompson Jiu-Jitsu,513817
 2782383,Female,Adult BROWN Feather,gold,Jeniffer Eduarda dos Santos Tenório,Rodrigo Pinheiro,191246
 2782383,Female,Adult BROWN Feather,silver,Madison Sonia Porcelli,Carbon Submission Grappling,391608
 2782383,Female,Adult BROWN Feather,bronze,Giovanna Maximiano Lopes,Marcio Andre Jiu-Jitsu,272802
 2782383,Female,Adult BROWN Feather,bronze,Hailee Joan Scarangello,Lotus Club Arizona,78978
+2782384,Female,Adult BLACK Feather,gold,Sabrina Rogéria Ataide B. Gondim,Fight Sports,218718
+2782384,Female,Adult BLACK Feather,silver,Ana Mayordomo Garcia,Kingsway Jiu-Jitsu,228529
+2782384,Female,Adult BLACK Feather,bronze,Cindy A Ung,Balance,463180
+2782384,Female,Adult BLACK Feather,bronze,Anne Elizabeth Druckrey,CheckMat,434137
 2782385,Female,Adult BLUE Light,gold,Eva Thole,Evn Elevation Jiu Jitsu,658435
 2782385,Female,Adult BLUE Light,silver,Micki Lee Twedell,Brasa CTA,545638
 2782385,Female,Adult BLUE Light,bronze,Midori Briar Kano,Seraphim Jiu-Jitsu,647280
 2782385,Female,Adult BLUE Light,bronze,Lily Nevaeh Barroso,Gracie Barra,578452
+2782386,Female,Adult PURPLE Light,gold,Manuella Jacome dos Santos,Squad BJJ,178427
+2782386,Female,Adult PURPLE Light,silver,Beyonce Grace Maldonado,10th Planet Jiu Jitsu Team 1,722430
+2782386,Female,Adult PURPLE Light,bronze,Edie Beatrice Broughton,Draig,600599
+2782386,Female,Adult PURPLE Light,bronze,Taelor Nicole Moore,10th Planet Jiu Jitsu,608970
 2782387,Female,Adult BROWN Light,gold,Pairin Pamela Sullivan,Crazy 88,323790
 2782387,Female,Adult BROWN Light,silver,Maggy May Meier,Homa BJJ,519229
 2782387,Female,Adult BROWN Light,bronze,Maria Mae Golden,High Altitude Martial Arts,437859
 2782387,Female,Adult BROWN Light,bronze,Isadora Amelia Friedlander,Unity Jiu-jitsu,524262
+2782388,Female,Adult BLACK Light,gold,Gabrielle Mc Comb Lima,Las Vegas Diamond Grappling Academy,22125
+2782388,Female,Adult BLACK Light,silver,Lillian Jane Marchand,VA Jiu-Jitsu Luxembourg,76845
+2782388,Female,Adult BLACK Light,bronze,Morgan Leigh Black,Tabula Rasa BJJ,61459
+2782388,Female,Adult BLACK Light,bronze,Laylah Mae Watkins,Watkins Wrecking Crew,191683
 2782389,Female,Adult BLUE Middle,gold,Yasmin Cristhina Fonseca Silva,Bruno Bastos BJJ Midland,494961
 2782389,Female,Adult BLUE Middle,silver,Jutta Bicherl,Renzo Gracie Vienna,662045
 2782389,Female,Adult BLUE Middle,bronze,Rebekah Nguyen Kim,Colorado BJJ,705695
 2782389,Female,Adult BLUE Middle,bronze,Bo Martin,Paragon BJJ Academy,719489
+2782390,Female,Adult PURPLE Middle,gold,Noga Reshef,AOJ,535948
+2782390,Female,Adult PURPLE Middle,silver,Mia Montesinos Perdomo,Atos Jiu-Jitsu,365567
+2782390,Female,Adult PURPLE Middle,bronze,Carmell Selia Otto,Corvus Grappling Collective,454607
+2782390,Female,Adult PURPLE Middle,bronze,Manuela Legg Thier,Twin Wolves MMA,163832
 2782391,Female,Adult BROWN Middle,gold,Mariana Poltronieri Piccolo,Inspirit Jiu-Jitsu Academy,307126
 2782391,Female,Adult BROWN Middle,silver,Natalia Colaço Maguerroski,Alliance,215588
 2782391,Female,Adult BROWN Middle,bronze,Jadeya Sway Reber,Logos JJ,183494
 2782391,Female,Adult BROWN Middle,bronze,India Bree Risby,Atos Jiu-Jitsu,259484
+2782392,Female,Adult BLACK Middle,gold,Nadia Frankland,Corvus Grappling Collective,481594
+2782392,Female,Adult BLACK Middle,silver,Elisabeth Ann Clay,Six Blades Jiu-Jitsu,162897
+2782392,Female,Adult BLACK Middle,bronze,Amanda Pamela Nicole Schurtz,ECJJA,157249
+2782392,Female,Adult BLACK Middle,bronze,Injana Greta Goodman,Grapple Collective,483500
 2782393,Female,Adult BLUE Medium Heavy,gold,Grace Hunter Blanchette,Open Mat Mixed Martial Arts,656060
 2782393,Female,Adult BLUE Medium Heavy,silver,Angelina Yvonne Pinelli,Alliance,576620
 2782393,Female,Adult BLUE Medium Heavy,bronze,Molly Ann Johnston,Queen City Grappling Club,570998
 2782393,Female,Adult BLUE Medium Heavy,bronze,Adrianna M Jackson,Pedigo Submission Fighting,605066
+2782394,Female,Adult PURPLE Medium Heavy,gold,Rael Kalda,Zurich BJJ Lab,485518
+2782394,Female,Adult PURPLE Medium Heavy,silver,Madeleine Lenore Avila,Crazy 88,58361
+2782394,Female,Adult PURPLE Medium Heavy,bronze,Iosha Jasmyn Clements,Equipe Tsunami BJJ Australia,592911
+2782394,Female,Adult PURPLE Medium Heavy,bronze,Hermione Willow Medina,Team Shawn Hammonds,433372
 2782395,Female,Adult BROWN Medium Heavy,gold,Katarína Vojvodová,Academia Gorila,493367
 2782395,Female,Adult BROWN Medium Heavy,silver,Marta María Ovalle Hurtado,Ares BJJ Chile,357062
 2782395,Female,Adult BROWN Medium Heavy,bronze,Emily May Haase,Jiu-Jitsu Haus,442519
 2782395,Female,Adult BROWN Medium Heavy,bronze,Rana Louise Willink,Corvus Grappling Collective,602459
+2782396,Female,Adult BLACK Medium Heavy,gold,Martyna Kapuscinska,Academia Gorila,437595
+2782396,Female,Adult BLACK Medium Heavy,silver,Salla Mari Simola,Sigma Jiu-Jitsu,265537
+2782396,Female,Adult BLACK Medium Heavy,bronze,Gabriela de Miranda Barroso,Double Five,391295
+2782396,Female,Adult BLACK Medium Heavy,bronze,Aghata Adriane Rabelo Fernandes,CheckMat,131479
 2782397,Female,Adult BLUE Heavy,gold,Hary Julieth Tejada Hoyos,Unity Jiu-jitsu,629209
 2782397,Female,Adult BLUE Heavy,silver,Abigale Rae Swanson,Alliance,589785
 2782397,Female,Adult BLUE Heavy,bronze,Ariana Natalia May,Alliance,654163
 2782397,Female,Adult BLUE Heavy,bronze,Molly Mort Aganza,Gracie Fighter,716401
+2782398,Female,Adult PURPLE Heavy,gold,Natasha Dillon,Rysk Brazilian Jiu-Jitsu,492211
+2782398,Female,Adult PURPLE Heavy,silver,Inga Boruch,Renzo Gracie Vienna,486723
+2782398,Female,Adult PURPLE Heavy,bronze,Rianna Marie Tate,Alliance,375878
+2782398,Female,Adult PURPLE Heavy,bronze,Sandra Kowalska,Gracie Barra,558578
 2782399,Female,Adult BROWN Heavy,gold,Lauriane Stavacz Afonso,Gracie Barra,387338
 2782399,Female,Adult BROWN Heavy,silver,Hannah Jade Griffith,Renzo Gracie Cape Town South Africa,466398
 2782399,Female,Adult BROWN Heavy,bronze,Anna Vyrginnia da Silva Rocha,Lucas Leite Brazilian Jiu-Jitsu,170462
 2782399,Female,Adult BROWN Heavy,bronze,Rainen Sky Cumberland,Main Quest Martial Arts,604608
+2782400,Female,Adult BLACK Heavy,gold,Maria Carolina Barón Vicentini,AOJ,127973
+2782400,Female,Adult BLACK Heavy,silver,Letícia Teixeira dos Santos,Atos Jiu-Jitsu,405690
+2782400,Female,Adult BLACK Heavy,bronze,Maia Nicole Matalon,High Noon BJJ Team,27061
+2782400,Female,Adult BLACK Heavy,bronze,Nia Vivienne Blackman,Arma,124338
 2782401,Female,Adult BLUE Super Heavy,gold,Ashley Nicole Lekas,All American MMA,747509
 2782401,Female,Adult BLUE Super Heavy,silver,Peace Lawal,R1NG BJJ,577378
 2782401,Female,Adult BLUE Super Heavy,bronze,Chika Adaora Efobi,Origem Ascend Jiu-Jitsu Academy,699728
 2782401,Female,Adult BLUE Super Heavy,bronze,Kelsey Marie Wojton,Lumber City Combat Sports,684687
+2782402,Female,Adult PURPLE Super Heavy,gold,Emily Ann Scappaticci,Detroit Jiu-Jitsu Syndicate,516078
+2782402,Female,Adult PURPLE Super Heavy,silver,Cecilia Contanza Gajardo Bucarey,GM CHILE,642800
+2782402,Female,Adult PURPLE Super Heavy,bronze,Sara Ghaffari Far,Stance,525221
+2782402,Female,Adult PURPLE Super Heavy,bronze,Kendra Halle Jensen,Logos JJ,512780
 2782403,Female,Adult BROWN Super Heavy,gold,Agatha de Souza Nigro,DreamArt,444105
 2782403,Female,Adult BROWN Super Heavy,silver,Yasmim Santana Gonçalves Santos,Alliance,426700
 2782403,Female,Adult BROWN Super Heavy,bronze,Savannah Marie Spahn,Lotus Club Arizona,184119
 2782403,Female,Adult BROWN Super Heavy,bronze,Samayyah Tzi-San Cook,Detroit Jiu-Jitsu Syndicate,512399
+2782404,Female,Adult BLACK Super Heavy,gold,Helena Crevar,Kingsway Jiu-Jitsu,186340
+2782404,Female,Adult BLACK Super Heavy,silver,Maria Luiza Fragoso Pinto Loreiro,Gracie Barra,30046
+2782404,Female,Adult BLACK Super Heavy,bronze,Laura Grace Kent,10th Planet Jiu Jitsu,183752
 2782407,Male,Master 1 BROWN Rooster,gold,Henry Anderson Tjondro,CheckMat,272550
 2782407,Male,Master 1 BROWN Rooster,silver,Cristian Molina,Lucero Jiu Jitsu Academy,125970
 2782407,Male,Master 1 BROWN Rooster,bronze,Dillon Ray Turner,Six Blades Jiu-Jitsu,482797
@@ -143,6 +354,10 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782408,Male,Master 1 BLACK Rooster,silver,Relter Lima Silva Filho,Gracie Barra,164618
 2782408,Male,Master 1 BLACK Rooster,bronze,Martin Sandoval Jr.,Renato Tavares Association,37608
 2782408,Male,Master 1 BLACK Rooster,bronze,Luis Armando Magana Gamino,Siri Brazilian Jiu-Jitsu,328285
+2782409,Male,Master 1 BLUE Light Feather,gold,Isa Kydykeev,10th Planet Jiu Jitsu,610623
+2782409,Male,Master 1 BLUE Light Feather,silver,William Kyle Timbs,Easton BJJ,451562
+2782409,Male,Master 1 BLUE Light Feather,bronze,Andrew William J. Bilicky,Renzo Gracie Ottawa,561139
+2782409,Male,Master 1 BLUE Light Feather,bronze,Patrick Anthony Aquila,10th Planet Jiu Jitsu,515254
 2782410,Male,Master 1 PURPLE Light Feather,gold,Yuan Hsiang Lee,Brasa CTA,363609
 2782410,Male,Master 1 PURPLE Light Feather,silver,Jessy Ayala,Kobo Studios,689155
 2782410,Male,Master 1 PURPLE Light Feather,bronze,Keith M Hodgson Kaiser,Jean Jacques Machado BJJ,484187
@@ -155,6 +370,10 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782412,Male,Master 1 BLACK Light Feather,silver,Aidan L. Collins,Nova União,71891
 2782412,Male,Master 1 BLACK Light Feather,bronze,Denis Gerrit Lee Beenen,Open Mat Mixed Martial Arts,114737
 2782412,Male,Master 1 BLACK Light Feather,bronze,Matias Javier Galvez Flores,Jiu-Jitsu de Barrio SCL,201800
+2782413,Male,Master 1 BLUE Feather,gold,Alejandro Javier Domínguez Domínguez,Manaus Dojô Internacional Chile,710483
+2782413,Male,Master 1 BLUE Feather,silver,Barry Robert Strohl Jr,10th Planet Jiu Jitsu,567980
+2782413,Male,Master 1 BLUE Feather,bronze,Jessie German Llamuca,Alaska South Side Jiu-Jitsu Academy,580378
+2782413,Male,Master 1 BLUE Feather,bronze,Jhett Mykle Gomez,Renzo Gracie Austin,705959
 2782414,Male,Master 1 PURPLE Feather,gold,Hugo J. Long Lin,Unity Jiu-jitsu,413708
 2782414,Male,Master 1 PURPLE Feather,silver,Anthony John Shotwell,Detroit Jiu-Jitsu Syndicate,453792
 2782414,Male,Master 1 PURPLE Feather,bronze,Jarrett Hunter Allon Diggs,Easton BJJ,431077
@@ -179,6 +398,10 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782420,Male,Master 1 BLACK Light,silver,Gabriel Marangoni de Oliveira,Brasa CTA,25032
 2782420,Male,Master 1 BLACK Light,bronze,Paolo Portaluppi Alcivar,Alliance,26984
 2782420,Male,Master 1 BLACK Light,bronze,Joshua Michael Murdock,Pedigo Submission Fighting,164840
+2782421,Male,Master 1 BLUE Middle,gold,James William Davis,Zenith BJJ,641897
+2782421,Male,Master 1 BLUE Middle,silver,Justin Thomas Strong,Cascao Jiu-Jitsu,637391
+2782421,Male,Master 1 BLUE Middle,bronze,Anderson Soares da Silva Santos,Cicero Costha Internacional,614504
+2782421,Male,Master 1 BLUE Middle,bronze,Geoffrey Kirk Alcaraz Almendras,Alliance,717520
 2782422,Male,Master 1 PURPLE Middle,gold,Nicholas William Princiotta,CheckMat,513791
 2782422,Male,Master 1 PURPLE Middle,silver,Felix Kurt Kittel,Academy Of Martial Arts Freiberg,495201
 2782422,Male,Master 1 PURPLE Middle,bronze,Donavon Nigel Greene,Team Parson Bushido Zionsville,414857
@@ -191,6 +414,10 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782424,Male,Master 1 BLACK Middle,silver,Kauan Argimon Barboza,CheckMat,32345
 2782424,Male,Master 1 BLACK Middle,bronze,Dylan Lee Royce,Movement Art,251303
 2782424,Male,Master 1 BLACK Middle,bronze,Joseph Anthony Solecki,Solecki Jiu-Jitsu,113260
+2782425,Male,Master 1 BLUE Medium Heavy,gold,Manuel Esparza,Snow Jiu-Jitsu,537346
+2782425,Male,Master 1 BLUE Medium Heavy,silver,Joshua Ryan Allio,CheckMat,635526
+2782425,Male,Master 1 BLUE Medium Heavy,bronze,Felipe Santos,Alliance,700540
+2782425,Male,Master 1 BLUE Medium Heavy,bronze,Isaac William Palmer,Barum Jiu-Jitsu,692288
 2782426,Male,Master 1 PURPLE Medium Heavy,gold,John Michael Semenuk IV,Pedigo Submission Fighting,53814
 2782426,Male,Master 1 PURPLE Medium Heavy,silver,Andrei Ciubotaru,Guigo BJJ,674168
 2782426,Male,Master 1 PURPLE Medium Heavy,bronze,Jake Michael Phelps,BEJJ,440779
@@ -203,6 +430,10 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782428,Male,Master 1 BLACK Medium Heavy,silver,Clay Landon Mayfield,Pedigo Submission Fighting,198934
 2782428,Male,Master 1 BLACK Medium Heavy,bronze,Gabriel Castro Vieira Lima,Inspirit Jiu-Jitsu Academy,46287
 2782428,Male,Master 1 BLACK Medium Heavy,bronze,Enrique Augusto March,Fight Sports,49414
+2782429,Male,Master 1 BLUE Heavy,gold,Islan Khanov,Elements Jiu-Jitsu Uk,726099
+2782429,Male,Master 1 BLUE Heavy,silver,Alejandro Gomez,Corvus Grappling Collective,541612
+2782429,Male,Master 1 BLUE Heavy,bronze,Carlos Enrique Gonzalez Alonso,Carlson Gracie Team,728837
+2782429,Male,Master 1 BLUE Heavy,bronze,Austin Thomas Pitt,Carlson Gracie Team,471658
 2782430,Male,Master 1 PURPLE Heavy,gold,Garrett Michael Adams,Tabula Rasa BJJ,745204
 2782430,Male,Master 1 PURPLE Heavy,silver,Vincent Anthony Campo,Carlson Gracie Team,451371
 2782430,Male,Master 1 PURPLE Heavy,bronze,Maxwell Keno Kumashiro,Leon Jiu Jitsu,514630
@@ -215,6 +446,10 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782432,Male,Master 1 BLACK Heavy,silver,Avery-Warren Arthur Brooks,Kingsway Jiu-Jitsu,180104
 2782432,Male,Master 1 BLACK Heavy,bronze,Stephen Gabriel Martinez,CheckMat,34900
 2782432,Male,Master 1 BLACK Heavy,bronze,Tyrone Gonsalves,Six Blades Jiu-Jitsu,40634
+2782433,Male,Master 1 BLUE Super Heavy,gold,Eric Scott Eastman,Cascao Jiu-Jitsu,723266
+2782433,Male,Master 1 BLUE Super Heavy,silver,Stephen Michael McManus,Takedown City Jiu-Jitsu Academy,662805
+2782433,Male,Master 1 BLUE Super Heavy,bronze,Kenard Michael Hird,Carlson Gracie Team,582358
+2782433,Male,Master 1 BLUE Super Heavy,bronze,Jed J. Ritchie,Absolute MMA Australia,668838
 2782434,Male,Master 1 PURPLE Super Heavy,gold,Edward Scott Fedourich,Logos JJ,574720
 2782434,Male,Master 1 PURPLE Super Heavy,silver,Jesse Remington Rennicke,Rodrigo Pinheiro,361361
 2782434,Male,Master 1 PURPLE Super Heavy,bronze,Nearoth Corwin Peterschmidt,TAC Team BJJ,747846
@@ -227,6 +462,10 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782436,Male,Master 1 BLACK Super Heavy,silver,Thomas Andrew Bracher,A L B A C O L L E C T I V E,152194
 2782436,Male,Master 1 BLACK Super Heavy,bronze,Yghor de Holanda Ianino Rocha,Familia Marcio Frank BJJ,24048
 2782436,Male,Master 1 BLACK Super Heavy,bronze,Rafael Lovato Jr.,Six Blades Jiu-Jitsu,6346
+2782437,Male,Master 1 BLUE Ultra Heavy,gold,Haris Dzan Vrabac,Detroit Jiu-Jitsu Syndicate,566167
+2782437,Male,Master 1 BLUE Ultra Heavy,silver,Assora Désir Gandola,Statera Jiu-Jitsu,603894
+2782437,Male,Master 1 BLUE Ultra Heavy,bronze,Frank Anthony Riccardi,Bayshore BJJ,731366
+2782437,Male,Master 1 BLUE Ultra Heavy,bronze,Jose Alberto Cortez Jr.,CheckMat,694294
 2782438,Male,Master 1 PURPLE Ultra Heavy,gold,Emmanouil Paragiou,Gracie Barra,518554
 2782438,Male,Master 1 PURPLE Ultra Heavy,silver,Nima Harirchian,Sabre Jiu-Jitsu Academy,515814
 2782438,Male,Master 1 PURPLE Ultra Heavy,bronze,Zurab Kelekhsaev,Cicero Costha Internacional,368833
@@ -253,6 +492,10 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782448,Female,Master 1 BLACK Light Feather,silver,Michelle S. Estrada,Essential Jiu-Jitsu,348839
 2782448,Female,Master 1 BLACK Light Feather,bronze,Elizabeth Bonani,CheckMat,35067
 2782448,Female,Master 1 BLACK Light Feather,bronze,Jazmin Hamuy Jara,CheckMat,181119
+2782449,Female,Master 1 BLUE Feather,gold,Candice Renee Mccoy,Adam Gomez Jiu-Jitsu Academy,746615
+2782449,Female,Master 1 BLUE Feather,silver,Nekane Marilyn Regan,Nova União,744073
+2782449,Female,Master 1 BLUE Feather,bronze,Amy Thi Nguyen,Unity Jiu-jitsu,705423
+2782449,Female,Master 1 BLUE Feather,bronze,Alexandra Elisabeth Helfenbein,High Altitude Martial Arts,697397
 2782450,Female,Master 1 PURPLE Feather,gold,Allene Dawn Somera,Mohler Jiu-Jitsu,467180
 2782450,Female,Master 1 PURPLE Feather,silver,Lucia Alejandra Mc Phee,80/20 Jiu-Jitsu,364332
 2782450,Female,Master 1 PURPLE Feather,bronze,Taylor Rose Wilson,Grappling Unlimited,320613
@@ -277,6 +520,10 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782456,Female,Master 1 BLACK Light,silver,Laurah Elizabeth Hallock,Super System BJJ,41397
 2782456,Female,Master 1 BLACK Light,bronze,Mishaylah Miriam Rhodes,Team SDR,363982
 2782456,Female,Master 1 BLACK Light,bronze,Priscila Batista,ECJJA,246233
+2782457,Female,Master 1 BLUE Middle,gold,Sheryl Elizabeth Quock,Midnight Jiu-Jitsu Club,719071
+2782457,Female,Master 1 BLUE Middle,silver,Leah Christine Perri,Molinaro Jiu-Jitsu,585255
+2782457,Female,Master 1 BLUE Middle,bronze,Olivia R Vaccari,BJJ Revolution Team,593826
+2782457,Female,Master 1 BLUE Middle,bronze,Deborah A Wilfong,Triumph Brazilian Jiu-Jitsu,615900
 2782458,Female,Master 1 PURPLE Middle,gold,Isabel Sophia Ford,Impact Jiu Jitsu,514290
 2782458,Female,Master 1 PURPLE Middle,silver,Briana Alexis Neuberger,TDBJJ,392146
 2782458,Female,Master 1 PURPLE Middle,bronze,Samantha Maree Brown,Brasa CTA,732639
@@ -289,6 +536,10 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782460,Female,Master 1 BLACK Middle,silver,Beatrice Z Jin,Kogaion Academy,338789
 2782460,Female,Master 1 BLACK Middle,bronze,Wendy Jean Anundson,Liborio BJJ,529551
 2782460,Female,Master 1 BLACK Middle,bronze,Erin Nicole Johnson,Iron Roots BJJ,257581
+2782461,Female,Master 1 BLUE Medium Heavy,gold,Mwanja Miyanda Masiyiwa,10th Planet Jiu Jitsu,591416
+2782461,Female,Master 1 BLUE Medium Heavy,silver,Tongxiao Zhou,4eighty Jiu-Jitsu,736757
+2782461,Female,Master 1 BLUE Medium Heavy,bronze,Reagan Joy May,Alaska South Side Jiu-Jitsu Academy,748777
+2782461,Female,Master 1 BLUE Medium Heavy,bronze,Ashley Noelle Richard,Pedigo Submission Fighting,366920
 2782462,Female,Master 1 PURPLE Medium Heavy,gold,Alivia Mae Bierley,Rodrigo Pinheiro,676789
 2782462,Female,Master 1 PURPLE Medium Heavy,silver,Yvonne Renee Galindo,Six Blades Jiu-Jitsu,472869
 2782462,Female,Master 1 PURPLE Medium Heavy,bronze,Rachel Gayle Thompson,American Jiu-Jitsu Syndicate,379205
@@ -301,6 +552,10 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782464,Female,Master 1 BLACK Medium Heavy,silver,Nadine Tavares da Silva,Siri Brazilian Jiu-Jitsu International,256418
 2782464,Female,Master 1 BLACK Medium Heavy,bronze,Jéssika Bartoli Almeida,Lucas Leite Brazilian Jiu-Jitsu,179546
 2782464,Female,Master 1 BLACK Medium Heavy,bronze,Joy Ann Pendell,Willows Jiu-Jitsu & MMA,139439
+2782465,Female,Master 1 BLUE Heavy,gold,Beatriz Rueda,CheckMat,623407
+2782465,Female,Master 1 BLUE Heavy,silver,Ciara Wilder Massingale,Zenith BJJ,579809
+2782465,Female,Master 1 BLUE Heavy,bronze,Amanda Jo Kolman,Lucas Leite/ Hustle Bjj Santa Ana,722174
+2782465,Female,Master 1 BLUE Heavy,bronze,Brittney Ann Hilton,Carlson Gracie Team,717743
 2782466,Female,Master 1 PURPLE Heavy,gold,Kayla Akili Elladae,Echo Rogue Jiu-Jitsu,664936
 2782466,Female,Master 1 PURPLE Heavy,silver,Justine Renee Carneiro,CheckMat,656524
 2782466,Female,Master 1 PURPLE Heavy,bronze,Christina Jean Mandello,TABJJ / Honeybadger BJJ,609236
@@ -502,13 +757,21 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782552,Male,Master 3 BLACK Feather,silver,Jesse Mountain Brock,SBG International (SBGI),241241
 2782552,Male,Master 3 BLACK Feather,bronze,Kaisar Adilevich Saulebayev,Komainu Gym Reno,145946
 2782552,Male,Master 3 BLACK Feather,bronze,Francesco DiMartino II,Komainu Gym Reno,375537
+2782553,Male,Master 3 BLUE Light,gold,Aleksandr Kairov,Italia RS Jiu-Jitsu Team,734302
+2782553,Male,Master 3 BLUE Light,silver,Ramon Baez,Carlson Gracie Team,522586
+2782553,Male,Master 3 BLUE Light,bronze,Eric Robert Hemmingson,10th Planet Jiu Jitsu,677382
+2782553,Male,Master 3 BLUE Light,bronze,Franklin Armando Lopez Chavez,GF Team,591504
+2782554,Male,Master 3 PURPLE Light,gold,Cosme Da Silva Lima,Nova União,552982
+2782554,Male,Master 3 PURPLE Light,silver,Jose Rafael Garnica Romero,Cicero Costha Internacional,570435
+2782554,Male,Master 3 PURPLE Light,bronze,Israel Paredes,Pablo Silva BJJ,267852
+2782554,Male,Master 3 PURPLE Light,bronze,Kyle William Kautzman,Fulcrum Jiu-Jitsu Academy,147251
 2782555,Male,Master 3 BROWN Light,gold,Tyler Wayne Moran,Tabula Rasa BJJ,481021
 2782555,Male,Master 3 BROWN Light,silver,Giacomo Gomiero,Gracie Barra,694224
 2782555,Male,Master 3 BROWN Light,bronze,Brian Keith Work,Gracie Barra,419711
 2782555,Male,Master 3 BROWN Light,bronze,Walker Woodson Shiflet,CheckMat,527745
 2782556,Male,Master 3 BLACK Light,gold,Erick Vinicius Raposo,Inicio Jiu-Jitsu,7945
 2782556,Male,Master 3 BLACK Light,silver,Diego Bispo Conceição,Ares BJJ Diego Bispo Academy,16639
-2782556,Male,Master 3 BLACK Light,bronze,Daniel Fernando Alvarez Malvino,Nova União,28004
+2782556,Male,Master 3 BLACK Light,bronze,James Randall Guyton,AOJ,29043
 2782556,Male,Master 3 BLACK Light,bronze,Christopher James Dolan,Unity Jiu-jitsu,69363
 2782558,Male,Master 3 PURPLE Middle,gold,Justice Casey Coleman,Street Sports BJJ,525214
 2782558,Male,Master 3 PURPLE Middle,silver,Gregory Joseph Mangan,Arashi Do Behring Jiu-Jitsu,644206
@@ -627,6 +890,8 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782600,Female,Master 3 BLACK Medium Heavy,silver,Carly Michael Rangel,Zenith BJJ,111470
 2782600,Female,Master 3 BLACK Medium Heavy,bronze,Lydia Kathleen Arguelles,Unique Logic Jiu-Jitsu HQ,448098
 2782600,Female,Master 3 BLACK Medium Heavy,bronze,Tammi Ngoc Chu,One Jiu-Jitsu USA,300824
+2782601,Female,Master 3 BLUE Heavy,gold,Tabitha Lynn Beltran Moscoso,Foundry BJJ,475943
+2782601,Female,Master 3 BLUE Heavy,silver,Marissa Janelle Garrett,CDA Jiu-Jitsu,531998
 2782602,Female,Master 3 PURPLE Heavy,gold,Courtney Cochran,Gracie Barra,445311
 2782602,Female,Master 3 PURPLE Heavy,silver,Kyle Lang Callard,Six Blades Jiu-Jitsu,463797
 2782602,Female,Master 3 PURPLE Heavy,bronze,Maria Robles Mcbride,TRUJITSU,364096
@@ -647,6 +912,12 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782608,Female,Master 3 BLACK Super Heavy,bronze,Allison Elaine Smith,Vicente Jr. Team,463373
 2782614,Male,Master 4 PURPLE Light Feather,gold,Carlos Sordo Callejo,MC Unit Academy,632721
 2782614,Male,Master 4 PURPLE Light Feather,silver,Rance Ballard Wilbourn,Pyramid Jiu-Jitsu,556476
+2782616,Male,Master 4 BLACK Light Feather,gold,Jeysen Santiago dos Santos,Jeysen Santiago BJJ,22280
+2782616,Male,Master 4 BLACK Light Feather,silver,Pele T. K. L. Nguyen,Euro 360 Jiu-Jitsu,39205
+2782616,Male,Master 4 BLACK Light Feather,bronze,Cary Lee Bingham,Brasa CTA,147005
+2782616,Male,Master 4 BLACK Light Feather,bronze,Justin B. Court,Team Shawn Hammonds,33922
+2782617,Male,Master 4 BLUE Feather,gold,,,
+2782617,Male,Master 4 BLUE Feather,silver,Robert Lloyd Hadley,Vargas Jiu-Jitsu AZ,723249
 2782618,Male,Master 4 PURPLE Feather,gold,Paul Michael Adams,Team James Clingerman,558932
 2782618,Male,Master 4 PURPLE Feather,silver,Mark Timonera,Hybrid Jiu-Jitsu,578792
 2782618,Male,Master 4 PURPLE Feather,bronze,Randy Eugene Dorrell Jr.,Texas Punishment Crew,168689
@@ -654,13 +925,25 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782619,Male,Master 4 BROWN Feather,silver,Ryan William Becker,Carlson Gracie Team,317111
 2782619,Male,Master 4 BROWN Feather,bronze,Joseph Douglas Deal IV,Yamasaki Academy,278229
 2782619,Male,Master 4 BROWN Feather,bronze,Billy Sieng Phong,AOJ,291632
+2782620,Male,Master 4 BLACK Feather,gold,Ivanilson Luis Silva Baldez,Gracie Barra,27978
+2782620,Male,Master 4 BLACK Feather,silver,Spencer Daniel Hewitt,CheckMat,16179
+2782620,Male,Master 4 BLACK Feather,bronze,Rodney Lee Asentista,Brasa CTA,422212
+2782620,Male,Master 4 BLACK Feather,bronze,Leigh J. Remedios,R1NG BJJ,122812
 2782621,Male,Master 4 BLUE Light,gold,David Alan Torza,Zenith BJJ,642648
 2782621,Male,Master 4 BLUE Light,silver,Kelly Ryan McCurdy,Detroit Jiu-Jitsu Syndicate,637767
 2782621,Male,Master 4 BLUE Light,bronze,Nathan G. Thorp,XCMMA,581666
+2782622,Male,Master 4 PURPLE Light,gold,Benjamin Jacob Richards,Impact Jiu Jitsu,711987
+2782622,Male,Master 4 PURPLE Light,silver,Rod Martin Garcia,Unity Jiu-jitsu,423416
+2782622,Male,Master 4 PURPLE Light,bronze,Adrian Roy Ramiscal Santos,AOJ,582661
+2782622,Male,Master 4 PURPLE Light,bronze,Marc Duane Glanville,Double Five,471318
 2782623,Male,Master 4 BROWN Light,gold,Bryan Robert Lundman,Gracie Barra,430548
 2782623,Male,Master 4 BROWN Light,silver,Dustin Michael Czapla,GF Team,452932
 2782623,Male,Master 4 BROWN Light,bronze,James Duncan Watts,CheckMat,220416
 2782623,Male,Master 4 BROWN Light,bronze,David Burke Blaser,CheckMat,418991
+2782624,Male,Master 4 BLACK Light,gold,Marcos Alejandro Torregrosa,Yemaso BJJ,28859
+2782624,Male,Master 4 BLACK Light,silver,Leandro Manhães Paes,Renato Tavares Association,7556
+2782624,Male,Master 4 BLACK Light,bronze,Roberto Daniel Martinez,San Antonio Jiu-Jitsu Syndicate,41240
+2782624,Male,Master 4 BLACK Light,bronze,Benjamin Joel Zapata,Team Zapata,64747
 2782625,Male,Master 4 BLUE Middle,gold,Daniel Don Katz,Carlson Gracie Team,645594
 2782625,Male,Master 4 BLUE Middle,silver,Bryce Whitney Kerr,Lotus Club Arizona,516243
 2782625,Male,Master 4 BLUE Middle,bronze,Matthew James Recore,Team Maxwell,711200
@@ -673,30 +956,58 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782627,Male,Master 4 BROWN Middle,silver,Ramon T. Duenas,New Creation Jiu-Jitsu Academy,412404
 2782627,Male,Master 4 BROWN Middle,bronze,Craig Lee Thomas,CFS BJJ,482738
 2782627,Male,Master 4 BROWN Middle,bronze,Danny Lewis Waters,Vicente Jr. Team,436460
+2782628,Male,Master 4 BLACK Middle,gold,Leonardo Souza Melo,Nova União,4059
+2782628,Male,Master 4 BLACK Middle,silver,Israel Reyes,Movimento,29465
+2782628,Male,Master 4 BLACK Middle,bronze,Conor Kettle Heun,10th Planet Jiu Jitsu,37600
+2782628,Male,Master 4 BLACK Middle,bronze,Rafael Hildebrandt Dias,Fight Sports,408374
 2782629,Male,Master 4 BLUE Medium Heavy,gold,Donovan Nicolas Pignatiello,CheckMat,618971
 2782629,Male,Master 4 BLUE Medium Heavy,silver,Jesse Nathaniel Reed,Double Dragon POJ,745417
 2782629,Male,Master 4 BLUE Medium Heavy,bronze,James Sonsik Jr Ha,CDA Jiu-Jitsu,744824
 2782629,Male,Master 4 BLUE Medium Heavy,bronze,Kyu Han Lee,Tabula Rasa BJJ,708344
+2782630,Male,Master 4 PURPLE Medium Heavy,gold,Peter Alan Wisniewski,Lotus Club Arizona,386676
+2782630,Male,Master 4 PURPLE Medium Heavy,silver,David Patrick Coughran,NW Legend Jiu-Jitsu Academy,517480
+2782630,Male,Master 4 PURPLE Medium Heavy,bronze,Nicholas John Rouse,CSW,562492
+2782630,Male,Master 4 PURPLE Medium Heavy,bronze,Lucas Tomlinson Baker,Charlotte Jiu-Jitsu Academy,586100
 2782631,Male,Master 4 BROWN Medium Heavy,gold,Matthew Lee Stanton,Fulcrum Jiu-Jitsu Academy,407411
 2782631,Male,Master 4 BROWN Medium Heavy,silver,James Lee Dodge,Alliance,669802
 2782631,Male,Master 4 BROWN Medium Heavy,bronze,Ryan James Smith,Pacific Top Team Vernon,509375
 2782631,Male,Master 4 BROWN Medium Heavy,bronze,Dilor Mendes Pacheco,Gracie Barra,290707
+2782632,Male,Master 4 BLACK Medium Heavy,gold,Fredson Paixão da Silva Melo,Fredson Paixao BJJ Las Vegas,478
+2782632,Male,Master 4 BLACK Medium Heavy,silver,Luciano Gerson de Castro Ferreira,Nova União,281818
+2782632,Male,Master 4 BLACK Medium Heavy,bronze,Arturo Espinoza-Bernardino,Reno Jiu-Jitsu Collective,80963
+2782632,Male,Master 4 BLACK Medium Heavy,bronze,Florentino Jr Martinez,Carlson Gracie Team,61024
 2782633,Male,Master 4 BLUE Heavy,gold,David Yu Kuen Yuan,10th Planet Jiu Jitsu,683642
 2782633,Male,Master 4 BLUE Heavy,silver,Aaron Mchael Mailey,Pedigo Submission Fighting,746744
 2782633,Male,Master 4 BLUE Heavy,bronze,Alan Patrick Connealy,Sabre Jiu-Jitsu Academy,732595
 2782633,Male,Master 4 BLUE Heavy,bronze,Ryan Larry Maples,PNW Vanguard Brazilian Jiu-Jitsu,671324
+2782634,Male,Master 4 PURPLE Heavy,gold,Shaun Richard Lindsay,Magalit Brazilian Jiu-Jitsu,486766
+2782634,Male,Master 4 PURPLE Heavy,silver,Corey John Hopkins,GF Team,515032
+2782634,Male,Master 4 PURPLE Heavy,bronze,John Morgan Hay,Alliance,569802
+2782634,Male,Master 4 PURPLE Heavy,bronze,David Michael Bain,Alliance,528310
 2782635,Male,Master 4 BROWN Heavy,gold,Edmund Ray Gifford Jr,Alliance,530806
 2782635,Male,Master 4 BROWN Heavy,silver,Bryan Gregg Lashelle,Komainu Gym Reno,377491
 2782635,Male,Master 4 BROWN Heavy,bronze,Lerrod E. Smalls,Masterskya,321697
 2782635,Male,Master 4 BROWN Heavy,bronze,Adam C. Treat,10th Planet Jiu Jitsu,484155
+2782636,Male,Master 4 BLACK Heavy,gold,Eric Rene Marentette,Detroit Jiu-Jitsu Syndicate,44185
+2782636,Male,Master 4 BLACK Heavy,silver,Felipe Vigato-Mota,OXY,9543
+2782636,Male,Master 4 BLACK Heavy,bronze,Igor Araújo Ferreira de Castro,Igor Araujo BJJ,7772
+2782636,Male,Master 4 BLACK Heavy,bronze,Carlos Baruch C. Ferreira,Baruch BJJ,1377
 2782637,Male,Master 4 BLUE Super Heavy,gold,Rocky Hudson Williams,Cascao Jiu-Jitsu,630553
 2782637,Male,Master 4 BLUE Super Heavy,silver,Joseph Warren Iredell,Alliance,523643
 2782637,Male,Master 4 BLUE Super Heavy,bronze,Brian David Miller,Cascao Jiu-Jitsu,711147
 2782637,Male,Master 4 BLUE Super Heavy,bronze,Dudley Lindale Jr Thurmond,Denver Modern Jiu-Jitsu,750409
+2782638,Male,Master 4 PURPLE Super Heavy,gold,William Maury Hildbold,Renzo Gracie Academy,425967
+2782638,Male,Master 4 PURPLE Super Heavy,silver,Jeffrey William Kisilowsky,Flash Acadamy,593230
+2782638,Male,Master 4 PURPLE Super Heavy,bronze,Harry Daniel Lamping,Zenith BJJ,459211
+2782638,Male,Master 4 PURPLE Super Heavy,bronze,Joe Michael koster II,Primate Jiu-Jitsu,542621
 2782639,Male,Master 4 BROWN Super Heavy,gold,Aaron Harold Stroman,Marathon MMA,289840
 2782639,Male,Master 4 BROWN Super Heavy,silver,Chad Jason Rybar,CheckMat,483090
 2782639,Male,Master 4 BROWN Super Heavy,bronze,Charlie Dee Gunel,Lotus Club Arizona,290210
 2782639,Male,Master 4 BROWN Super Heavy,bronze,Jason Sy Balavram,Atos Jiu-Jitsu,369497
+2782640,Male,Master 4 BLACK Super Heavy,gold,Omar Sabha,Triunfo Brazilian Jiu Jitsu,35249
+2782640,Male,Master 4 BLACK Super Heavy,silver,Luke Robert Harris,Hayabusa Jiu-Jitsu,61109
+2782640,Male,Master 4 BLACK Super Heavy,bronze,Raul Francisco Jimenez,Studio76 Jiu-Jitsu Las Vegas,36325
+2782640,Male,Master 4 BLACK Super Heavy,bronze,Brett W Oteri,Gianeis - The Lab Oteri BJJ,68542
 2782642,Male,Master 4 PURPLE Ultra Heavy,gold,John Robert Christian,Big Brothers,570765
 2782642,Male,Master 4 PURPLE Ultra Heavy,silver,Piotr Krzysztof Kurkus,Brasa CTA,285779
 2782642,Male,Master 4 PURPLE Ultra Heavy,bronze,Kenneth Allen Holcomb,10th Planet Jiu Jitsu,703372
@@ -705,13 +1016,24 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782643,Male,Master 4 BROWN Ultra Heavy,silver,Justin C. Smith,Academia Jiu-Jitsu,732209
 2782643,Male,Master 4 BROWN Ultra Heavy,bronze,Matthew Thomas Church,DreamArt,435057
 2782643,Male,Master 4 BROWN Ultra Heavy,bronze,Kevin Daniel Richardson,Brasa CTA,391693
+2782644,Male,Master 4 BLACK Ultra Heavy,gold,David James Margraf,Defiant Jiu-Jitsu,50125
+2782644,Male,Master 4 BLACK Ultra Heavy,silver,Michael W. Rethmeyer Jr,Kronos BJJ HQ,27575
+2782644,Male,Master 4 BLACK Ultra Heavy,bronze,Michael Paul Guidry Jr,Camarillo Jiu-Jitsu,594733
+2782644,Male,Master 4 BLACK Ultra Heavy,bronze,Scott M. Gierlich,Nova União,44342
 2782649,Female,Master 4 BLUE Light Feather,gold,Melanie Benoza San Juan,Brasa CTA,585211
 2782649,Female,Master 4 BLUE Light Feather,silver,Anh Hamilton,Campeão United Jiu-Jitsu,709429
 2782650,Female,Master 4 PURPLE Light Feather,gold,Honey-Lou Timonera,Hybrid Jiu-Jitsu,532318
 2782650,Female,Master 4 PURPLE Light Feather,silver,Yujia Sylvia Huo,Lucas Leite Brazilian Jiu-Jitsu,529971
 2782650,Female,Master 4 PURPLE Light Feather,bronze,Olga Valerievna Mendoza,10th Planet Jiu Jitsu,545297
+2782653,Female,Master 4 BLUE Feather,gold,Mina Daryoushfar,Pedigo Submission Fighting,597193
+2782653,Female,Master 4 BLUE Feather,silver,Sandrine Villareal Springer,GF Team,581222
+2782653,Female,Master 4 BLUE Feather,bronze,Valerie Hsueh Ping Ly,XCMMA,521607
 2782655,Female,Master 4 BROWN Feather,gold,Chantelle Louise Doucette,Alliance,639697
 2782655,Female,Master 4 BROWN Feather,silver,Amy Louise Appugliese,Proving Grounds Jiu-Jitsu,570986
+2782656,Female,Master 4 BLACK Feather,gold,Piia Tellervo Iivonen,SJJA Jiu-Jitsu Academy,277771
+2782656,Female,Master 4 BLACK Feather,silver,Mio Marissa Strong,Unified Jiu Jitsu,83314
+2782656,Female,Master 4 BLACK Feather,bronze,Katherine E. Acevedo,Abusado Team,554152
+2782656,Female,Master 4 BLACK Feather,bronze,Monica Renee Allen,Brasa CTA,285142
 2782657,Female,Master 4 BLUE Light,gold,Samanta Maffei,MatSide Jiu-Jitsu,613536
 2782657,Female,Master 4 BLUE Light,silver,Carolanne Croft,Brasa CTA,674003
 2782657,Female,Master 4 BLUE Light,bronze,Karina Ibarra Aranda,Six Blades Jiu-Jitsu,702222
@@ -719,6 +1041,10 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782659,Female,Master 4 BROWN Light,gold,Rebecca Leigh Sharples,Team Parson Bushido Zionsville,330441
 2782659,Female,Master 4 BROWN Light,silver,Marie Ann Choi,One Jiu-Jitsu USA,453271
 2782659,Female,Master 4 BROWN Light,bronze,Nisanne Rassie,Hurricane Jiu-Jitsu,306762
+2782660,Female,Master 4 BLACK Light,gold,Ariana Kartika Chandra,The Cave Academy Pacifica,239592
+2782660,Female,Master 4 BLACK Light,silver,Gabriela Dolores Muller,Cascao Jiu-Jitsu,44441
+2782660,Female,Master 4 BLACK Light,bronze,Darla L. Sedlacek,Hurricane Jiu-Jitsu,144553
+2782660,Female,Master 4 BLACK Light,bronze,Elisa Waters,Telari,309678
 2782661,Female,Master 4 BLUE Middle,gold,Patricia Lee Traenkle,Aaron Ace Reis Jiu-Jitsu,632717
 2782661,Female,Master 4 BLUE Middle,silver,Monika Padocz,Brasa CTA,719225
 2782661,Female,Master 4 BLUE Middle,bronze,Natasha Pia Machado,American Top Team Portland,647586
@@ -727,15 +1053,33 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782662,Female,Master 4 PURPLE Middle,silver,Deborah Haewon Chun-Stevens,Cleber Jiu-Jitsu Visalia,684311
 2782662,Female,Master 4 PURPLE Middle,bronze,Rebecca Carol Rutherford,Veneration Brazilian Jiu-Jitsu Kenosha,291590
 2782662,Female,Master 4 PURPLE Middle,bronze,Eman Zeinaty Ephithite,Lucero Jiu Jitsu Academy,419307
+2782664,Female,Master 4 BLACK Middle,gold,Heidi Renee Garwood,Carlson Gracie Team,214170
+2782664,Female,Master 4 BLACK Middle,silver,Christine Louise Brothwell,Pedigo Submission Fighting,51785
+2782664,Female,Master 4 BLACK Middle,bronze,Angela Marie Shepherd,90/EIGHT BJJ,228563
+2782668,Female,Master 4 BLACK Medium Heavy,gold,Marion Elizabeth Reneau,Unique Logic Jiu-Jitsu HQ,37916
+2782668,Female,Master 4 BLACK Medium Heavy,silver,Chelsea L. Valenzo Duggan,TAC Team BJJ,391518
+2782680,Male,Master 5 BLACK Rooster,gold,Jerel C. T. Tengan,El Dorado Hills Jiu-Jitsu,58703
+2782680,Male,Master 5 BLACK Rooster,silver,Eisaku Kawamura,Paraestra Koiwa,217157
 2782682,Male,Master 5 PURPLE Light Feather,gold,Bion Kim,Capital Jiu-Jitsu,537588
 2782682,Male,Master 5 PURPLE Light Feather,silver,Jasper Park,Sim Go Academy,634219
 2782683,Male,Master 5 BROWN Light Feather,gold,Hirohisa Naito,Renzo Gracie Academy,301094
 2782683,Male,Master 5 BROWN Light Feather,silver,Danilo Secchi,MatSide Jiu-Jitsu,446263
+2782684,Male,Master 5 BLACK Light Feather,gold,Omar Antonio Lima Salum Junior,Gracie Humaita,973
+2782684,Male,Master 5 BLACK Light Feather,silver,Kiet Khiu Anh Se,El Dorado Hills Jiu-Jitsu,242315
+2782684,Male,Master 5 BLACK Light Feather,bronze,Jeffrey D Macatangay,Isla Jiu-Jitsu Academy,58568
 2782685,Male,Master 5 BLUE Feather,gold,Leandro de Araújo Arruda,White House Jiu-Jitsu School,743191
 2782685,Male,Master 5 BLUE Feather,silver,Chad Nobuo Otake,Brasa CTA,516733
+2782686,Male,Master 5 PURPLE Feather,gold,Héctor Eduardo Salinas,Jovany Varela Competition Team Mexico,645506
+2782686,Male,Master 5 PURPLE Feather,silver,Craig Scott Henry,Six Blades Jiu-Jitsu,503762
+2782686,Male,Master 5 PURPLE Feather,bronze,Laurent Xavier Belan,Donosti BJJ Spain,546033
+2782686,Male,Master 5 PURPLE Feather,bronze,Dustin Grey Shearon,Charlotte Jiu-Jitsu Academy,478547
 2782687,Male,Master 5 BROWN Feather,gold,Jon Davis Pruett,Team Ferreira BJJ,347196
 2782687,Male,Master 5 BROWN Feather,silver,Arthur Hsu,Sim Go Academy,225291
 2782687,Male,Master 5 BROWN Feather,bronze,Elijah Sacra,Veneration BJJ,252940
+2782688,Male,Master 5 BLACK Feather,gold,Frank Anthony Curreri Forza,Zenith BJJ,28043
+2782688,Male,Master 5 BLACK Feather,silver,Douglas Guncet,CheckMat,199715
+2782688,Male,Master 5 BLACK Feather,bronze,Javier Enrique Feliubadaló Segovia,Cicero Costha Internacional,121942
+2782688,Male,Master 5 BLACK Feather,bronze,Stasko Harper,Legacy Jiu-Jitsu - Team Alberto Crane,128606
 2782689,Male,Master 5 BLUE Light,gold,Rocky B Rochford,Bruno Bastos BJJ Midland,615712
 2782689,Male,Master 5 BLUE Light,silver,Charles Frank Klahm IV,GF Team,584625
 2782689,Male,Master 5 BLUE Light,bronze,Miguel Jurado,CheckMat,559188
@@ -748,6 +1092,10 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782691,Male,Master 5 BROWN Light,silver,Aaron Sacra,The Match Champ USA,663514
 2782691,Male,Master 5 BROWN Light,bronze,Roberto Javier Crosa Erroyzarena,New School Kaizen BJJ Club,436155
 2782691,Male,Master 5 BROWN Light,bronze,Terence Eugene Hendricks Jr.,Alliance,161985
+2782692,Male,Master 5 BLACK Light,gold,Allen R E Bolen III,Carlson Gracie Team,419579
+2782692,Male,Master 5 BLACK Light,silver,Suyan Lopes Queiroz,Carlson Gracie Team,394
+2782692,Male,Master 5 BLACK Light,bronze,Christopher Basil Matthews,San Antonio Jiu-Jitsu Syndicate,41154
+2782692,Male,Master 5 BLACK Light,bronze,Ulric Szabo,Brasa CTA,53355
 2782693,Male,Master 5 BLUE Middle,gold,Thomas David Pena,Banana Jiu-Jitsu,603896
 2782693,Male,Master 5 BLUE Middle,silver,Carl M Watts,Movimento,560920
 2782693,Male,Master 5 BLUE Middle,bronze,Michael Patrick Tecci,CheckMat,549395
@@ -760,14 +1108,26 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782695,Male,Master 5 BROWN Middle,silver,Vernon C. Alcoser Jr,Renzo Gracie Academy,483854
 2782695,Male,Master 5 BROWN Middle,bronze,Jeffrey Albert Blake,Carlson Gracie Team,609384
 2782695,Male,Master 5 BROWN Middle,bronze,Kleber Luiz da Silva,GF Team,247098
+2782696,Male,Master 5 BLACK Middle,gold,Jason McAlpine,OMB,343681
+2782696,Male,Master 5 BLACK Middle,silver,Leonardo Enrique Gonzalez Mendieta,Leonardo González - Leão BJJ,36696
+2782696,Male,Master 5 BLACK Middle,bronze,Douglas Dale Moore,Relson Gracie,33170
+2782696,Male,Master 5 BLACK Middle,bronze,Aaron Randall Martin,Carlson Gracie Team,148693
 2782697,Male,Master 5 BLUE Medium Heavy,gold,Scott J Walter,Savage Citizen Jiu-Jitsu Academy,628502
 2782697,Male,Master 5 BLUE Medium Heavy,silver,Joseph Kent Thomas,Mixed Grappling Arts,468816
 2782697,Male,Master 5 BLUE Medium Heavy,bronze,Michael Shawn Gray,10th Planet Jiu Jitsu,684607
 2782697,Male,Master 5 BLUE Medium Heavy,bronze,Thuc-Vu Tran Chau,10th Planet Jiu Jitsu,469255
+2782698,Male,Master 5 PURPLE Medium Heavy,gold,Michael Douglas Casper,CSW,526882
+2782698,Male,Master 5 PURPLE Medium Heavy,silver,Frederick Thomas Jr,Subconscious BJJ,591317
+2782698,Male,Master 5 PURPLE Medium Heavy,bronze,Alan E Sirgy,CheckMat,593882
+2782698,Male,Master 5 PURPLE Medium Heavy,bronze,Janae Marie Kroczaleski,Detroit Jiu-Jitsu Syndicate,404411
 2782699,Male,Master 5 BROWN Medium Heavy,gold,Marcus Colby Stokes,XCMMA,546610
 2782699,Male,Master 5 BROWN Medium Heavy,silver,Andre J. Camelli,TDBJJ,411243
 2782699,Male,Master 5 BROWN Medium Heavy,bronze,Gianluca Castellani,Brasa CTA,366291
 2782699,Male,Master 5 BROWN Medium Heavy,bronze,Brian Draper Price,Gracie Humaita,422204
+2782700,Male,Master 5 BLACK Medium Heavy,gold,Christopher Allen Easter,San Antonio Jiu-Jitsu Syndicate,29101
+2782700,Male,Master 5 BLACK Medium Heavy,silver,Jose Guillermo Salas,Salas Jiu-Jitsu,27595
+2782700,Male,Master 5 BLACK Medium Heavy,bronze,Zinoviy Turanskiy,TAC Team BJJ,351653
+2782700,Male,Master 5 BLACK Medium Heavy,bronze,Thomas Edwin Lynn,Carlson Gracie Team,37355
 2782701,Male,Master 5 BLUE Heavy,gold,Adam Dukes Lassiter,Gracie Barra,742477
 2782701,Male,Master 5 BLUE Heavy,silver,Robert John Makoutz,Carlson Gracie Team,522612
 2782701,Male,Master 5 BLUE Heavy,bronze,James Gregory Aftosmis,GF Team,675252
@@ -779,6 +1139,10 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782703,Male,Master 5 BROWN Heavy,silver,Myron Baxter Hobson,Queen City Grappling Club,597580
 2782703,Male,Master 5 BROWN Heavy,bronze,Tony Monchinski,The Nexus Collective,747166
 2782703,Male,Master 5 BROWN Heavy,bronze,John Thomas Walsh,Six Blades Jiu-Jitsu,357507
+2782704,Male,Master 5 BLACK Heavy,gold,Daniel Druker,Fight Sports,110341
+2782704,Male,Master 5 BLACK Heavy,silver,Travers Hunter Collins,Gracie Barra,510732
+2782704,Male,Master 5 BLACK Heavy,bronze,Fábio Kroeff Cardoso,Scorpyon Jiu-Jitsu,82320
+2782704,Male,Master 5 BLACK Heavy,bronze,Jonathan Chan,El Dorado Hills Jiu-Jitsu,147857
 2782705,Male,Master 5 BLUE Super Heavy,gold,Jeffrey Andrew Wiscombe,Proving Grounds Jiu-Jitsu,712323
 2782705,Male,Master 5 BLUE Super Heavy,silver,Mitchell David Potterf IV,Relson Gracie,600447
 2782705,Male,Master 5 BLUE Super Heavy,bronze,Scot N Cooper,Black Cat Jiu-Jitsu,607590
@@ -791,6 +1155,10 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782707,Male,Master 5 BROWN Super Heavy,silver,Tony Santo Russo,Inicio Jiu-Jitsu,410031
 2782707,Male,Master 5 BROWN Super Heavy,bronze,Douglas William Clark,Carlson Gracie Team,471245
 2782707,Male,Master 5 BROWN Super Heavy,bronze,Cory W. Barton,McVicker's BJJ,188987
+2782708,Male,Master 5 BLACK Super Heavy,gold,Gustavo Lindgren Machado da Silva,Gracie Barra,25043
+2782708,Male,Master 5 BLACK Super Heavy,silver,Anthony David Kell,Kells Jiu-Jitsu,330185
+2782708,Male,Master 5 BLACK Super Heavy,bronze,Thorin Oakenshield Ryan,Ralph Gracie,35132
+2782708,Male,Master 5 BLACK Super Heavy,bronze,Jarrod Anthony Serre,Detroit Jiu-Jitsu Syndicate,67644
 2782709,Male,Master 5 BLUE Ultra Heavy,gold,Timothy Joseph Hayden,Carlson Gracie Team,664545
 2782709,Male,Master 5 BLUE Ultra Heavy,silver,Stéphane Joseph Pierre Constant,NRFight,737656
 2782709,Male,Master 5 BLUE Ultra Heavy,bronze,Kenneth Allen Horwitz,TAC Team BJJ,692957
@@ -799,11 +1167,22 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782711,Male,Master 5 BROWN Ultra Heavy,gold,Bryant Shane Kimble,The Rebellion - Team Conquest,413240
 2782711,Male,Master 5 BROWN Ultra Heavy,silver,Robert Lee Frye,Gracie Barra,493543
 2782711,Male,Master 5 BROWN Ultra Heavy,bronze,Ricky James Savage,Dean Lister Jiu-Jitsu,380176
+2782712,Male,Master 5 BLACK Ultra Heavy,gold,Timothy Stuart Rennick,Carlson Gracie Team,233769
+2782712,Male,Master 5 BLACK Ultra Heavy,silver,Romero Alves Amancio,CheckMat,86303
+2782712,Male,Master 5 BLACK Ultra Heavy,bronze,Sergio Carlos Rodriguez,Gracie Barra,53770
+2782712,Male,Master 5 BLACK Ultra Heavy,bronze,Ismael Souza,Iron-X Brazilian Jiu-Jitsu,1249
+2782724,Female,Master 5 BLACK Feather,gold,Jan Misao Combs,Relson Gracie,147058
+2782724,Female,Master 5 BLACK Feather,silver,Tamalyn Megumi Fisher,CheckMat,471758
 2782741,Female,Master 5 BLUE Super Heavy,gold,Autumn Dawn Davidson,Pedigo Submission Fighting,533408
 2782741,Female,Master 5 BLUE Super Heavy,silver,Latoya Ewert,Jiu-Jitsu Haus,503442
+2782748,Male,Master 6 BLACK Rooster,gold,Yoshihiro Fujita,Fujita Jiu-Jitsu,11855
+2782748,Male,Master 6 BLACK Rooster,silver,Richard Ac Hess,Rigan Machado,530405
 2782751,Male,Master 6 BROWN Light Feather,gold,Richard Scott Balkin,Soul Fighters BJJ,396318
 2782751,Male,Master 6 BROWN Light Feather,silver,William Peter Macy,Balance,369797
 2782751,Male,Master 6 BROWN Light Feather,bronze,Richard Ray Miller,7n7 Concept BJJ,182796
+2782752,Male,Master 6 BLACK Light Feather,gold,Sop Mu Huh,Alliance,51932
+2782752,Male,Master 6 BLACK Light Feather,silver,Jeremias Cassemiro Alves Silva,Campeões Esperança Jiu-Jitsu Team,984
+2782752,Male,Master 6 BLACK Light Feather,bronze,Kirk Jason Carinio,Pedro Sauer Team,471833
 2782753,Male,Master 6 BLUE Feather,gold,Manuel Yfrain Jimenez Gonzalez,Jay Pages BJJ & MMA,639260
 2782753,Male,Master 6 BLUE Feather,silver,Sean M. Binkley,R.E. Training Center USA,601772
 2782753,Male,Master 6 BLUE Feather,bronze,Mark Thomas Chang,Stout PGH - Team Renzo Gracie,427746
@@ -812,6 +1191,9 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782755,Male,Master 6 BROWN Feather,silver,Slawomir Robert Banach,Total Center Lahti,460555
 2782755,Male,Master 6 BROWN Feather,bronze,Jeffrey Glenn Rutherford,Veneration Brazilian Jiu-Jitsu Kenosha,291588
 2782755,Male,Master 6 BROWN Feather,bronze,Dean Rosettani,Canada Pura BJJ,598174
+2782756,Male,Master 6 BLACK Feather,gold,Richard Ge Keong Masato Ho,Ralph Gracie,372035
+2782756,Male,Master 6 BLACK Feather,silver,Scott Edward Thomas,Groundstone BJJ - Fredson Paixao BJJA,749986
+2782756,Male,Master 6 BLACK Feather,bronze,Robert James Romero,Gracie Barra,54048
 2782758,Male,Master 6 PURPLE Light,gold,Stephen Bradford Horton,SBG International (SBGI),651641
 2782758,Male,Master 6 PURPLE Light,silver,James Andrew Nield,JR Academy,572555
 2782758,Male,Master 6 PURPLE Light,bronze,Paul Askew,American Top Team Portland,333701
@@ -820,6 +1202,10 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782759,Male,Master 6 BROWN Light,silver,Gordon K. T. Chan,Brasa CTA,36210
 2782759,Male,Master 6 BROWN Light,bronze,James Norman Kinyon,Alliance,511133
 2782759,Male,Master 6 BROWN Light,bronze,Paul Anthony Malcolm,210 Jiu-Jitsu,296446
+2782760,Male,Master 6 BLACK Light,gold,James Whyte IV,Inicio Jiu-Jitsu,36909
+2782760,Male,Master 6 BLACK Light,silver,John P. Nelson,Alliance,51008
+2782760,Male,Master 6 BLACK Light,bronze,Harold Jerome Cardona Jr,O.M.A.,346306
+2782760,Male,Master 6 BLACK Light,bronze,Anthony Leonard Vitullo,Gracie One HQ,174387
 2782761,Male,Master 6 BLUE Middle,gold,Jason Watson McClelland,10th Planet Jiu Jitsu,674767
 2782761,Male,Master 6 BLUE Middle,silver,Derek Jude Flores,10th Planet Jiu Jitsu,638721
 2782761,Male,Master 6 BLUE Middle,bronze,Jason Paul Rimmer,Ares BJJ Goodyear,589302
@@ -830,44 +1216,116 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782763,Male,Master 6 BROWN Middle,gold,LaMark Anthony Robinson,Lion's Den Brazilian Jiu-Jitsu,572622
 2782763,Male,Master 6 BROWN Middle,silver,Massimo Martini,MatSide Jiu-Jitsu,629291
 2782763,Male,Master 6 BROWN Middle,bronze,Lyndon Lea,R1NG BJJ,736664
+2782764,Male,Master 6 BLACK Middle,gold,Mark Douglas Rogers,Rodrigo Vaghi BJJ,338773
+2782764,Male,Master 6 BLACK Middle,silver,Richard David Goodwin,New Creation Jiu-Jitsu Academy,227453
+2782764,Male,Master 6 BLACK Middle,bronze,John Mullen,Point Blank Gym,261012
+2782764,Male,Master 6 BLACK Middle,bronze,Jason Adam Ross,Carlson Gracie Team,448031
 2782765,Male,Master 6 BLUE Medium Heavy,gold,Todd Kenneth Mather,Frontline Academy Canada,743118
 2782765,Male,Master 6 BLUE Medium Heavy,silver,Marion Lee Sanders,Indomitus Jiu-Jitsu,600864
 2782767,Male,Master 6 BROWN Medium Heavy,gold,Henry Clay Gardenhire IV,Inicio Jiu-Jitsu,292741
 2782767,Male,Master 6 BROWN Medium Heavy,silver,Gregory Michael Garrison,Coronado Brazilian Jiu-Jitsu,184398
+2782768,Male,Master 6 BLACK Medium Heavy,gold,Shawn Michael Lawrence,CDA Jiu-Jitsu,42468
+2782768,Male,Master 6 BLACK Medium Heavy,silver,Melquiades Henrique Farias Machado,Gracie Barra,974
+2782768,Male,Master 6 BLACK Medium Heavy,bronze,Patrick L Robinson,Choke-U,11825
+2782768,Male,Master 6 BLACK Medium Heavy,bronze,Jorge Alberto Reyes,Diego Ramalho Brazilian Jiu-Jitsu,404015
 2782769,Male,Master 6 BLUE Heavy,gold,Jeffery E. Anderson,SAS Team,587105
 2782769,Male,Master 6 BLUE Heavy,silver,James Earl McLin,10th Planet Jiu Jitsu,669964
 2782769,Male,Master 6 BLUE Heavy,bronze,James Patrick Hensley Jr,Barradas Brothers BJJ,750460
 2782771,Male,Master 6 BROWN Heavy,gold,Michael C. Swift,Team Shawn Hammonds,374779
 2782771,Male,Master 6 BROWN Heavy,silver,Aaron Peter O Hare,Mach One,459843
+2782772,Male,Master 6 BLACK Heavy,gold,Drgut Pelinkovic,Bronx Martial Arts Academy,146068
+2782772,Male,Master 6 BLACK Heavy,silver,Jason R Mitchler,Easton BJJ,306255
+2782772,Male,Master 6 BLACK Heavy,bronze,Donald R. Hale,Ares - Cadejo BJJ,260307
+2782772,Male,Master 6 BLACK Heavy,bronze,Leonardo Siena Pizzichi,Budo Clan,267638
 2782773,Male,Master 6 BLUE Super Heavy,gold,Michael Shannon Beshears,Gracie Barra,502007
 2782773,Male,Master 6 BLUE Super Heavy,silver,Anthony Javier Kemmitzer,Campeão United Jiu-Jitsu,712942
 2782774,Male,Master 6 PURPLE Super Heavy,gold,John Bradley Hoard,Inicio Jiu-Jitsu,346399
 2782774,Male,Master 6 PURPLE Super Heavy,silver,Gerald Thomas Having Jr,Gracie Barra,241368
 2782775,Male,Master 6 BROWN Super Heavy,gold,Juan Carlos Apitz,Alliance,715058
 2782775,Male,Master 6 BROWN Super Heavy,silver,Juan Manuel Duran Jr,Zurich BJJ Lab,95814
+2782776,Male,Master 6 BLACK Super Heavy,gold,Duncan Edward Beatty,Calasans BJJ International,746636
+2782776,Male,Master 6 BLACK Super Heavy,silver,Timothy Stephen Church,Brazilian Top Team,230968
+2782776,Male,Master 6 BLACK Super Heavy,bronze,Dan Edward Ginavan,Subconscious BJJ,225319
 2782779,Male,Master 6 BROWN Ultra Heavy,gold,Michael Bambic,Gracie Barra,462510
 2782779,Male,Master 6 BROWN Ultra Heavy,silver,Dean Arthur Sherrell,Brasa CTA,400506
 2782779,Male,Master 6 BROWN Ultra Heavy,bronze,William Charles Gerhauser,Six Blades Jiu-Jitsu,373653
+2782780,Male,Master 6 BLACK Ultra Heavy,gold,Christopher Earl Howe,McVicker's BJJ,34204
+2782780,Male,Master 6 BLACK Ultra Heavy,silver,John Bertus Kennedy,Gracie Barra,28048
+2782780,Male,Master 6 BLACK Ultra Heavy,bronze,Onsomu Momanyi Tengeri,OT Grapplers Crew,35086
+2782788,Female,Master 6 BLACK Light Feather,gold,Yoko Kamata,North Okanagan Brazilian Jiu-Jitsu (nos Bjj),188560
+2782788,Female,Master 6 BLACK Light Feather,silver,Joann Rene Grobecker,Ares Rio Rancho,138843
 2782789,Female,Master 6 BLUE Feather,gold,Janice Deanne Daniel,Barradas Brothers BJJ,668048
 2782789,Female,Master 6 BLUE Feather,silver,Preethi Thamina,Veneration Brazilian Jiu-Jitsu Kenosha,453726
 2782789,Female,Master 6 BLUE Feather,bronze,Vicki Hom Oshiro,Carlson Gracie Team,723002
 2782791,Female,Master 6 BROWN Feather,gold,Virginia C Mendez-Rodeman,Carlson Gracie Team,393249
 2782791,Female,Master 6 BROWN Feather,silver,Tatiana Valdivia Johnson,Paragon BJJ Academy,527231
 2782791,Female,Master 6 BROWN Feather,bronze,Kristina Lynne Robinson,Charlotte Jiu-Jitsu Academy,409814
+2782820,Male,Master 7 BLACK Light Feather,gold,Daniel Alexander Medalie,Vianna Brothers BJJ By Carlson Gracie,60108
+2782820,Male,Master 7 BLACK Light Feather,silver,Richard Jan Byrne,Unity Jiu-jitsu,127631
+2782826,Male,Master 7 PURPLE Light,gold,Douglas E Wills,Movimento,229110
+2782826,Male,Master 7 PURPLE Light,silver,John Andrew Ellis,Relson Gracie,707723
+2782826,Male,Master 7 PURPLE Light,bronze,David Fox,Nova União,599340
+2782828,Male,Master 7 BLACK Light,gold,Joseph Clemens Kracht,Barum Jiu-Jitsu,48079
+2782828,Male,Master 7 BLACK Light,silver,Phillip Todd Farley,Renzo Gracie Mission TX,297472
+2782828,Male,Master 7 BLACK Light,bronze,Jeffrey Ronald Baker,Charlotte Jiu-Jitsu Academy,251076
+2782828,Male,Master 7 BLACK Light,bronze,Vince Michael DeNunzio Jr,Six Blades Jiu-Jitsu,281072
+2782832,Male,Master 7 BLACK Middle,gold,John Joseph Connors,Connors MMA,41168
+2782832,Male,Master 7 BLACK Middle,silver,Matthew Clyde Grant,Higher Ground BJJ,81453
+2782832,Male,Master 7 BLACK Middle,bronze,Archie Tovar,Camarillo Jiu-Jitsu,70864
+2782832,Male,Master 7 BLACK Middle,bronze,Maximo Mark Fuentes,Cassio Werneck BJJ,318428
 2782833,Male,Master 7 BLUE Medium Heavy,gold,Guy C Radcliffe,Balance,409960
 2782833,Male,Master 7 BLUE Medium Heavy,silver,Yoram Gazit,CheckMat,487334
+2782834,Male,Master 7 PURPLE Medium Heavy,gold,George Nick Ujkic,HA Orange,642080
+2782834,Male,Master 7 PURPLE Medium Heavy,silver,William Allen Newton,New Creation Jiu-Jitsu Academy,166656
+2782834,Male,Master 7 PURPLE Medium Heavy,bronze,Patrick John Short,Pedigo Submission Fighting,397116
+2782834,Male,Master 7 PURPLE Medium Heavy,bronze,Michael A. Garganese,Gracie Barra,560142
 2782835,Male,Master 7 BROWN Medium Heavy,gold,Karl Roland Briggs,PSG,449744
 2782835,Male,Master 7 BROWN Medium Heavy,silver,Robert Lawrence,TDBJJ,574173
+2782836,Male,Master 7 BLACK Medium Heavy,gold,Eduardo D. Sebastia,Carlson Gracie Team,137999
+2782836,Male,Master 7 BLACK Medium Heavy,silver,Daniel Thomas Lathrop,Alliance,230399
+2782836,Male,Master 7 BLACK Medium Heavy,bronze,David J Meyer,967 Black Sheep,28052
+2782840,Male,Master 7 BLACK Heavy,gold,John M. Beecher,R1NG BJJ,53565
+2782840,Male,Master 7 BLACK Heavy,silver,Frank Michael Burczynski,Hilti BJJ Berlin,41160
+2782840,Male,Master 7 BLACK Heavy,bronze,Kent Yasuyuki Nakanishi,Gracie Barra,434841
+2782840,Male,Master 7 BLACK Heavy,bronze,Scott Francis Miller,Connors Jiu Jitsu,372908
 2782843,Male,Master 7 BROWN Super Heavy,gold,Michael E. Mitrowski,Gracie Barra,429268
 2782843,Male,Master 7 BROWN Super Heavy,silver,Rance Hesketh,Saitama Jiu-Jitsu Team Portugal,541406
+2782844,Male,Master 7 BLACK Super Heavy,gold,Gay Elgin Cobham,De La Riva Jiu-Jitsu USA,34754
+2782844,Male,Master 7 BLACK Super Heavy,silver,David Robert Jogerst,Gracie Barra,583339
+2782844,Male,Master 7 BLACK Super Heavy,bronze,Jeffrey James Sorbel,Essential Jiu-Jitsu,104115
 2782846,Male,Master 7 PURPLE Ultra Heavy,gold,Richard G. Convertino,Detroit Jiu-Jitsu Syndicate,666576
 2782846,Male,Master 7 PURPLE Ultra Heavy,silver,Lincoln Green Jr.,Gracie Humaita,35768
 2782847,Male,Master 7 BROWN Ultra Heavy,gold,,,
 2782847,Male,Master 7 BROWN Ultra Heavy,silver,Rodney Lee Donohoo,1802 Jiu-Jitsu,545191
+2782848,Male,Master 7 BLACK Ultra Heavy,gold,Bryan Samuel Briegel,Detroit Jiu-Jitsu Syndicate,275251
+2782848,Male,Master 7 BLACK Ultra Heavy,silver,Shaun Donald Holmstrom,Zenith BJJ,52310
+2782848,Male,Master 7 BLACK Ultra Heavy,bronze,James R Foster,Jean Jacques Machado BJJ,44432
+2782864,Female,Master 7 BLACK Light,gold,Marylin Renee Jensen,Siri Brazilian Jiu-Jitsu,322793
+2782864,Female,Master 7 BLACK Light,silver,Betty W. Broadhurst,Ares BJJ Diego Bispo Academy,76764
+2782882,Female,Adult BLACK Open Class,gold,Martyna Kapuscinska,Academia Gorila,437595
+2782882,Female,Adult BLACK Open Class,silver,Elisabeth Ann Clay,Six Blades Jiu-Jitsu,162897
+2782882,Female,Adult BLACK Open Class,bronze,Amanda Pamela Nicole Schurtz,ECJJA,157249
+2782882,Female,Adult BLACK Open Class,bronze,Zara Di Tofano,ECJJA,347127
 2782883,Male,Master 1 BLACK Open Class,gold,Thomas Andrew Bracher,A L B A C O L L E C T I V E,152194
 2782883,Male,Master 1 BLACK Open Class,silver,Kauan Argimon Barboza,CheckMat,32345
 2782883,Male,Master 1 BLACK Open Class,bronze,Clay Landon Mayfield,Pedigo Submission Fighting,198934
 2782883,Male,Master 1 BLACK Open Class,bronze,Yghor de Holanda Ianino Rocha,Familia Marcio Frank BJJ,24048
+2782884,Male,Master 2 BLACK Open Class,gold,Guybson Costa e Sá,SAS Team,21532
+2782884,Male,Master 2 BLACK Open Class,silver,Ariel Alves Silva,Corinthians Jiu-Jitsu,187914
+2782884,Male,Master 2 BLACK Open Class,bronze,Hector Osvaldo Beltran,CheckMat,65483
+2782884,Male,Master 2 BLACK Open Class,bronze,Tristan James Parker,Alliance,293638
+2782885,Male,Master 3 BLACK Open Class,gold,William Porter V. Durkee,Fight Sports,64505
+2782885,Male,Master 3 BLACK Open Class,silver,Roberto de Abreu Filho,Fight Sports,5118
+2782885,Male,Master 3 BLACK Open Class,bronze,Piter Frank Almeida Silva,Alliance,26232
+2782885,Male,Master 3 BLACK Open Class,bronze,Armando Rodriguez Perez Jr.,Unique Logic Jiu-Jitsu HQ,55907
+2782890,Female,Master 1 BLACK Open Class,gold,Tayane Porfírio de Araújo,Bruno Bastos BJJ Midland,83299
+2782890,Female,Master 1 BLACK Open Class,silver,Rebecca Elizabeth Charbonneau,Alaska South Side Jiu-Jitsu Academy,640207
+2782890,Female,Master 1 BLACK Open Class,bronze,Márcia Karina Figueiredo Ramos,GF Team,64942
+2782890,Female,Master 1 BLACK Open Class,bronze,Nadine Tavares da Silva,Siri Brazilian Jiu-Jitsu International,256418
+2782891,Female,Master 2 BLACK Open Class,gold,Sarah Rose Block,Ribeiro Jiu-Jitsu,35216
+2782891,Female,Master 2 BLACK Open Class,silver,Salua Silva Borges,Zenith BJJ,210870
+2782891,Female,Master 2 BLACK Open Class,bronze,Kelly Fenwick,RCJJ - Caporal,117522
+2782891,Female,Master 2 BLACK Open Class,bronze,Diosana Frigo,Gracie Humaita,276143
 2782892,Female,Master 3 BLACK Open Class,gold,Shantelle J Thompson,Dominance,72099
 2782892,Female,Master 3 BLACK Open Class,silver,Kimberly Ann Bowser,EDJ School of Jiu-Jitsu,220569
 2782892,Female,Master 3 BLACK Open Class,bronze,Julianne Marie Smith,NY-TX Peak Jiu-Jitsu,470984
@@ -884,31 +1342,102 @@ category_id,sex,division,medal,athlete,club,athlete_id
 2782901,Male,Master 1 PURPLE Open Class,silver,Nicholas William Princiotta,CheckMat,513791
 2782901,Male,Master 1 PURPLE Open Class,bronze,Christian Scott Schoenherr,Black Cat Jiu-Jitsu,718673
 2782901,Male,Master 1 PURPLE Open Class,bronze,Jimmy David Sandlin,Queen City Grappling Club,441136
+2782902,Male,Master 1 BROWN Open Class,gold,Teidrick Cordele Smith,Soul Fighters BJJ,457537
+2782902,Male,Master 1 BROWN Open Class,silver,Erik Kristopher Mason,Detroit Jiu-Jitsu Syndicate,746796
+2782902,Male,Master 1 BROWN Open Class,bronze,Alistair John Patterson,Ares BJJ Diego Bispo Academy,343205
+2782902,Male,Master 1 BROWN Open Class,bronze,Kyusik Kim,Vogel BJJ,314036
 2782904,Male,Master 2 PURPLE Open Class,gold,Gavin Jimmy Fernand Hassas,Association Aranha France,598501
 2782904,Male,Master 2 PURPLE Open Class,silver,Roy Jimenez Jr,Renzo Gracie Orlando,463644
 2782904,Male,Master 2 PURPLE Open Class,bronze,Anthony Robert Frost,The Barracks,573106
 2782904,Male,Master 2 PURPLE Open Class,bronze,Andrew Welsh Vaughan,Indio Dojo,549281
+2782905,Male,Master 2 BROWN Open Class,gold,Keenan W. Powers,Balance,415571
+2782905,Male,Master 2 BROWN Open Class,silver,Benjamin-Christian Clasens,Brussels Brazilian Jiu-Jitsu Academy,447659
+2782905,Male,Master 2 BROWN Open Class,bronze,Lorenzo Maximilian Fitzgerald,Gianeis - The Lab Oteri BJJ,472830
+2782905,Male,Master 2 BROWN Open Class,bronze,Christopher Joseph Galliher,Daniel Gracie Team Cohi,155514
 2782907,Male,Master 3 PURPLE Open Class,gold,Eduardo Coelho S. Pereira,Nova União,500887
 2782907,Male,Master 3 PURPLE Open Class,silver,Cosme Da Silva Lima,Nova União,552982
 2782907,Male,Master 3 PURPLE Open Class,bronze,Nicholas J. Coughran,NW Legend Jiu-Jitsu Academy,518719
 2782907,Male,Master 3 PURPLE Open Class,bronze,Angelo Katrel Justin Price,Fabin Rosa Brazilian Jiu-Jitsu,451015
+2782908,Male,Master 3 BROWN Open Class,gold,Christopher Michael Quirk,Balance,427151
+2782908,Male,Master 3 BROWN Open Class,silver,Tomasz Gdynia,Rio Grappling Club Europe,593596
+2782908,Male,Master 3 BROWN Open Class,bronze,Brian Keith Work,Gracie Barra,419711
+2782908,Male,Master 3 BROWN Open Class,bronze,Andres Felipe Cifuentes,Tiburones BJJ Puerto Rico,224216
+2782909,Male,Master 4 BLUE Open Class,gold,David Alan Torza,Zenith BJJ,642648
+2782909,Male,Master 4 BLUE Open Class,silver,David Yu Kuen Yuan,10th Planet Jiu Jitsu,683642
+2782909,Male,Master 4 BLUE Open Class,bronze,Donovan Nicolas Pignatiello,CheckMat,618971
+2782909,Male,Master 4 BLUE Open Class,bronze,Vinicius Tomich Demagalhães,ADJJ,700231
+2782910,Male,Master 4 PURPLE Open Class,gold,John Robert Christian,Big Brothers,570765
+2782910,Male,Master 4 PURPLE Open Class,silver,Peter Alan Wisniewski,Lotus Club Arizona,386676
+2782910,Male,Master 4 PURPLE Open Class,bronze,David Patrick Coughran,NW Legend Jiu-Jitsu Academy,517480
+2782910,Male,Master 4 PURPLE Open Class,bronze,Adrian Roy Ramiscal Santos,AOJ,582661
+2782911,Male,Master 4 BROWN Open Class,gold,Keith Andrew Sabey,Pacific Top Team Vernon,544176
+2782911,Male,Master 4 BROWN Open Class,silver,Kevin Daniel Richardson,Brasa CTA,391693
+2782911,Male,Master 4 BROWN Open Class,bronze,Aaron Harold Stroman,Marathon MMA,289840
+2782911,Male,Master 4 BROWN Open Class,bronze,Lerrod E. Smalls,Masterskya,321697
+2782912,Male,Master 5 BLUE Open Class,gold,Mitchell David Potterf IV,Relson Gracie,600447
+2782912,Male,Master 5 BLUE Open Class,silver,Robert John Makoutz,Carlson Gracie Team,522612
+2782912,Male,Master 5 BLUE Open Class,bronze,Carl M Watts,Movimento,560920
+2782912,Male,Master 5 BLUE Open Class,bronze,James Gregory Aftosmis,GF Team,675252
+2782913,Male,Master 5 PURPLE Open Class,gold,Derek Morgan Brignell,Matt MacDonald BJJ,532862
+2782913,Male,Master 5 PURPLE Open Class,silver,David I. Rubenstein,Alliance,511061
+2782913,Male,Master 5 PURPLE Open Class,bronze,Shawn Michael Ledig,Inicio Jiu-Jitsu,427792
+2782913,Male,Master 5 PURPLE Open Class,bronze,Michael Douglas Casper,CSW,526882
+2782914,Male,Master 5 BROWN Open Class,gold,Douglas William Clark,Carlson Gracie Team,471245
+2782914,Male,Master 5 BROWN Open Class,silver,Marcus Colby Stokes,XCMMA,546610
+2782914,Male,Master 5 BROWN Open Class,bronze,Joseph D Lienhard,Brasa CTA,347062
+2782914,Male,Master 5 BROWN Open Class,bronze,Aaron Sacra,The Match Champ USA,663514
+2782916,Male,Master 6 PURPLE Open Class,gold,John Bradley Hoard,Inicio Jiu-Jitsu,346399
+2782916,Male,Master 6 PURPLE Open Class,silver,Andrew John Cassidy,Ohana Jiu-Jitsu Academy,471577
+2782916,Male,Master 6 PURPLE Open Class,bronze,Gerald Thomas Having Jr,Gracie Barra,241368
+2782916,Male,Master 6 PURPLE Open Class,bronze,William David Grady,Dillon Parabellum Jiu-Jitsu MMA Academy,719268
+2782917,Male,Master 6 BROWN Open Class,gold,Joseph Ryan Graham,Roll Jiu-Jitsu Academy,426000
+2782917,Male,Master 6 BROWN Open Class,silver,Michael C. Swift,Team Shawn Hammonds,374779
+2782917,Male,Master 6 BROWN Open Class,bronze,Juan Carlos Apitz,Alliance,715058
+2782917,Male,Master 6 BROWN Open Class,bronze,Gordon K. T. Chan,Brasa CTA,36210
+2782918,Male,Master 7 BLUE Open Class,gold,Guy C Radcliffe,Balance,409960
+2782918,Male,Master 7 BLUE Open Class,silver,Wayne Lloyd Shannon,Fight Sports,676122
+2782918,Male,Master 7 BLUE Open Class,bronze,Moslem Rahbarzare,Team SDR,727937
+2782919,Male,Master 7 PURPLE Open Class,gold,James Paul Miller,Revolution Dojo,446687
+2782919,Male,Master 7 PURPLE Open Class,silver,Richard G. Convertino,Detroit Jiu-Jitsu Syndicate,666576
+2782919,Male,Master 7 PURPLE Open Class,bronze,John Andrew Ellis,Relson Gracie,707723
+2782920,Male,Master 7 BROWN Open Class,gold,Michael E. Mitrowski,Gracie Barra,429268
+2782920,Male,Master 7 BROWN Open Class,silver,Eric Anthony Graham,Six Blades Jiu-Jitsu,470368
+2782920,Male,Master 7 BROWN Open Class,bronze,Rance Hesketh,Saitama Jiu-Jitsu Team Portugal,541406
 2782921,Female,Adult BLUE Open Class,gold,Eva Thole,Evn Elevation Jiu Jitsu,658435
 2782921,Female,Adult BLUE Open Class,silver,Grace Hunter Blanchette,Open Mat Mixed Martial Arts,656060
 2782921,Female,Adult BLUE Open Class,bronze,Hary Julieth Tejada Hoyos,Unity Jiu-jitsu,629209
 2782921,Female,Adult BLUE Open Class,bronze,Angelina Yvonne Pinelli,Alliance,576620
-2782923,Female,Adult BROWN Open Class,gold,India Bree Risby,Atos Jiu-Jitsu,259484
-2782923,Female,Adult BROWN Open Class,silver,Hannah Jade Griffith,Renzo Gracie Cape Town South Africa,466398
-2782923,Female,Adult BROWN Open Class,bronze,Katarína Vojvodová,Academia Gorila,493367
-2782923,Female,Adult BROWN Open Class,bronze,Lauriane Stavacz Afonso,Gracie Barra,387338
 2782925,Female,Master 1 PURPLE Open Class,gold,Bethany Grace Clifton,Alliance,591703
 2782925,Female,Master 1 PURPLE Open Class,silver,Morgan Faye Wilson,10th Planet Jiu Jitsu,600537
 2782925,Female,Master 1 PURPLE Open Class,bronze,Samantha Maree Brown,Brasa CTA,732639
 2782925,Female,Master 1 PURPLE Open Class,bronze,Chloe Sybil M. Roberts,Elements Jiu-Jitsu Uk,494508
+2782926,Female,Master 1 BROWN Open Class,gold,Mirian Cristina dos Santos Costa,Gracie Barra,504541
+2782926,Female,Master 1 BROWN Open Class,silver,Kristine Ann Campbell,Guerrilla Jiu Jitsu,312690
+2782926,Female,Master 1 BROWN Open Class,bronze,Amanda Fay Humphrey,TAC Team BJJ,470392
+2782926,Female,Master 1 BROWN Open Class,bronze,Stephanie Mazzaferro Companhoni,Alliance,423084
 2782928,Female,Master 2 PURPLE Open Class,gold,Sarah Elizabeth Wills,Schell Shock BJJ,410372
 2782928,Female,Master 2 PURPLE Open Class,silver,Jessica Julina Collette,Zenith BJJ,530044
 2782928,Female,Master 2 PURPLE Open Class,bronze,Ashley Michelle Sexton,TABJJ / Honeybadger BJJ,529341
 2782928,Female,Master 2 PURPLE Open Class,bronze,Victoria Leigh Templeton,Gracie Barra,590373
+2782929,Female,Master 2 BROWN Open Class,gold,Kimberly Morgan Knipe,Telari,492861
+2782929,Female,Master 2 BROWN Open Class,silver,Alyssa A. Hall,Brasa CTA,142622
+2782929,Female,Master 2 BROWN Open Class,bronze,Lindsay Gail Orr,Equal Association,502709
+2782929,Female,Master 2 BROWN Open Class,bronze,Ashley Christina Greer,Carlson Gracie Team,437452
 2782931,Female,Master 3 PURPLE Open Class,gold,Katherine Rose Packa,Sapar,400815
 2782931,Female,Master 3 PURPLE Open Class,silver,Erika Marie Pepi,Red Wolf Jiu-Jitsu,557915
 2782931,Female,Master 3 PURPLE Open Class,bronze,Jenna Lyn St Clair,Lotus Club Arizona,464590
 2782931,Female,Master 3 PURPLE Open Class,bronze,Rebecca Jade Johns,Airlie Beach Escape Jiu-Jitsu,654056
+2782932,Female,Master 3 BROWN Open Class,gold,Suzan Quynh Pham,Aspire To Inspire,422313
+2782932,Female,Master 3 BROWN Open Class,silver,Jody Lorraine Shields,R1NG BJJ,482878
+2782932,Female,Master 3 BROWN Open Class,bronze,Kelly Christine Leleux,KXR Brazilian Jiu-Jitsu,335612
+2782932,Female,Master 3 BROWN Open Class,bronze,Kathryn Hurst Osborne,Ares BJJ Diego Bispo Academy,749370
+2782933,Female,Master 4 BLUE Open Class,gold,Mina Daryoushfar,Pedigo Submission Fighting,597193
+2782933,Female,Master 4 BLUE Open Class,silver,Kimberly Dee Zarate,Sardinha Brazilian Jiu-Jitsu,421268
+2782933,Female,Master 4 BLUE Open Class,bronze,Anh Hamilton,Campeão United Jiu-Jitsu,709429
+2782933,Female,Master 4 BLUE Open Class,bronze,Sonya Gail Smilanich,Campeão United Jiu-Jitsu,742155
+2782934,Female,Master 4 PURPLE Open Class,gold,Aline Alves Soares,Gracie Barra,411513
+2782934,Female,Master 4 PURPLE Open Class,silver,Rebecca Carol Rutherford,Veneration Brazilian Jiu-Jitsu Kenosha,291590
+2782934,Female,Master 4 PURPLE Open Class,bronze,Olga Valerievna Mendoza,10th Planet Jiu Jitsu,545297
+2782935,Female,Master 4 BROWN Open Class,gold,Nisanne Rassie,Hurricane Jiu-Jitsu,306762
+2782935,Female,Master 4 BROWN Open Class,silver,Chantelle Louise Doucette,Alliance,639697
+2782935,Female,Master 4 BROWN Open Class,bronze,Marie Ann Choi,One Jiu-Jitsu USA,453271
