@@ -57,10 +57,11 @@ FIRSTS2 = [  # silver and bronze stand-outs, checked against ausbjjrankings.com 
     ('Sean Juatan', 'First Aussie juvenile medal at rooster', 'Silver · 2nd Aussie boy in a Juvenile 1 final'),
     ('Tegan Krarup', 'First Aussie women on a Master 3 black belt podium', 'Bronze at light · alongside Shantelle Thompson'),
     ('Marcos Souza', 'First Aussie man to medal at Master 3 brown belt', 'Bronze · medium heavy'),
+    ("Aaron O'Hare", 'First Aussie to medal at Master 6', 'Silver · brown belt heavy'),
     ('Scott Peisley', 'First Aussie man to medal at Master 2 purple belt', 'Bronze · feather'),
 ]
-frows2 = ''.join(f'<div class="row" style="padding:10px 0 8px"><div class="a" style="font-size:38px">{e(a)}</div>'
-                 f'<div class="b" style="font-size:27px; display:block; white-space:normal"><b style="color:var(--gold2)">{e(b)}</b><br>{e(c)}</div></div>' for a, b, c in FIRSTS2)
+frows2 = ''.join(f'<div class="row" style="padding:6px 0 5px"><div class="a" style="font-size:33px">{e(a)}</div>'
+                 f'<div class="b" style="font-size:24px; line-height:1.12; display:block; white-space:normal"><b style="color:var(--gold2)">{e(b)}</b><br>{e(c)}</div></div>' for a, b, c in FIRSTS2)
 S.append(P(head('In the record books', 'Silver and bronze') + f'<div class="sched" style="width:790px">{frows2}</div>'
            + '<div class="note" style="margin-top:14px; font-size:22px; color:#93a3d6">From IBJJF published results 2007–2025</div>', 30, pw=880))
 gl = gym.most_common(); k = -(-len(gl) // 2)
