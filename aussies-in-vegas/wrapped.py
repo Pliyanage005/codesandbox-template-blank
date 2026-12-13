@@ -42,7 +42,7 @@ newbies = [n for n in pm if not past(n)]
 FIRSTS = [  # national context from ../ibjjf-scrape/aussie_history.py (IBJJF published results 2007-2025; best-effort list of Australians)
     ('Nadia Frankland', '3rd Aussie adult black belt world champion', 'After Fornarino and Maglicic (2025) · first at middleweight'),
     ('India Risby', '3rd Aussie to win the brown belt open class', 'After Maryanne Mullahy (2013) and Nadia Frankland (2023)'),
-    ('Spencer Quayle', 'First Aussie medal at brown belt rooster', '2nd Aussie man to win adult brown gold · after Izaak Michell (2021)'),
+    ('Spencer Quayle', 'First Aussie medal at brown belt rooster', '2nd Aussie man to win adult brown gold'),
     ('Shantelle Thompson', 'First Aussie Master 3 black belt world champion', 'No Australian had won gold at Master 3 black belt before'),
     ('Piia Iivonen', 'Only Aussie Master 4 black belt champion', 'Feather gold in 2025 and again in 2026'),
 ]
