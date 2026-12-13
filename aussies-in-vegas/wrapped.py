@@ -39,6 +39,18 @@ gl = gym.most_common(); k = -(-len(gl) // 2)
 S.append(P(head('Medals by gym', f'{len(gl)} gyms on the podium')
     + f'<div class="rec" style="grid-template-rows:repeat({k},auto); zoom:1.12; width:700px">' + ''.join(f'<div>{e(g)}<span>{c}</span></div>' for g, c in gl) + '</div>'
     + '<div class="sub">By belt</div><div class="blocks" style="margin-top:14px">' + ''.join(f'<div class="blk">{belt[b]}<small>{b}</small></div>' for b in ('black', 'brown', 'purple', 'blue')) + '</div>', 34, pw=880))
+big10 = []
+for c in RAW.values():
+    names = {k['name'] for m in c['matches'] for k in m['comps'] if k['name']}
+    f = [m for m in c['matches'] if m['final'] and any(k['loser'] for k in m['comps'])]
+    if f: w = next(k for k in f[0]['comps'] if not k['loser']); big10.append((len(names), c['sex'], c['card'], w['name'], w['club']))
+big10 = sorted(big10, key=lambda r: -r[0])[:10]
+def bcard(card):
+    w = card.split(); i = next(i for i, t in enumerate(w) if t.isupper() and len(t) > 2)
+    return f"{w[i].lower()} belt</b> · {' '.join(w[:i]).lower()} {' '.join(w[i + 1:]).lower()}"
+rows = ''.join(f'<div class="row"><div class="a">{e(short(n))}<span>{k} athletes</span></div>'
+               f'<div class="b"><em><b>{bcard(card)} {"men" if sex == "Male" else "women"}</em><span>{e(club.split(" - ")[0])}</span></div></div>' for k, sex, card, n, club in big10)
+S.append(P(head('Biggest 10', 'Winners of the 10 largest divisions') + f'<div class="sched" style="zoom:1.04; width:759px">{rows}</div>', 30, pw=850))
 S.append(P(emblem(260) + f'<div class="stack" style="margin-top:44px">{title("That’s a wrap", "No-Gi Worlds 2026", "Follow @ausbjjrankings")}</div>'
            '<div class="note">Missed an Aussie? Tag them below</div>'))
 io.open(os.path.join(HERE, 'wrapped.html'), 'w', encoding='utf-8').write(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{"".join(S)}</body></html>')
