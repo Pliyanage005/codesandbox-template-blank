@@ -1,6 +1,6 @@
 # Check which No-Gi Worlds podium names have an Australian profile on ausbjjrankings.com (owner-approved).
 # An Australian profile shows a gym and a state code in its header; overseas athletes have neither.
-# One request every 10 s; on a 403/429 waits 3 minutes and retries once, then stops.
+# One request every 2 s (owner disabled the site rate limit); on a 403/429 waits 3 minutes and retries once, then stops.
 import re, csv, html, json, os, sys, time, subprocess, unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__)); SM = sys.argv[1]; OUT = os.path.join(HERE, 'history', 'site_profiles.json')
 sl = set(re.findall(r'/athlete/([^/<]+)/', open(SM).read()))
@@ -31,5 +31,5 @@ for i, (n, (s, kind)) in enumerate(sorted(todo.items())):
     st = next((x for x in head if x in ('NSW', 'VIC', 'QLD', 'WA', 'SA', 'TAS', 'ACT', 'NT')), None)
     done[n] = dict(slug=s, match=kind, state=st, header=head[-7:], rank=('Rank' in t[k:k + 8]))
     if i % 5 == 0: json.dump(done, open(OUT, 'w'), ensure_ascii=False, indent=0); print(i, n, st, flush=True)
-    time.sleep(10)
+    time.sleep(2)
 json.dump(done, open(OUT, 'w'), ensure_ascii=False, indent=0); print('done', len(done), 'australian', sum(1 for v in done.values() if v['state']))
