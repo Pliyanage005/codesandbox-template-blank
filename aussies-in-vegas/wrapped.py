@@ -51,6 +51,18 @@ frows = ''.join(f'<div class="row" style="padding:10px 0 8px"><div class="a" sty
 S.append(P(head('In the record books', 'Australians at No-Gi Worlds') + f'<div class="sched" style="width:790px">{frows}</div>'
            + f'<div class="note" style="margin-top:16px; font-size:26px">{len(med)} medals · the most by Australians at one No-Gi Worlds<br>'
              '<span style="font-size:22px; color:#93a3d6">From IBJJF published results 2007–2025 · previous best 16</span></div>', 30, pw=880))
+FIRSTS2 = [  # silver and bronze stand-outs, checked against ausbjjrankings.com profiles
+    ('Harrison Everett', '3rd Aussie man in an adult purple belt final', 'Silver · after Craig Jones (2015) and Kade Ryan (2025)'),
+    ('Mia Balos', 'First Aussie girl to medal at Juvenile 1', 'Silver · blue belt heavy'),
+    ('Sean Juatan', 'First Aussie juvenile medal at rooster', 'Silver · 2nd Aussie boy in a Juvenile 1 final'),
+    ('Tegan Krarup', 'First Aussie women on a Master 3 black belt podium', 'Bronze at light · alongside Shantelle Thompson'),
+    ('Marcos Souza', 'First Aussie man to medal at Master 3 brown belt', 'Bronze · medium heavy'),
+    ('Scott Peisley', 'First Aussie man to medal at Master 2 purple belt', 'Bronze · feather'),
+]
+frows2 = ''.join(f'<div class="row" style="padding:10px 0 8px"><div class="a" style="font-size:38px">{e(a)}</div>'
+                 f'<div class="b" style="font-size:27px; display:block; white-space:normal"><b style="color:var(--gold2)">{e(b)}</b><br>{e(c)}</div></div>' for a, b, c in FIRSTS2)
+S.append(P(head('In the record books', 'Silver and bronze') + f'<div class="sched" style="width:790px">{frows2}</div>'
+           + '<div class="note" style="margin-top:14px; font-size:22px; color:#93a3d6">From IBJJF published results 2007–2025</div>', 30, pw=880))
 gl = gym.most_common(); k = -(-len(gl) // 2)
 S.append(P(head('Medals by gym', f'{len(gl)} gyms on the podium')
     + f'<div class="rec" style="grid-template-rows:repeat({k},auto); zoom:1.12; width:700px">' + ''.join(f'<div>{e(g)}<span>{c}</span></div>' for g, c in gl) + '</div>'
