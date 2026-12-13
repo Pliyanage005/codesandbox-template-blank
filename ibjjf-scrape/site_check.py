@@ -8,6 +8,7 @@ def slug(n):
     n = unicodedata.normalize('NFKD', n).encode('ascii', 'ignore').decode().lower()
     return re.sub(r'[^a-z0-9]+', '-', re.sub(r'\(.*?\)', '', n)).strip('-')
 names = sorted({r['athlete'] for r in csv.DictReader(open(os.path.join(HERE, 'history', 'nogi_worlds_podiums.csv'), encoding='utf-8'))})
+if len(sys.argv) > 2: only = set(json.load(open(sys.argv[2]))); names = [n for n in names if n in only]   # optional: restrict to a list of names
 todo = {}
 for n in names:
     w = slug(n).split('-')
@@ -29,6 +30,6 @@ for i, (n, (s, kind)) in enumerate(sorted(todo.items())):
     k = t.index('Rating') if 'Rating' in t else 30; head = t[max(0, k - 8):k]
     st = next((x for x in head if x in ('NSW', 'VIC', 'QLD', 'WA', 'SA', 'TAS', 'ACT', 'NT')), None)
     done[n] = dict(slug=s, match=kind, state=st, header=head[-7:], rank=('Rank' in t[k:k + 8]))
-    if i % 20 == 0: json.dump(done, open(OUT, 'w'), ensure_ascii=False, indent=0); print(i, n, st, flush=True)
+    if i % 5 == 0: json.dump(done, open(OUT, 'w'), ensure_ascii=False, indent=0); print(i, n, st, flush=True)
     time.sleep(10)
 json.dump(done, open(OUT, 'w'), ensure_ascii=False, indent=0); print('done', len(done), 'australian', sum(1 for v in done.values() if v['state']))
