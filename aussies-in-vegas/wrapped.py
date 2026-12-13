@@ -39,6 +39,22 @@ gl = gym.most_common(); k = -(-len(gl) // 2)
 S.append(P(head('Medals by gym', f'{len(gl)} gyms on the podium')
     + f'<div class="rec" style="grid-template-rows:repeat({k},auto); zoom:1.12; width:700px">' + ''.join(f'<div>{e(g)}<span>{c}</span></div>' for g, c in gl) + '</div>'
     + '<div class="sub">By belt</div><div class="blocks" style="margin-top:14px">' + ''.join(f'<div class="blk">{belt[b]}<small>{b}</small></div>' for b in ('black', 'brown', 'purple', 'blue')) + '</div>', 34, pw=880))
+ava = []
+for c in RAW.values():
+    for m in c['matches']:
+        if len(m['comps']) == 2 and all(k['name'] in BY for k in m['comps']) and any(k['loser'] for k in m['comps']):
+            ava.append((m['when'], c['card'], next(k['name'] for k in m['comps'] if not k['loser']), next(k['name'] for k in m['comps'] if k['loser'])))
+DAYN = {'Thu': 'Thursday', 'Fri': 'Friday', 'Sat': 'Saturday'}
+ava.sort(key=lambda r: list(DAYN).index(r[0].split()[0]))
+cards = ''.join(
+    f'<div style="width:780px; margin:26px auto 0; padding:26px 30px 24px; border:3px solid rgba(255,255,255,.2); border-radius:22px; text-align:left">'
+    f'<div style="font:800 26px/1 \'Barlow Condensed\'; letter-spacing:.14em; text-transform:uppercase; color:var(--gold2)">{DAYN[w.split()[0]]} · {BY[a]["belt"]} belt · {e(dv(card))}</div>'
+    f'<div style="font:900 64px/1 \'Barlow Condensed\'; text-transform:uppercase; margin-top:14px">{e(nm(a))}</div>'
+    f'<div style="font:600 28px/1.2 \'Barlow Condensed\'; letter-spacing:.06em; text-transform:uppercase; color:#cfd8f5">{e(BY[a]["gym"])}</div>'
+    f'<div style="font:800 30px/1 \'Barlow Condensed\'; letter-spacing:.2em; text-transform:uppercase; color:var(--gold2); margin:14px 0 10px">defeated</div>'
+    f'<div style="font:900 50px/1 \'Barlow Condensed\'; text-transform:uppercase; color:#cfd8f5">{e(nm(b))}</div>'
+    f'<div style="font:600 28px/1.2 \'Barlow Condensed\'; letter-spacing:.06em; text-transform:uppercase; color:#93a3d6">{e(BY[b]["gym"])}</div></div>' for w, card, a, b in ava)
+S.append(P(head('Aussie v Aussie', f'{len(ava)} all-Australian matches') + cards, 34, pw=880))
 big10 = []
 for c in RAW.values():
     names = {k['name'] for m in c['matches'] for k in m['comps'] if k['name']}
