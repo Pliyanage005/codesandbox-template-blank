@@ -40,15 +40,15 @@ HIST = [r for r in csv.DictReader(io.open(os.path.join(SC, 'history', 'nogi_worl
 past = lambda n: [r for r in HIST if r['athlete'] == n]
 newbies = [n for n in pm if not past(n)]
 FIRSTS = [  # each line checked against history/nogi_worlds_podiums.csv (IBJJF published results 2007-2025, exact name match)
-    ('Nadia Frankland', 'First black belt No-Gi world title', 'Silver 2024 · bronze 2025 · gold 2026'),
-    ('Shantelle Thompson', 'First No-Gi world title', 'First No-Gi Worlds medals since 2015'),
-    ('India Risby', 'First No-Gi Worlds medals', 'Open class gold · middle bronze'),
-    ('Spencer Quayle', 'First No-Gi world title', 'Bronze 2022 · bronze 2024 · gold 2026'),
+    ('Nadia Frankland', 'Own first No-Gi world title at black belt', 'Silver 2024 · bronze 2025 · gold 2026'),
+    ('Shantelle Thompson', 'Own first No-Gi world title', 'First No-Gi Worlds medals since 2015'),
+    ('India Risby', 'Own first No-Gi Worlds medals', 'Open class gold · middle bronze'),
+    ('Spencer Quayle', 'Own first No-Gi world title', 'Bronze 2022 · bronze 2024 · gold 2026'),
     ('Piia Iivonen', 'Back-to-back champion', 'Master 4 black belt feather · 2025 and 2026'),
 ]
 frows = ''.join(f'<div class="row" style="padding:12px 0 10px"><div class="a" style="font-size:40px">{e(a)}</div>'
                 f'<div class="b" style="font-size:28px; display:block; white-space:normal"><b style="color:var(--gold2)">{e(b)}</b><br>{e(c)}</div></div>' for a, b, c in FIRSTS)
-S.append(P(head('Firsts', 'New ground at No-Gi Worlds') + f'<div class="sched" style="width:780px">{frows}</div>'
+S.append(P(head('Personal firsts', 'Career milestones at No-Gi Worlds') + f'<div class="sched" style="width:780px">{frows}</div>'
            + f'<div class="note" style="margin-top:20px">{len(newbies)} of {len(pm)} medallists won their first No-Gi Worlds medal</div>', 34, pw=880))
 gl = gym.most_common(); k = -(-len(gl) // 2)
 S.append(P(head('Medals by gym', f'{len(gl)} gyms on the podium')
