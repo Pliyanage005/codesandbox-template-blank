@@ -3,10 +3,12 @@ year,sex,age,belt,weight,place,athlete,academy
 2013,Female,Adult,brown,Heavy,1,Maryanne Mullahy,Maromba Academia International
 2013,Female,Adult,brown,Open Class,1,Maryanne Mullahy,Maromba Academia International
 2013,Female,Adult,purple,Light Feather,1,Liwia Giles,Maromba Academia International
+2013,Female,Adult,purple,Medium Heavy,1,Fiona Louise Muxlow,Brazilian Top Team
 2013,Male,Master 1,blue,Open Class,3,George Tuuholoaki,Maromba Academia International
 2013,Male,Master 1,blue,Ultra Heavy,3,George Tuuholoaki,Maromba Academia International
 2014,Male,Juvenile 2,blue,Medium Heavy,3,Levi Jones-Leary,Garage Jiu-Jitsu
 2014,Male,Juvenile 2,blue,Open Class,2,Levi Jones-Leary,Garage Jiu-Jitsu
+2015,Female,Adult,brown,Middle,3,Hope Ellen Douglass,MyBJJ Team
 2015,Female,Adult,purple,Super Heavy,3,Shantelle J Thompson,Maromba Academia International
 2015,Male,Adult,purple,Middle,1,Craig Benjamin Jones (repetido  180150),Maromba Academia International
 2016,Female,Adult,black,Light Feather,2,Fiona M. Rupinski,Fight Club Jiu-Jitsu Australia
@@ -60,8 +62,12 @@ year,sex,age,belt,weight,place,athlete,academy
 2023,Female,Adult,brown,Open Class,1,Nadia Frankland,Absolute MMA Australia
 2023,Female,Master 1,black,Feather,2,Fiona M. Rupinski,Notorious Mixed Martial Arts
 2023,Female,Master 1,purple,Light,3,Elena M Gomez,Absolute MMA Australia
+2023,Female,Master 3,brown,Middle,1,Emma Jane Metcalf,Will/Machado
+2023,Female,Master 3,brown,Open Class,1,Emma Jane Metcalf,Will/Machado
 2023,Male,Adult,blue,Medium Heavy,1,Zakariah Angelevski,Angel MMA
 2023,Male,Adult,brown,Middle,3,Devon Chad Coetzee,Arte Suave (Pty Ltd) - The Gentle Art
+2023,Male,Juvenile 1,blue,Open Class Heavy,1,Oliver Vincent Silvestro,High Rollers
+2023,Male,Juvenile 1,blue,Super Heavy,1,Oliver Vincent Silvestro,High Rollers
 2023,Male,Juvenile 2,blue,Super Heavy,2,Alexander Danh Duc Bui,Dominance
 2023,Male,Master 3,black,Heavy,3,Lincoln J. Hancock,Dominance
 2023,Male,Master 5,black,Heavy,2,Hartmut Heske,Mach One
@@ -75,6 +81,8 @@ year,sex,age,belt,weight,place,athlete,academy
 2024,Female,Master 2,purple,Medium Heavy,2,Stephanie Laura Robinson,Mach One
 2024,Female,Master 2,purple,Open Class,1,Stephanie Laura Robinson,Mach One
 2024,Male,Adult,purple,Light Feather,3,Spencer Jaspa Quayle,Absolute MMA Australia
+2024,Male,Juvenile 2,purple,Open Class Heavy,1,Oliver Vincent Silvestro,High Rollers
+2024,Male,Juvenile 2,purple,Ultra Heavy,1,Oliver Vincent Silvestro,High Rollers
 2024,Male,Master 1,purple,Feather,3,Ashley W L Chia,Absolute MMA Australia
 2024,Male,Master 2,brown,Medium Heavy,1,Daniel Mark Johns,Absolute MMA Australia
 2024,Male,Master 5,brown,Open Class,1,Rinaldo De Paolis,Mach One
@@ -91,6 +99,8 @@ year,sex,age,belt,weight,place,athlete,academy
 2025,Male,Adult,black,Feather,3,Ashley Jordan Williams,Draig
 2025,Male,Adult,black,Super Heavy,1,Nicholas Maglicic,Atos Jiu-Jitsu
 2025,Male,Adult,purple,Medium Heavy,2,Kade G Ryan,Dominance
+2025,Male,Juvenile 2,blue,Middle,3,Jesse-James Parr,LEAD BJJ
+2025,Male,Juvenile 2,blue,Open Class Heavy,3,Jesse-James Parr,LEAD BJJ
 2025,Male,Master 1,brown,Rooster,1,Yong Siang Tang,EJJ Australia
 2025,Male,Master 2,brown,Feather,3,Mark Azam Scott,Grappling Education
 2025,Male,Master 2,brown,Medium Heavy,3,Nicholas Robert Saunders,Garage Jiu-Jitsu

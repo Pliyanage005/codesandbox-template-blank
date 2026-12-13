@@ -6,7 +6,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 H = list(csv.DictReader(open(os.path.join(HERE, 'history', 'nogi_worlds_podiums.csv'), encoding='utf-8')))
 TEAM = {x['athlete']: x for x in json.load(open(os.path.join(HERE, '..', 'aussies-in-vegas', 'schedule.json')))}
 AUS = re.compile(r'(?i)austral|^dominance$|^maromba academia international$|^garage jiu-jitsu$|^southside brazilian jiu-jitsu$|^mach one$|^angel mma$|^draig$')
-EXTRA = {'Nicholas Maglicic', 'Adele Marie Fornarino', 'Levi Jones-Leary', 'Lachlan S. M. Giles', 'Liwia Giles', 'Craig Benjamin Jones (repetido  180150)'}
+EXTRA = {'Nicholas Maglicic', 'Adele Marie Fornarino', 'Levi Jones-Leary', 'Lachlan S. M. Giles', 'Liwia Giles', 'Craig Benjamin Jones (repetido  180150)',
+         # confirmed as Australian by the site owner's profile check
+         'Fiona Louise Muxlow', 'Oliver Vincent Silvestro', 'Emma Jane Metcalf', 'Jesse-James Parr', 'Hope Ellen Douglass'}
 aus = set(TEAM) | EXTRA | {r['athlete'] for r in H if AUS.search(r['academy'])}
 # 2026 juveniles are published as initials: map back to this year's team by initial + surname + academy
 def fix(r):
