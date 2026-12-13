@@ -50,7 +50,7 @@ frows = ''.join(f'<div class="row" style="padding:10px 0 8px"><div class="a" sty
                 f'<div class="b" style="font-size:27px; display:block; white-space:normal"><b style="color:var(--gold2)">{e(b)}</b><br>{e(c)}</div></div>' for a, b, c in FIRSTS)
 S.append(P(head('In the record books', 'Australians at No-Gi Worlds') + f'<div class="sched" style="width:790px">{frows}</div>'
            + f'<div class="note" style="margin-top:16px; font-size:26px">{len(med)} medals · the most by Australians at one No-Gi Worlds<br>'
-             '<span style="font-size:22px; color:#93a3d6">From IBJJF published results 2007–2025 · previous best 14</span></div>', 30, pw=880))
+             '<span style="font-size:22px; color:#93a3d6">From IBJJF published results 2007–2025 · previous best 16</span></div>', 30, pw=880))
 gl = gym.most_common(); k = -(-len(gl) // 2)
 S.append(P(head('Medals by gym', f'{len(gl)} gyms on the podium')
     + f'<div class="rec" style="grid-template-rows:repeat({k},auto); zoom:1.12; width:700px">' + ''.join(f'<div>{e(g)}<span>{c}</span></div>' for g, c in gl) + '</div>'
