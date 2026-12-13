@@ -39,17 +39,18 @@ import csv
 HIST = [r for r in csv.DictReader(io.open(os.path.join(SC, 'history', 'nogi_worlds_podiums.csv'), encoding='utf-8')) if r['year'] != '2026']
 past = lambda n: [r for r in HIST if r['athlete'] == n]
 newbies = [n for n in pm if not past(n)]
-FIRSTS = [  # each line checked against history/nogi_worlds_podiums.csv (IBJJF published results 2007-2025, exact name match)
-    ('Nadia Frankland', 'Own first No-Gi world title at black belt', 'Silver 2024 · bronze 2025 · gold 2026'),
-    ('Shantelle Thompson', 'Own first No-Gi world title', 'First No-Gi Worlds medals since 2015'),
-    ('India Risby', 'Own first No-Gi Worlds medals', 'Open class gold · middle bronze'),
-    ('Spencer Quayle', 'Own first No-Gi world title', 'Bronze 2022 · bronze 2024 · gold 2026'),
-    ('Piia Iivonen', 'Back-to-back champion', 'Master 4 black belt feather · 2025 and 2026'),
+FIRSTS = [  # national context from ../ibjjf-scrape/aussie_history.py (IBJJF published results 2007-2025; best-effort list of Australians)
+    ('Nadia Frankland', '3rd Aussie adult black belt world champion', 'After Fornarino and Maglicic (2025) · first at middleweight'),
+    ('India Risby', '3rd Aussie to win the brown belt open class', 'After Maryanne Mullahy (2013) and Nadia Frankland (2023)'),
+    ('Spencer Quayle', 'First Aussie medal at brown belt rooster', '2nd Aussie man to win adult brown gold · after Izaak Michell (2021)'),
+    ('Shantelle Thompson', 'First Aussie Master 3 black belt world champion', 'No Australian had won gold at Master 3 black belt before'),
+    ('Piia Iivonen', 'Only Aussie Master 4 black belt champion', 'Feather gold in 2025 and again in 2026'),
 ]
-frows = ''.join(f'<div class="row" style="padding:12px 0 10px"><div class="a" style="font-size:40px">{e(a)}</div>'
-                f'<div class="b" style="font-size:28px; display:block; white-space:normal"><b style="color:var(--gold2)">{e(b)}</b><br>{e(c)}</div></div>' for a, b, c in FIRSTS)
-S.append(P(head('Personal firsts', 'Career milestones at No-Gi Worlds') + f'<div class="sched" style="width:780px">{frows}</div>'
-           + f'<div class="note" style="margin-top:20px">{len(newbies)} of {len(pm)} medallists won their first No-Gi Worlds medal</div>', 34, pw=880))
+frows = ''.join(f'<div class="row" style="padding:10px 0 8px"><div class="a" style="font-size:38px">{e(a)}</div>'
+                f'<div class="b" style="font-size:27px; display:block; white-space:normal"><b style="color:var(--gold2)">{e(b)}</b><br>{e(c)}</div></div>' for a, b, c in FIRSTS)
+S.append(P(head('In the record books', 'Australians at No-Gi Worlds') + f'<div class="sched" style="width:790px">{frows}</div>'
+           + f'<div class="note" style="margin-top:16px; font-size:26px">{len(med)} medals · the most by Australians at one No-Gi Worlds<br>'
+             '<span style="font-size:22px; color:#93a3d6">From IBJJF published results 2007–2025 · previous best 14</span></div>', 30, pw=880))
 gl = gym.most_common(); k = -(-len(gl) // 2)
 S.append(P(head('Medals by gym', f'{len(gl)} gyms on the podium')
     + f'<div class="rec" style="grid-template-rows:repeat({k},auto); zoom:1.12; width:700px">' + ''.join(f'<div>{e(g)}<span>{c}</span></div>' for g, c in gl) + '</div>'
