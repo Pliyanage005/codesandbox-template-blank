@@ -52,17 +52,12 @@
   "belt": "blue",
   "division": "Juvenile 2 BLUE Medium Heavy",
   "w": 2,
-  "l": 0,
-  "medal": null,
-  "lost_to": null,
-  "upcoming": "Sat 12/12 at 03:41 PM",
+  "l": 1,
+  "medal": "bronze",
+  "lost_to": "Emilio Lars Pettersson",
+  "upcoming": null,
   "day": "Sat",
-  "next": {
-   "when": "Sat 12/12 at 03:41 PM",
-   "final": false,
-   "mat": 19,
-   "opp": "Emilio Lars Pettersson"
-  }
+  "next": null
  },
  {
   "name": "Renzo James Tuzon",
@@ -70,7 +65,7 @@
   "division": "Juvenile 2 BLUE Heavy",
   "w": 1,
   "l": 1,
-  "medal": null,
+  "medal": "bronze",
   "lost_to": "Jax David Beckham",
   "upcoming": null,
   "day": "Sat",
@@ -93,17 +88,12 @@
   "belt": "blue",
   "division": "Juvenile 2 BLUE Heavy",
   "w": 1,
-  "l": 0,
-  "medal": null,
-  "lost_to": null,
-  "upcoming": "Sat 12/12 at 03:45 PM",
+  "l": 1,
+  "medal": "bronze",
+  "lost_to": "Dara Teodor Panayotova",
+  "upcoming": null,
   "day": "Sat",
-  "next": {
-   "when": "Sat 12/12 at 03:45 PM",
-   "final": false,
-   "mat": 15,
-   "opp": "Dara Teodor Panayotova"
-  }
+  "next": null
  },
  {
   "name": "Spencer Jaspa Quayle",
@@ -914,17 +904,12 @@
   "belt": "black",
   "division": "Master 4 BLACK Open Class",
   "w": 0,
-  "l": 0,
+  "l": 1,
   "medal": null,
-  "lost_to": null,
-  "upcoming": "Sat 12/12 at 04:33 PM",
-  "day": null,
-  "next": {
-   "when": "Sat 12/12 at 04:33 PM",
-   "final": false,
-   "mat": 7,
-   "opp": null
-  }
+  "lost_to": "Ariana Kartika Chandra",
+  "upcoming": null,
+  "day": "Sat",
+  "next": null
  },
  {
   "name": "Shamil N. Nassibli",
@@ -942,18 +927,49 @@
   "name": "Harrison Keith Everett",
   "belt": "purple",
   "division": "Adult PURPLE Open Class",
-  "w": 0,
-  "l": 0,
+  "w": 1,
+  "l": 1,
   "medal": null,
+  "lost_to": "Vitor Pantoja de Oliveira",
+  "upcoming": null,
+  "day": "Sat",
+  "next": null
+ },
+ {
+  "name": "Edie Beatrice Broughton",
+  "belt": "purple",
+  "division": "Adult PURPLE Open Class",
+  "w": 0,
+  "l": 1,
+  "medal": null,
+  "lost_to": "Iosha Jasmyn Clements",
+  "upcoming": null,
+  "day": "Sat",
+  "next": null
+ },
+ {
+  "name": "Iosha Jasmyn Clements",
+  "belt": "purple",
+  "division": "Adult PURPLE Open Class",
+  "w": 1,
+  "l": 1,
+  "medal": null,
+  "lost_to": "Mia Montesinos Perdomo",
+  "upcoming": null,
+  "day": "Sat",
+  "next": null
+ },
+ {
+  "name": "India Bree Risby",
+  "belt": "brown",
+  "division": "Adult BROWN Open Class",
+  "w": 4,
+  "l": 0,
+  "medal": "gold",
   "lost_to": null,
-  "upcoming": "Sat 12/12 at 04:16 PM",
-  "day": null,
-  "next": {
-   "when": "Sat 12/12 at 04:16 PM",
-   "final": false,
-   "mat": 22,
-   "opp": "Guilherme Jambeiro Venancio"
-  }
+  "upcoming": null,
+  "day": "Thu",
+  "next": null
  },
  {
   "name": "Victoria Eliana Gonzalez Palma",
@@ -977,6 +993,54 @@
   "lost_to": "Katherine Rose Packa",
   "upcoming": null,
   "day": "Thu",
+  "next": null
+ },
+ {
+  "name": "Renzo James Tuzon",
+  "belt": "blue",
+  "division": "Juvenile 2 BLUE Open Class Heavy",
+  "w": 1,
+  "l": 1,
+  "medal": "bronze",
+  "lost_to": "Marcos Vinícius dos Santos Albino",
+  "upcoming": null,
+  "day": "Sat",
+  "next": null
+ },
+ {
+  "name": "Eric Fridlis",
+  "belt": "blue",
+  "division": "Juvenile 2 BLUE Open Class Heavy",
+  "w": 1,
+  "l": 1,
+  "medal": null,
+  "lost_to": "Mateus Marx Dias",
+  "upcoming": null,
+  "day": "Sat",
+  "next": null
+ },
+ {
+  "name": "Mia Hope Balos",
+  "belt": "blue",
+  "division": "Juvenile 1 BLUE Open Class Heavy",
+  "w": 0,
+  "l": 1,
+  "medal": null,
+  "lost_to": "Amelia Anastasia Hanski",
+  "upcoming": null,
+  "day": "Sat",
+  "next": null
+ },
+ {
+  "name": "Matilda May Reid",
+  "belt": "blue",
+  "division": "Juvenile 2 BLUE Open Class Heavy",
+  "w": 1,
+  "l": 1,
+  "medal": "bronze",
+  "lost_to": "Clara Elisabeth Huon",
+  "upcoming": null,
+  "day": "Sat",
   "next": null
  }
 ]
